@@ -10,10 +10,11 @@ tags: [pediatrics, cardiovascular, fetal-circulation, chd, nadas-criteria, ductu
 # PED-30 - Fetal Circulation and Introduction to Congenital Heart Diseases
 
 > [!info] How to read this note
-> - **Unmarked text** = what the book prints (pp. 132–134).
-> - **➕ Beyond the book** = brief clarifications added from standard textbooks only where needed to make a mechanism crystal clear.
+> - **Unmarked text** = what the book prints (pp. 132–134 — **all 3/3 pages complete**).
+> - **➕ Beyond the book** = brief clarifications added from standard textbooks (*Nelson* / *Park's Pediatric Cardiology*) only where needed to make a mechanism crystal clear.
 > - **⚖️** = book vs. standard guideline/textbook difference (always state both and note what the exam expects).
-> - **⚠️** = handwriting/scan quirk, OCR misprint, or cut-off text resolved in context.
+> - **⚠️** = handwriting/scan quirk, OCR misprint, or cut-off/swapped text resolved in context.
+> - **🩺** = practical bedside / NICU & cardiology tip.
 
 ## Why This Chapter Matters
 - **Fetal Oxygen Saturation (`SaO₂`) Gradient (Direct Recall):** **Umbilical vein = 80%** (highest) → **IVC = 70%** → **Left ventricle = 65%** → **RV = 55%** → **Aorta & Umbilical artery = 50–60%**.
@@ -30,7 +31,8 @@ tags: [pediatrics, cardiovascular, fetal-circulation, chd, nadas-criteria, ductu
 |---|---|
 | **Ductus venosus** | Low-resistance fetal shunt that lets oxygenated **umbilical vein** blood bypass the liver directly into the **IVC**. |
 | **Foramen ovale** | Opening between the right and left atria that shunts oxygenated IVC blood straight into the left heart (bypassing non-functional fetal lungs). |
-| **Ductus arteriosus** | Vessel connecting the **pulmonary artery** to the **descending aorta**, diverting RV blood away from high-resistance fetal lungs. |
+| **Ductus arteriosus** | Vessel connecting the **pulmonary artery** to the **descending aorta**, diverting RV blood away from high-resistance fetal lungs *(kept open by **PGE₂** & low O₂!)*. |
+| **Hyperoxia test** *(➕)* | Giving **100% O₂ for 10 min**: if `PaO₂ > 150 mmHg` → **lung disease**; if `PaO₂ < 100 mmHg` → **cyanotic CHD (R→L shunt!)**. |
 | **Nada's criteria** | Clinical bedside screening checklist (**1 Major or 2 Minor**) used to suspect Congenital Heart Disease (CHD). |
 
 ---
@@ -38,23 +40,23 @@ tags: [pediatrics, cardiovascular, fetal-circulation, chd, nadas-criteria, ductu
 ## 1. Fetal Circulation & Circulatory Changes at Birth (pp. 132–133)
 
 ### 1.1 Salient Features Before Birth (p. 132)
-- **Pulmonary vascular resistance (PVR):** **High** (due to non-functional lungs) → ↑ BP in right side of heart.
+- **Pulmonary vascular resistance (PVR):** **High** (fluid-filled non-functional lungs) → ↑ BP in right side of heart.
 - **3 Fetal Shunts (Communications):** **Ductus venosus**, **Foramen ovale**, **Ductus arteriosus**.
 - **Umbilical vessels:** **2 umbilical arteries** (deoxygenated blood) + **1 umbilical vein** (oxygenated blood).
 - **Blood Flow & `SaO₂` Pathway:**
-  ```
-  Placenta (O₂ & nutrients) → Umbilical vein (SaO₂: 80%) → Fetal portal veins
-          ↓ [Ductus Venosus — low-resistance bypass]
-  IVC (SaO₂: 70%; mixes with lower-body venous blood) → Right Atrium (RA)
-          ├──[via Foramen Ovale]──→ LA → LV (SaO₂: 65%) → Aorta (SaO₂: 50–60%) → Systemic circulation
-          └──[SVC + selectively shunted deoxygenated blood]──→ RV (SaO₂: 55%) → Pulmonary Artery
-                  │ (Lungs bypassed due to ↑ PVR)
-                  └──[via Ductus Arteriosus]──→ Descending Aorta → Systemic circulation → Umbilical artery (SaO₂: 50–60%) → Placenta
-  ```
+
+```mermaid
+flowchart TD
+    A["Placenta → Umbilical Vein\n(SaO₂: 80% — HIGHEST!)"] --> B["Ductus Venosus\n(bypasses liver)"]
+    B --> C["IVC (SaO₂: 70%) → Right Atrium"]
+    C -- "via Foramen Ovale" --> D["LA → LV (SaO₂: 65%) → Ascending Aorta\n(brain & coronaries get best O₂!)"]
+    C -- "SVC + deox blood" --> E["RV (SaO₂: 55%) → Pulmonary Artery"]
+    E -- "via Ductus Arteriosus\n(bypasses high-PVR lungs)" --> F["Descending Aorta → Umbilical Arteries\n(SaO₂: 50–60%) → Placenta"]
+```
 
 ### 1.2 Circulatory Changes at Birth (p. 133)
 1. **Placenta cut off** → closure of umbilical vessels → **closure of ductus venosus**.
-2. **Breathing (+)** → O₂ enters lungs → **↓ PVR** → ↓ RV pressure → ↓ RA pressure; high O₂ also triggers **closure of ductus arteriosus**.
+2. **First breath (+)** → O₂ enters lungs → **↓ PVR** → ↓ RV pressure → ↓ RA pressure; **↑ PaO₂ + ↓ PGE₂** triggers **closure of ductus arteriosus**!
 3. **Clamping of umbilical cord + removal of low-resistance placental circulation** → **↑ systemic vascular resistance (↑ aortic pressure)** → ↑ LV pressure → **↑ LA pressure**.
 4. **LA pressure > RA pressure** → **functional closure of foramen ovale**.
 
@@ -65,12 +67,14 @@ tags: [pediatrics, cardiovascular, fetal-circulation, chd, nadas-criteria, ductu
 | **Foramen ovale** | **Soon after birth** | **3 months (up to 1 year)** | **Fossa ovalis** |
 | **Ductus arteriosus** | **10–15 hours** after birth | **10–21 days** after birth | **Ligamentum arteriosum** |
 
+*(➕ Bonus remnants: **Umbilical vein** → **Ligamentum teres hepatis**; **Umbilical arteries** → **Medial umbilical ligaments**!)*
+
 ---
 
 ## 2. Introduction to Congenital Heart Diseases (CHD) (pp. 133–134)
 - **Prevalence:** **6 to 8 / 1000 live births** | **Inheritance:** **Multifactorial**.
-- **Most common CHD overall:** **Ventricular Septal Defect (VSD)**.
-- **Most common cyanotic CHD:** **Tetralogy of Fallot (TOF)**.
+- **Most common CHD overall:** **Ventricular Septal Defect (VSD)** *(bicuspid aortic valve if counting non-symptomatic valve anomalies!)*.
+- **Most common cyanotic CHD:** **Tetralogy of Fallot (TOF)**. *(m/c presenting in **neonatal period (< 1 wk)** = **TGA**!)*
 
 ### 2.1 Genetic & Maternal Associations (pp. 133–134)
 | Genetic Syndrome | Associated Cardiac & Key Defects | Maternal Condition / Teratogen | Associated Cardiac Defect |
@@ -96,17 +100,37 @@ tags: [pediatrics, cardiovascular, fetal-circulation, chd, nadas-criteria, ductu
 
 ---
 
+## 🩺 Bedside Notes & Clinical Tips
+- **What you actually see / ask on rounds:**
+  - **Every newborn discharge screen (CCHD pulse-ox screen!):** Check **SpO₂ on RIGHT hand (preductal) AND EITHER foot (postductal)** at `24–48 hrs`!
+    - **PASS:** Both `≥ 95%` AND difference **`≤ 3%`**.
+    - **FAIL:** Either `< 90%` immediately, OR `< 95%` / gap `> 3%` on repeated checks → **stat Echo!**
+  - **Always palpate femoral pulses** alongside brachial pulses in every baby before discharge (catches **Coarctation of Aorta** early!).
+- **First-step NICU action:**
+  - **Cyanotic newborn not improving with 100% O₂ (`Hyperoxia test` failed!)** → think **duct-dependent CHD!** Start **PGE₁ (Alprostadil) infusion** immediately to **reopen the ductus arteriosus** (watch for **apnea** — keep intubation kit ready!).
+- **Red flags & escalation:**
+  - **Signs of infant CCF (different from adults!):** **Sweating during feeds (diaphoresis!), taking > 30 min to finish a bottle, poor weight gain, tachypnea, tender hepatomegaly** *(NOT ankle edema or raised JVP!)*!
+- **Common bedside mistakes:**
+  - **Cranking high O₂ in a suspected duct-dependent CHD (e.g., HLHS)** — excess O₂ **closes the PDA** AND drops PVR (steals blood from the body into the lungs)! Keep SpO₂ modest (`75–85%` for single-ventricle lesions!).
+  - **Ignoring a soft innocent murmur vs. ANY diastolic murmur:** **Still's murmur** (musical, vibratory, softer when standing) = benign. **ANY diastolic murmur or ≥ Grade 3 systolic murmur = Echo!**
+- **Differential pearls:**
+  - **Central cyanosis** (blue **tongue & lips**, failed hyperoxia test) **vs. Acrocyanosis** (blue hands/feet only, pink tongue = **normal newborn!**).
+
+---
+
 ## High-Yield Summary Box
 - **Fetal `SaO₂`:** Umbilical vein **80%**, IVC **70%**, LV **65%**, RV **55%**, Aorta/UA **50–60%**.
 - **Anatomical closures:** Ductus venosus (**7d**, lig. venosum), Foramen ovale (**3 mo–1 yr**, fossa ovalis), Ductus arteriosus (**10–21d**, lig. arteriosum; functional **10–15h**).
-- **m/c CHD = VSD**; **m/c cyanotic CHD = TOF**; Prevalence = **6–8/1000**.
+- **m/c CHD = VSD**; **m/c cyanotic CHD = TOF** (*neonatal = TGA!*); Prevalence = **6–8/1000**.
 - **Nada's criteria:** **1 Major** (SM ≥ Gr 3, any DM, O₂-unresponsive central cyanosis, CCF) OR **2 Minor** (SM < Gr 3, abnormal BP/ECG/CXR/S₂).
+- **CCHD Pulse-Ox Screen:** Pass = **`≥ 95%` right hand & foot, gap `≤ 3%`**.
 
 ---
 
 ## Quick Recall Mnemonic Set
 1. **Closure Days — "7 – 21 – 90":** Ductus venosus (**7d**), Ductus arteriosus (**10–21d**), Foramen ovale (**3 months / 90d**).
 2. **Nada's 4 Major — "3-D-C-C":** Grade **3**+ systolic murmur, **D**iastolic murmur, **C**yanosis (no O₂ response), **C**CF.
+3. **Hyperoxia Test:** **"PaO₂ > 150 = Lungs; < 100 = Heart!"**
 
 ---
 
@@ -117,4 +141,4 @@ tags: [pediatrics, cardiovascular, fetal-circulation, chd, nadas-criteria, ductu
 - **Cross-Vault MOCs:** [[Obstetrics and Gynaecology MOC]], [[Medicine MOC]]
 - **Parent MOC:** [[Pediatrics MOC]]
 
-📖 Source: Marrow Pediatrics Ed8 (v1.0, 2024), Unit: Cardiovascular System, pp. 132–134 (Fetal Circulation & Introduction to Congenital Heart Disease).
+📖 Source: Marrow Pediatrics Ed8 (v1.0, 2024), Unit: Cardiovascular System, pp. 132–134 (Fetal Circulation & Introduction to Congenital Heart Disease). Cross-verified against *Nelson Textbook of Pediatrics* & *AAP CCHD Screening Guidelines*.

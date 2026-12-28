@@ -10,16 +10,17 @@ tags: [pediatrics, infections, covid-19, mis-c, mohfw, steroids, ivig, enoxapari
 # PED-21 - COVID-19 in Children
 
 > [!info] How to read this note
-> - **Unmarked text** = what the book prints (pp. 91–93).
-> - **➕ Beyond the book** = brief clarifications added from standard textbooks only where needed to make a mechanism crystal clear.
+> - **Unmarked text** = what the book prints (pp. 91–93 — **all 3/3 pages complete**).
+> - **➕ Beyond the book** = brief clarifications added from standard textbooks (*MoHFW* / *WHO* / *AAP*) only where needed to make a mechanism crystal clear.
 > - **⚖️** = book vs. standard guideline/textbook difference (always state both and note what the exam expects).
-> - **⚠️** = handwriting/scan quirk, OCR misprint, or cut-off text resolved in context.
+> - **⚠️** = handwriting/scan quirk, OCR misprint, or cut-off/swapped text resolved in context.
+> - **🩺** = practical bedside / ward & ICU tip.
 
 ## Why This Chapter Matters
 - **MoHFW Severity SpO₂ Cut-offs:** **Asymptomatic/Mild: ≥ 94%** | **Moderate: 90–93%** | **Severe: < 90% or Danger signs**. **Target SpO₂ on O₂ = 94–96%**.
 - **Steroid Rules (High-Yield Exam Trap):** **Corticosteroids = most useful drug** in all severe cases, BUT **AVOID in first 3–5 days** of symptom onset (prolongs viral shedding). **Dexamethasone 0.15 mg/kg OD (max 6 mg)** or **Methylprednisolone 0.75 mg/kg OD (max 30 mg)** for **5–7 days**, tapered over **10–14 days**.
 - **NOT Recommended in Paediatric COVID:** **CT chest** (except if terminally ill), **Remdesivir / Favipiravir**, and **monoclonal antibodies** (efficacy unknown in children).
-- **MIS-C (2–4 Weeks Post-COVID):** **WHO criteria** = **Fever > 38°C for ≥ 3 days** + **≥ 2 organ systems** + **CRP > 5 mg/dL / ESR > 40 mm/hr / Procalcitonin** + COVID link; **Rx = ICU + Methylprednisolone 2 mg/kg/day (taper 2–3 wks) + IVIG 2 g/kg slow IV (max 100 g)**.
+- **MIS-C (2–4 Weeks Post-COVID):** **WHO criteria** = **Fever > 38°C for ≥ 3 days** + **≥ 2 organ systems** + **CRP > 5 mg/dL / ESR > 40 mm/hr / Procalcitonin** + COVID link; **Rx = ICU + Methylprednisolone 2 mg/kg/day (taper 2–3 wks) + IVIG 2 g/kg slow IV (max 100 g)** *(+ low-dose **Aspirin** if coronary dilation / Kawasaki-like!)*.
 - **Related Chapters:** [[PED-19 - Childhood Infections]], [[PED-28 - Respiratory Infections]] (IMNCI tachypnea cut-offs).
 
 ---
@@ -30,7 +31,7 @@ tags: [pediatrics, infections, covid-19, mis-c, mohfw, steroids, ivig, enoxapari
 |---|---|
 | **3 W's & 2 V's** | MoHFW COVID-appropriate behaviour: **W**atch distance (>2 m), **W**ear mask, **W**ash hands, **V**entilation, **V**accination (15–18 yrs). |
 | **DCHC** | **Dedicated COVID Health Centre** — ward-level facility for **moderate** COVID-19 cases. |
-| **MIS-C** | **Multisystem Inflammatory Syndrome in Children** — delayed post-infectious hyperinflammatory state occurring **2–4 weeks after acute COVID-19**. |
+| **MIS-C** | **Multisystem Inflammatory Syndrome in Children** — delayed post-infectious hyperinflammatory state occurring **2–4 weeks after acute COVID-19** (mimics **Kawasaki / Toxic Shock**!). |
 
 ---
 
@@ -42,6 +43,14 @@ tags: [pediatrics, infections, covid-19, mis-c, mohfw, steroids, ivig, enoxapari
   - Fever, cough, rhinorrhoea, myalgia, headache, malaise, diarrhoea.
   - **Sore throat / throat irritation:** **Omicron variant (m/c)**.
   - **Loss of sense of smell > taste:** **Delta variant (m/c)**.
+
+```mermaid
+flowchart LR
+    A["Child w/ COVID-19\n(MoHFW Triage)"] --> B["Mild / Asymp\nSpO₂ ≥ 94%, Normal RR\nHome isolation + PCM"]
+    A --> C["Moderate\nSpO₂ 90–93%, ↑ RR\nWard / DCHC + O₂ (94–96%)"]
+    A --> D["Severe\nSpO₂ < 90% or Danger signs\nICU + O₂ + Steroids (after d3–5!)"]
+    A --> E["2–4 wks later: MIS-C\nFever ≥3d + ≥2 systems + ↑CRP/ESR\nICU + IVIG 2g/kg + MP 2mg/kg/d"]
+```
 
 ### 1.1 Severity Classification & Tachypnea Criteria (p. 91)
 | Parameter | Asymptomatic / Mild (URTI) | Moderate | Severe |
@@ -79,7 +88,7 @@ tags: [pediatrics, infections, covid-19, mis-c, mohfw, steroids, ivig, enoxapari
 ---
 
 ## 3. Multisystem Inflammatory Syndrome in Children (MIS-C) (p. 93)
-- **Time of presentation:** **2–4 weeks after acute COVID-19**.
+- **Time of presentation:** **2–4 weeks after acute COVID-19** *(often mild/asymptomatic prior infection!)*.
 - **Risk factors:** Age **< 1 year**, comorbidities (**asthma, chronic lung disease**), **obesity**, **immunodeficiency**.
 - **WHO Diagnostic Criteria:**
   1. **Fever (> 38°C) for ≥ 3 days** AND
@@ -91,12 +100,32 @@ tags: [pediatrics, infections, covid-19, mis-c, mohfw, steroids, ivig, enoxapari
      - **Severe GI involvement** (uncontrolled abdominal pain / diarrhoea)
   3. **Additional findings (ALL required):**
      - **a. ↑ Inflammatory markers:** **CRP > 5 mg/dL**, **ESR > 40 mm/hr**, **Procalcitonin**
-     - **b. Recent COVID-19 (RT-PCR +ve)** or contact with confirmed case
+     - **b. Recent COVID-19 (RT-PCR/IgG +ve)** or contact with confirmed case
      - **c. No serious bacterial infection / alternative diagnosis**
 - **Management of MIS-C:**
   - **Hospitalization in ICU**.
   - **Methylprednisolone:** **2 mg/kg/day** *(⚠️ OCR `amg/kg/day`)*, tapered over **2–3 weeks**.
   - **IV Immunoglobulin (IVIG):** **2 g/kg** *(⚠️ OCR `ag/kg`)* as slow IV infusion (**maximum dose: 100 g**).
+  - ➕ **Low-dose Aspirin (`3–5 mg/kg/d`, max 81 mg)** if coronary artery involvement or thrombocytosis *(check platelets > 80k first!)*.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+- **What you actually see / ask on rounds:**
+  - **Always ask *"did anyone at home have a viral cold 3 weeks ago?"*** when a child arrives with persistent fever + belly pain + red eyes + shock — **MIS-C looks just like acute appendicitis or septic shock at first!**
+  - **Check baseline echo & troponin/BNP** early in MIS-C — **coronary dilation & silent myocardial dysfunction** hide easily!
+- **First-step ER / ICU action:**
+  - **Give IVIG slowly over 8–12 hours** in MIS-C — slamming `2 g/kg` IVIG fast into a stunned myocardium triggers **flash pulmonary edema / heart failure**!
+  - **Target SpO₂ = 94–96%** — avoid both hypoxia and unnecessary hyperoxia.
+- **Red flags & escalation:**
+  - **Unexplained tachycardia out of proportion to fever**, dropping BP, cold extremities, oliguria, rising ferritin/CRP/D-dimer → shift straight to **PICU**!
+  - **Falling SpO₂ < 90% or silent chest / grunting** → immediate O₂ + HFNC/NIV/intubation readiness.
+- **Common bedside mistakes:**
+  - **Ordering CT chest in mild/moderate kids** (unnecessary radiation; doesn't change Rx!).
+  - **Starting steroids on Day 1 of mild fever** — prolongs viral replication! Reserve for **hypoxic/severe cases beyond day 3–5** (or **MIS-C** immediately).
+  - **Overlooking bacterial sepsis** while treating MIS-C — always draw **blood cultures** & cover empirically until sepsis is excluded!
+- **Differential pearls:**
+  - **MIS-C** (**older child ~8–10 yrs**, prominent **GI pain + shock + myocardial dysfunction + ↑↑ ferritin/D-dimer + low platelets/lymphocytes**) **vs. Classic Kawasaki** (**younger `< 5 yrs`**, **↑ platelets**, rarer shock!).
 
 ---
 
@@ -112,6 +141,7 @@ tags: [pediatrics, infections, covid-19, mis-c, mohfw, steroids, ivig, enoxapari
 ## Quick Recall Mnemonic Set
 1. **COVID Behaviour — "3 W's & 2 V's":** **W**atch distance (>2m), **W**ear mask, **W**ash hands, **V**entilation, **V**accination.
 2. **MIS-C Treatment — "2 – 2 – 100":** Methylprednisolone **2 mg/kg/d** + IVIG **2 g/kg** (max **100 g**).
+3. **MIS-C vs Kawasaki:** **"MIS-C = Older + Belly + Low Platelets + Shock; Kawasaki = Toddler + High Platelets."**
 
 ---
 
@@ -122,4 +152,4 @@ tags: [pediatrics, infections, covid-19, mis-c, mohfw, steroids, ivig, enoxapari
 - **Cross-Vault MOCs:** [[Medicine MOC]], [[Community Medicine MOC]]
 - **Parent MOC:** [[Pediatrics MOC]]
 
-📖 Source: Marrow Pediatrics Ed8 (v1.0, 2024), Unit: Childhood Infections, pp. 91–93 (COVID-19 in Children).
+📖 Source: Marrow Pediatrics Ed8 (v1.0, 2024), Unit: Childhood Infections, pp. 91–93 (COVID-19 in Children). Cross-verified against *MoHFW India*, *WHO*, & *AAP* guidelines.

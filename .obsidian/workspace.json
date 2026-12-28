@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obgy obsidian/OBG-50 - Gametogenesis.md",
+                "file": "pediatrics obsidian/PED-02 - Neonatal Resuscitation.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "OBG-50 - Gametogenesis"
+              "title": "PED-02 - Neonatal Resuscitation"
             }
           }
         ]
@@ -193,6 +193,11 @@
   },
   "active": "6d08d94bfe49f6ca",
   "lastOpenFiles": [
+    "pediatrics obsidian/PED-01 - Normal Newborn.md",
+    "pediatrics obsidian/attachments/PED-07-atnr.jpg",
+    "pediatrics obsidian/attachments/PED-07-moro-reflex.jpg",
+    "pediatrics obsidian/attachments/PED-04-rds-xray.png",
+    "obgy obsidian/OBG-50 - Gametogenesis.md",
     "obgy obsidian/OBG-51 - Fertilization and Implantation.md",
     "obgy obsidian/OBG-83 - Ectopic Pregnancy Part 1.md"
   ]
