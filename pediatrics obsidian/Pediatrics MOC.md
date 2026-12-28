@@ -20,8 +20,8 @@ tags: [pediatrics, moc, neet-pg, inicet]
 > - **Batch 9 (Ch 34–38, Genitourinary System, pp. 152–173):** ✅ Complete
 > - **Batch 10 (Ch 39–42, Nervous System, pp. 174–197):** ✅ Complete
 > - **Batch 11 (Ch 43–46, Endocrine System, pp. 198–213):** ✅ Complete
-> - **Batch 12 (Ch 47–49, Malignancies & Rheumatology, pp. 214–233):** ⏳ Pending
-> - **Batch 13 (Ch 50–54, Haematology & Miscellaneous, pp. 234–258):** ⏳ Pending
+> - **Batch 12 (Ch 47–49, Malignancies & Rheumatology, pp. 214–233):** ✅ Complete
+> - **Batch 13 (Ch 50–54, Haematology & Miscellaneous, pp. 234–258):** ✅ Complete
 
 ---
 
@@ -114,18 +114,18 @@ tags: [pediatrics, moc, neet-pg, inicet]
 ## Unit 11: Childhood Malignancies & Rheumatology (pp. 214–233)
 | Chapter | Title | Printed Pages | Status |
 |---|---|---|---|
-| **PED-47** | [[PED-47 - Hematological Malignancies]] | pp. 214–221 | ⏳ Pending |
-| **PED-48** | [[PED-48 - Solid Tumours in Children]] | pp. 222–225 | ⏳ Pending |
-| **PED-49** | [[PED-49 - Rheumatic Disorders of Childhood]] | pp. 226–233 | ⏳ Pending |
+| **PED-47** | [[PED-47 - Hematological Malignancies]] | pp. 214–221 | ✅ Done |
+| **PED-48** | [[PED-48 - Solid Tumours in Children]] | pp. 222–225 | ✅ Done |
+| **PED-49** | [[PED-49 - Rheumatic Disorders of Childhood]] | pp. 226–233 | ✅ Done |
 
 ## Unit 12: Haematology & Miscellaneous (pp. 234–258)
 | Chapter | Title | Printed Pages | Status |
 |---|---|---|---|
-| **PED-50** | [[PED-50 - Approach to Anemia in Children and Nutritional Anemia]] | pp. 234–239 | ⏳ Pending |
-| **PED-51** | [[PED-51 - Congenital Hemolytic Anemia]] | pp. 240–246 | ⏳ Pending |
-| **PED-52** | [[PED-52 - Bleeding Disorders]] | pp. 247–251 | ⏳ Pending |
-| **PED-53** | [[PED-53 - Paediatric Resuscitation]] | pp. 252–254 | ⏳ Pending |
-| **PED-54** | [[PED-54 - Shock]] | pp. 255–258 | ⏳ Pending |
+| **PED-50** | [[PED-50 - Approach to Anemia in Children and Nutritional Anemia]] | pp. 234–239 | ✅ Done |
+| **PED-51** | [[PED-51 - Congenital Hemolytic Anemia]] | pp. 240–246 | ✅ Done |
+| **PED-52** | [[PED-52 - Bleeding Disorders]] | pp. 247–251 | ✅ Done |
+| **PED-53** | [[PED-53 - Paediatric Resuscitation]] | pp. 252–254 | ✅ Done |
+| **PED-54** | [[PED-54 - Shock]] | pp. 255–258 | ✅ Done |
 
 ---
 
