@@ -38,6 +38,12 @@ tags: [pediatrics, infections, torch, congenital-rubella, cmv, toxoplasmosis, co
 ---
 
 ## 1. General Aspects, CRS, CMV & Toxoplasmosis (pp. 85–88)
+
+![[PED-20-torch-spotters.svg]]
+*4 classic TORCH spotter profiles (Toxoplasmosis, CMV, Congenital Rubella, Congenital Syphilis) + CT calcification rule (`CMV = periventricular` vs. `Toxo = diffuse`). Verified vector diagram.*
+
+![[PED-20-rubella-cataract.jpg]]
+*Bilateral **white pearly cataracts** in Congenital Rubella Syndrome (Gregg triad: cataract + SNHL + PDA). Source: [CDC PHIL #4284 / Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:Cataracts_due_to_Congenital_Rubella_Syndrome_(CRS)_PHIL_4284_lores.jpg).*
 - **General (p. 85):** Primary maternal infection = m/c transmitted; Secondary/reactivation = Syphilis, CMV. **1st trimester** = highest teratogenicity (organ anomalies). **Antenatal:** **IUGR (m/c)**, IUD, preterm, abortions. **Postnatal:** BM suppression (anemia, thrombocytopenia), HSM, lymphadenopathy, jaundice.
 
 ```mermaid
@@ -58,6 +64,9 @@ flowchart TD
 ---
 
 ## 2. Congenital Varicella, Syphilis, Zika & Parvovirus B19 (pp. 88–90)
+
+![[PED-20-hutchinson-teeth.jpg]]
+*Notched, peg/barrel-shaped **Hutchinson incisors** — hallmark late sign of congenital syphilis (part of Hutchinson triad with interstitial keratitis & 8th nerve deafness). Source: [CDC PHIL #2385 / Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:Hutchinson_teeth_congenital_syphilis_PHIL_2385.rsh.jpg).*
 - **Congenital Varicella (p. 88):** **2nd trimester (13–20 wks)** → **cerebral atrophy, microcephaly, limb hypoplasia, dermatomal cicatrix**. **Perinatal Varicella (more common):** **5 days before to 2 days after delivery** → **VZIG > IVIg** immediately at birth; **Acyclovir** if lesions (+).
 - **Congenital Syphilis (pp. 88–89):** Unique: **Recurrent abortion / stillbirth**; Risk: **> 4 months (2nd tri)**.
   - **Early (< 2 yrs):** **1st: Snuffles (hemorrhagic rhinitis — highly contagious!)** → **2nd: Pemphigus syphiliticus** (palms/soles vesiculobullous rash) → **3rd: Bone metaphysis** (osteochondritis, periostitis → **Parrot's pseudoparalysis** + limb edema + **Wimberger's sign**).

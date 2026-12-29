@@ -42,6 +42,9 @@ tags: [pediatrics, cns, ntd, spina-bifida, anencephaly, neuronal-migration, aica
 - **Pathology:** **Anterior neuropore** (normal closure **24 days**) → failure = **Cranial NTDs** | **Posterior neuropore** (normal closure **26 days**) → failure = **Caudal NTDs**.
 
 ### 1.1 Caudal NTDs (p. 174)
+
+![[PED-39-spina-bifida.jpg]]
+*Open lumbosacral **spina bifida / myelomeningocele** defect (historical Wellcome medical illustration). Prevented with preconceptional folic acid! Source: [Wellcome Collection / Wikimedia Commons (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:Child_with_spina_bifida_in_the_lumbo-sacral_region_Wellcome_L0062486.jpg).*
 1. **Spina Bifida Occulta:** Asymptomatic; intact skin (occult), may have **dimple / swelling / tuft of hair** over defect; underdeveloped posterior vertebral arch with **intact spinal cord & meninges** *(normal AFP!)*.
 2. **Meningocele:** Herniation of **meninges** forming a **CSF-filled cavity** → **Transillumination test (+)** *(usually normal neurology!)*.
 3. **Meningomyelocele:** Contains **spinal cord & neural elements** — **most severe caudal NTD**.
@@ -73,6 +76,9 @@ tags: [pediatrics, cns, ntd, spina-bifida, anencephaly, neuronal-migration, aica
 ---
 
 ## 3. Hydrocephalus (pp. 177–179)
+
+![[PED-39-hydrocephalus-ct.jpg]]
+*Non-contrast CT head (axial, bone, coronal, sagittal) showing severe chronic **obstructive hydrocephalus** with massive ventriculomegaly and thinned cortical mantle. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Langjaehrig_bestehender_Hydrocephalus_48M_-_CT_-_001.jpg).*
 
 ```mermaid
 flowchart TD

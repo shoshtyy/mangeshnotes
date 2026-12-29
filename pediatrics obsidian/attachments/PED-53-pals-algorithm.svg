@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Pediatric Resuscitation (PALS) — Arrest &amp; Airway Cheat Sheet</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Compression Ratios · Shockable vs. Non-Shockable · Drug Doses · ET Tube Formulas (PED-53)</text>
+
+  <!-- CPR Top Strip -->
+  <rect x="35" y="100" width="1130" height="84" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600" y="129" text-anchor="middle" fill="#1E40AF" font-size="16" font-weight="700">HIGH-QUALITY PEDIATRIC CPR (Check Pulse ≤ 10 sec — Brachial in Infant, Carotid in Child)</text>
+  <text x="600" y="160" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="600">Rate: 100–120/min  ·  Depth: 1/3 AP chest (4 cm infant, 5 cm child)  ·  1 Rescuer: 30:2  ·  2 Rescuers: 15:2  ·  Intubated: Continuous + 20–30 breaths/min</text>
+
+  <!-- Left: Shockable -->
+  <rect x="35" y="206" width="550" height="295" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+  <rect x="35" y="206" width="550" height="48" rx="14" fill="#DC2626"/>
+  <rect x="35" y="238" width="550" height="16" fill="#DC2626"/>
+  <text x="310" y="238" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700">⚡ SHOCKABLE: VF / Pulseless VT</text>
+
+  <text x="58" y="286" fill="#991B1B" font-size="15.5" font-weight="700">1. Defibrillate #1:  2 J/kg  →  Resume CPR 2 min immediately!</text>
+  <line x1="58" y1="302" x2="560" y2="302" stroke="#FEE2E2"/>
+  <text x="58" y="330" fill="#991B1B" font-size="15.5" font-weight="700">2. Defibrillate #2:  4 J/kg  →  CPR 2 min + EPINEPHRINE</text>
+  <text x="76" y="352" fill="#475569" font-size="13.5">IV/IO Epi: 0.01 mg/kg (0.1 mL/kg of 1:10,000) q3–5 min</text>
+  <line x1="58" y1="368" x2="560" y2="368" stroke="#FEE2E2"/>
+  <text x="58" y="396" fill="#991B1B" font-size="15.5" font-weight="700">3. Defibrillate #3+: ≥ 4 J/kg (max 10 J/kg)  →  CPR + Antiarrhythmic</text>
+  <text x="76" y="420" fill="#475569" font-size="13.5">Amiodarone 5 mg/kg IV/IO  OR  Lidocaine 1 mg/kg IV/IO</text>
+  <rect x="55" y="440" width="510" height="44" rx="8" fill="#FEF2F2"/>
+  <text x="310" y="467" text-anchor="middle" fill="#991B1B" font-size="14" font-weight="700">Use AED with pediatric attenuator if &lt; 8 yr (or adult pads OK!)</text>
+
+  <!-- Right: Non-Shockable -->
+  <rect x="615" y="206" width="550" height="295" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+  <rect x="615" y="206" width="550" height="48" rx="14" fill="#0D9488"/>
+  <rect x="615" y="238" width="550" height="16" fill="#0D9488"/>
+  <text x="890" y="238" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700">NON-SHOCKABLE: Asystole / PEA</text>
+
+  <text x="638" y="286" fill="#0F766E" font-size="15.5" font-weight="700">1. NO SHOCK! Resume CPR 2 min + EPINEPHRINE ASAP</text>
+  <text x="656" y="308" fill="#475569" font-size="13.5">IV/IO Epi: 0.01 mg/kg (0.1 mL/kg of 1:10,000) q3–5 min</text>
+  <line x1="638" y1="324" x2="1140" y2="324" stroke="#CCFBF1"/>
+  <text x="638" y="352" fill="#0F766E" font-size="15.5" font-weight="700">2. Reassess rhythm every 2 min (minimize pauses &lt; 10s)</text>
+  <line x1="638" y1="368" x2="1140" y2="368" stroke="#CCFBF1"/>
+  <text x="638" y="396" fill="#0F766E" font-size="15.5" font-weight="700">3. Hunt REVERSIBLE CAUSES — "H's &amp; T's":</text>
+  <text x="656" y="420" fill="#334155" font-size="13.5"><tspan font-weight="700">H's:</tspan> Hypovolemia · Hypoxia · H⁺ (acidosis) · Hypo/HyperK⁺ · Hypothermia</text>
+  <text x="656" y="442" fill="#334155" font-size="13.5"><tspan font-weight="700">T's:</tspan> Tension pneumo · Tamponade · Toxins · Thrombosis (pulm / cor.)</text>
+  <rect x="635" y="452" width="510" height="34" rx="8" fill="#F0FDFA"/>
+  <text x="890" y="474" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="700">Symptomatic Bradycardia HR &lt; 60 despite O₂/ventilation → Start CPR!</text>
+
+  <!-- Bottom Strip: Airway & Access Formulas -->
+  <rect x="35" y="522" width="550" height="126" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="58" y="553" fill="#92400E" font-size="15.5" font-weight="700">ENDOTRACHEAL TUBE FORMULAS (Age 1–10 yr)</text>
+  <text x="58" y="581" fill="#78350F" font-size="14.5">• <tspan font-weight="700">Cuffed ET ID (mm):</tspan> (Age in yr / 4) + 3.5</text>
+  <text x="58" y="606" fill="#78350F" font-size="14.5">• <tspan font-weight="700">Uncuffed ET ID (mm):</tspan> (Age in yr / 4) + 4</text>
+  <text x="58" y="631" fill="#78350F" font-size="14.5">• <tspan font-weight="700">Depth at lip (cm):</tspan> 3 × ET internal diameter  (or Age/2 + 12)</text>
+
+  <rect x="615" y="522" width="550" height="126" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="638" y="553" fill="#0F172A" font-size="15.5" font-weight="700">KEY PALS EMERGENCY NUMBERS</text>
+  <text x="638" y="581" fill="#334155" font-size="14.5">• <tspan font-weight="700">SVT (unstable):</tspan> Sync cardioversion 0.5–1 J/kg → 2 J/kg</text>
+  <text x="638" y="606" fill="#334155" font-size="14.5">• <tspan font-weight="700">SVT (stable):</tspan> Vagal → Adenosine 0.1 mg/kg (max 6 mg)</text>
+  <text x="638" y="631" fill="#334155" font-size="14.5">• <tspan font-weight="700">IO access:</tspan> Proximal tibia (2 cm below &amp; medial to tuberosity)</text>
+</svg>

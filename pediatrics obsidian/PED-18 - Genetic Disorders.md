@@ -42,6 +42,12 @@ tags: [pediatrics, genetics, down-syndrome, edwards, patau, turner, noonan, klin
 ## 1. Aneuploidies — Autosomal Trisomies (pp. 73–75)
 
 ### 1.1 Down Syndrome (Trisomy 21) (pp. 73–74)
+
+![[PED-18-brushfield-spots.jpg]]
+*Classic **Down syndrome** infant showing **Brushfield spots** (whitish iris speckles), epicanthal folds, upslanting palpebral fissures, and flat nasal bridge. Source: [Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:Brushfield_eyes.jpg).*
+
+![[PED-18-trisomy21-karyotype.png]]
+*Karyotype of **Trisomy 21 (`47,XY,+21`)** highlighting the extra copy of chromosome 21. Source: [Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:21_trisomy_-_Down_syndrome.png).*
 - **Epidemiology:** **Most common trisomy**.
 - **Pathogenesis:**
   1. **Maternal meiotic non-disjunction (95%):** Non-separation of chromosome during meiosis (usually **Maternal Meiosis I!**) — **m/c genetic cause for Down's**.
@@ -94,6 +100,9 @@ tags: [pediatrics, genetics, down-syndrome, edwards, patau, turner, noonan, klin
 ---
 
 ## 2. Sex Chromosome Aneuploidies & Noonan Syndrome (pp. 75–76)
+
+![[PED-18-chromosomal-syndromes.svg]]
+*5-card chromosomal syndrome spotter grid: Down (T21), Edwards (T18), Patau (T13), Turner (`45,X`), and Klinefelter (`47,XXY`). Verified vector diagram.*
 
 ### 2.1 Turner Syndrome (pp. 75–76)
 - **Karyotype:** **45,X0 / monosomy X (57%)** > **mosaicism (29%)** > **partial monosomy X (14%)** *(ring / iso-chromosome X)*.

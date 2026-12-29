@@ -37,6 +37,12 @@ tags: [pediatrics, endocrine, delayed-puberty, precocious-puberty, ais, 5-alpha-
 ---
 
 ## 1. Delayed Puberty (pp. 208–209)
+
+![[PED-45-tanner-female.jpg]]
+*Classic **Tanner Sexual Maturity Rating (SMR) Stages 1–5 — Female** (pubic hair, lateral profile, breast staging & mean ages; clinical textbook reference). Source: [Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:Tanner_scale_female.jpg).*
+
+![[PED-45-tanner-male.png]]
+*Classic **Tanner Sexual Maturity Rating (SMR) Stages 1–5 — Male** (genital & pubic hair staging; clinical textbook reference). Source: [Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:Male_genitalia_five_Tanner_stages.png).*
 - **Definitions:** Males: no pubertal change (testes `< 4 mL`) **> 14 yrs** | Females: no thelarche **> 13 yrs**, OR no menarche by **16 yrs** *(⚖️ modern: 15 yrs)* / **> 5 yrs after thelarche**.
 - **Overall m/c cause:** **Constitutional delay in growth and puberty** (*normal adult height!* — see [[PED-10 - Abnormalities of Stature]]).
 - **Central (Hypogonadotropic — ↓ LH, ↓ FSH):** **Kallmann** (*anosmia + cleft!*), **Prader-Willi**, **Laurence-Moon-Bardet-Biedl**, CNS trauma/histiocytosis/sarcoidosis.

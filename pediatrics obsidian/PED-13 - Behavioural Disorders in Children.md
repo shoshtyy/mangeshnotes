@@ -40,6 +40,9 @@ tags: [pediatrics, growth-development, behavioural-disorders, breath-holding-spe
 
 ## 1. Breath Holding Spells, Bruxism & Pica (pp. 53–54)
 
+![[PED-13-behavioural-disorders.svg]]
+*High-yield childhood behavioural spotters: Cyanotic vs. Pallid breath-holding spells, Enuresis, ADHD, Pica, and Tourette/tics. Verified vector diagram.*
+
 ### 1.1 Breath Holding Spells (BHS) (p. 53)
 - **Nature:** **Reflex event** (benign, spontaneous resolution).
 - **Age of involvement:** Begins by **6 months** → Peaks by **2 years** → Persists till **5 years** *(⚠️ OCR clipped "5")*.

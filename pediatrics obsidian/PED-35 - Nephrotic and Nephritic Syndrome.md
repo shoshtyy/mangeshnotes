@@ -37,6 +37,9 @@ tags: [pediatrics, genitourinary, nephrotic-syndrome, mcd, srns, psgn, iga-nephr
 
 ## 1. Nephrotic Syndrome (pp. 156–158)
 
+![[PED-35-nephrotic-vs-nephritic.svg]]
+*Side-by-side comparison of **Nephrotic** ("leaky filter") vs. **Nephritic** ("inflamed filter") syndromes, ISPN steroid regimen, biopsy triggers & low-C3 differential. Verified vector diagram.*
+
 ```mermaid
 flowchart TD
     A["Child 2–6 yrs w/ Anasarca +\nProteinuria 3+/4+ (P:C > 2) + Alb < 3"] --> B["1st Episode MCD (No biopsy!)\nPrednisolone 2 mg/kg/d × 6 wk\n→ 1.5 mg/kg alt-day × 6 wk"]

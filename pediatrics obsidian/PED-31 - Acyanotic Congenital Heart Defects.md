@@ -38,6 +38,9 @@ tags: [pediatrics, cardiovascular, acyanotic-chd, vsd, asd, pda, coarctation-of-
 
 ## 1. Classification & Ventricular Septal Defect (VSD) (pp. 135–137)
 
+![[PED-31-acyanotic-chd.jpg]]
+*4-panel acyanotic CHD spotter poster: **ASD**, **VSD**, **PDA**, and **Coarctation of Aorta** (shunt arrows, murmurs, CXR signs & associations). Custom study diagram verified against Marrow Pediatrics Ed8 pp. 135–140.*
+
 ```mermaid
 flowchart LR
     A["Acyanotic CHD\n(Pink initially!)"] --> B["VSD (m/c 25%)\nPansystolic murmur 4th LICS\nClose if CCF / Qp:Qs > 2:1 / AR"]
@@ -87,6 +90,9 @@ flowchart LR
 ---
 
 ## 4. Coarctation of Aorta (pp. 139–140)
+
+![[PED-31-coa-diagram.png]]
+*Anatomical close-up of **Coarctation of the Aorta** showing focal aortic narrowing distal to the left subclavian artery (classic juxtaductal indentation). Source: [Blausen / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:Blausen_0243_CoarctationofAorta_CloseUp.png).*
 - **m/c location:** **Juxtaductal** (near ductus arteriosus). *(Classic association: **Turner syndrome 45,X**!)*
 - **Features:**
   - **Near-complete (uncommon):** Severely restricted flow → **shock in neonates** (once PDA closes!).

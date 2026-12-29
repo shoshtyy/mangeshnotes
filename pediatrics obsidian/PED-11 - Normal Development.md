@@ -41,6 +41,9 @@ tags: [pediatrics, growth-development, milestones, gross-motor, fine-motor, lang
 
 ## 1. Gross Motor & Fine Motor Milestones (pp. 47–48)
 
+![[PED-11-milestones-matrix.jpg]]
+*High-yield developmental milestones matrix across Gross Motor, Fine Motor (with 3/4/5-yr copied shapes), Language, and Social domains (3 mo → 5 yr). Custom study diagram verified against Marrow Pediatrics Ed8 pp. 47–49.*
+
 ### 1.1 Gross Motor Milestones (Cephalo-caudal) (p. 47)
 | Age | Milestone Attained |
 |---|---|

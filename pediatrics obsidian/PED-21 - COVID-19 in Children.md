@@ -88,6 +88,9 @@ flowchart LR
 ---
 
 ## 3. Multisystem Inflammatory Syndrome in Children (MIS-C) (p. 93)
+
+![[PED-21-misc-vs-kawasaki.jpg]]
+*Side-by-side comparison of **MIS-C (COVID-19)** vs. **Kawasaki Disease** (age, shock vs. aneurysms, platelets ↓ vs. ↑, labs & Rx). Custom study diagram verified against Marrow Pediatrics Ed8 p. 93 & AAP/ACR.*
 - **Time of presentation:** **2–4 weeks after acute COVID-19** *(often mild/asymptomatic prior infection!)*.
 - **Risk factors:** Age **< 1 year**, comorbidities (**asthma, chronic lung disease**), **obesity**, **immunodeficiency**.
 - **WHO Diagnostic Criteria:**

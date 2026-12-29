@@ -99,6 +99,12 @@ flowchart TD
 ---
 
 ## 3. Scurvy (p. 72)
+
+![[PED-17-scurvy-frogleg.jpg]]
+*Classic **frog-leg / pseudoparalysis posture** in childhood scurvy due to painful subperiosteal hemorrhages. Source: [Wikimedia Commons (CC BY 2.5)](https://commons.wikimedia.org/wiki/File:ASM-30-325-g001.jpg).*
+
+![[PED-17-scorbutic-rosary.jpg]]
+***Scorbutic rosary** — sharp/angulated beading at costochondral junctions (compare with the smoother, wider rachitic rosary). Source: [Wikimedia Commons (CC BY 2.5)](https://commons.wikimedia.org/wiki/File:ASM-30-325-g002.jpg).*
 - **Cause:** **Vitamin C deficiency** (needed for **proline & lysine hydroxylation** → mature collagen, wound healing, osteoid/trabeculae, iron absorption).
 - **Etiology:** Diet lacking citrus fruits / green vegetables; **boiled / evaporated cow's milk** without fruits/vegetables *(heat destroys Vit C!)*.
 - **Clinical Features:** Irritability, ↓ appetite, anemia, **spongy bleeding gums**, **perifollicular hemorrhage + corkscrew hair**, **subperiosteal bleeding → severe pain → pseudoparalysis (frog-leg posture)**, **painful sharp/angulated rosary**.

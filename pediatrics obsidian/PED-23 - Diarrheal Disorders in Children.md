@@ -38,6 +38,9 @@ tags: [pediatrics, git, diarrhea, ors, dehydration, plan-a-b-c, holliday-segar, 
 ---
 
 ## 1. Acute Diarrhea & Dehydration Assessment (p. 98)
+
+![[PED-23-who-dehydration-ors.jpg]]
+*WHO triage plans (**Plan A / B / C**), IV Ringer's lactate timelines (`<12m` vs. `≥12m`), **Low-Osmolarity ORS (`245 mOsm/L`)**, and 14-day zinc dosing. Custom study diagram verified against Marrow Pediatrics Ed8 pp. 98–100 & WHO.*
 - **Etiology:** **m/c overall = Rotavirus** (other viruses: Norwalk, adeno, astro, calicivirus); **m/c bacteria = ETEC**; **Dysentery (diarrhea + blood) m/c = *Shigella flexneri***.
 
 | Parameter | No Dehydration (Plan A) | Some Dehydration (Plan B) | Severe Dehydration (Plan C) |

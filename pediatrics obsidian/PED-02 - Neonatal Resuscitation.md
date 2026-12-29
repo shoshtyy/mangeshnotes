@@ -40,6 +40,9 @@ tags: [pediatrics, neonatology, neonatal-resuscitation, nrp, golden-minute, mrso
 ---
 
 ## 1. Priority & Management Algorithm (p. 6)
+
+![[PED-02-nrp-golden-minute.jpg]]
+*NRP "Golden Minute" quick-recall poster: first 60 s triage, HR action ladder (`≥100` / `<100` MR. SOPA / `<60` 3:1 compressions + 100% O₂), epinephrine dose, and target SpO₂. Custom study diagram verified against Marrow Pediatrics Ed8 pp. 6–9 & AAP NRP 8th Ed.*
 - **Priority of management in newborn:** **1st: Respiration** (crying after birth) → **2nd: Temperature** → **3rd: Circulation**.
 - **4 Pre-birth questions** (predict & plan delivery outcome):
   1. **Term gestation?** *(expected gestational age?)*

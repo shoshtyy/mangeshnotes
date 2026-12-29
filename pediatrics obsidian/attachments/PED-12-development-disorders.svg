@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Disorders of Development — Quick Differential Grid</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">High-Yield NEET-PG / INI-CET Comparison + Developmental Red Flags (PED-12)</text>
+
+  <!-- Card 1: GDD -->
+  <rect x="35" y="102" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5"/>
+  <rect x="35" y="102" width="550" height="44" rx="14" fill="#2563EB"/>
+  <rect x="35" y="130" width="550" height="16" fill="#2563EB"/>
+  <text x="58" y="131" fill="#FFFFFF" font-size="18" font-weight="700">1. Global Developmental Delay (GDD)</text>
+  <text x="58" y="176" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#1D4ED8">Age cutoff:</tspan> &lt; 5 yrs (delay in ≥ 2 developmental domains)</text>
+  <text x="58" y="206" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#1D4ED8">≥ 5 yrs term:</tspan> Intellectual Disability (IQ &lt; 70)</text>
+  <text x="58" y="236" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#1D4ED8">Workup:</tspan> Vision + Hearing screen → Thyroid / Karyotype / MRI</text>
+  <rect x="55" y="256" width="510" height="52" rx="8" fill="#EFF6FF"/>
+  <text x="72" y="279" fill="#1E40AF" font-size="13.5" font-weight="700">⚠️ RED FLAG: Regression (LOSS of attained milestones)</text>
+  <text x="72" y="298" fill="#1E3A8A" font-size="13">Think neurodegenerative / metabolic / Rett / Landau-Kleffner!</text>
+
+  <!-- Card 2: ASD -->
+  <rect x="615" y="102" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="615" y="102" width="550" height="44" rx="14" fill="#0D9488"/>
+  <rect x="615" y="130" width="550" height="16" fill="#0D9488"/>
+  <text x="638" y="131" fill="#FFFFFF" font-size="18" font-weight="700">2. Autism Spectrum Disorder (ASD)</text>
+  <text x="638" y="176" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#0F766E">Core dyad:</tspan> Social-communication deficit + Repetitive behavior</text>
+  <text x="638" y="206" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#0F766E">Early clues:</tspan> No pointing (12m) · Poor eye contact · Echolalia</text>
+  <text x="638" y="236" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#0F766E">Screening:</tspan> M-CHAT-R at 18 &amp; 24 months (AAP)</text>
+  <rect x="635" y="256" width="510" height="52" rx="8" fill="#F0FDFA"/>
+  <text x="652" y="279" fill="#0F766E" font-size="13.5" font-weight="700">1st-line Rx: Early intensive behavioral therapy (ABA) + Speech</text>
+  <text x="652" y="298" fill="#115E59" font-size="13">FDA meds (irritability only): Risperidone · Aripiprazole</text>
+
+  <!-- Card 3: Rett -->
+  <rect x="35" y="347" width="550" height="210" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="347" width="550" height="44" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="375" width="550" height="16" fill="#7C3AED"/>
+  <text x="58" y="376" fill="#FFFFFF" font-size="18" font-weight="700">3. Rett Syndrome (MECP2 · X-Linked Dominant)</text>
+  <text x="58" y="421" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#6D28D9">Sex:</tspan> Almost ONLY GIRLS (usually lethal in males in utero)</text>
+  <text x="58" y="451" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#6D28D9">Course:</tspan> Normal till 6–18 mo → Rapid regression + Microcephaly</text>
+  <text x="58" y="481" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#6D28D9">Hallmark:</tspan> Midline hand-wringing / washing stereotypies</text>
+  <rect x="55" y="500" width="510" height="40" rx="8" fill="#F5F3FF"/>
+  <text x="72" y="525" fill="#5B21B6" font-size="13.5" font-weight="700">Also: Ataxia · Seizures · Breath-holding / hyperventilation · QT↑</text>
+
+  <!-- Card 4: Fragile X / Intellectual Disability -->
+  <rect x="615" y="347" width="550" height="210" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="615" y="347" width="550" height="44" rx="14" fill="#D97706"/>
+  <rect x="615" y="375" width="550" height="16" fill="#D97706"/>
+  <text x="638" y="376" fill="#FFFFFF" font-size="18" font-weight="700">4. Fragile X Syndrome (FMR1 · CGG Repeats)</text>
+  <text x="638" y="421" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#B45309">Rank:</tspan> m/c inherited cause of Intellectual Disability (#2 after Down)</text>
+  <text x="638" y="451" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#B45309">Facies:</tspan> Long narrow face · Large everted ears · Prominent jaw</text>
+  <text x="638" y="481" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#B45309">Post-pubertal:</tspan> Macroorchidism (large testes) · MVP</text>
+  <rect x="635" y="500" width="510" height="40" rx="8" fill="#FFFBEB"/>
+  <text x="652" y="525" fill="#92400E" font-size="13.5" font-weight="700">Genetic trap: Trinucleotide CGG expansion (&gt; 200) → Anticipation</text>
+
+  <!-- Bottom Red Flags Strip -->
+  <rect x="35" y="578" width="1130" height="72" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="600" y="605" text-anchor="middle" fill="#991B1B" font-size="15.5" font-weight="700">MILESTONE RED FLAGS — Refer Immediately For Evaluation!</text>
+  <text x="600" y="633" text-anchor="middle" fill="#7F1D1D" font-size="14.5" font-weight="600">No social smile: 3 mo  ·  No neck hold: 4–5 mo  ·  No sitting w/o support: 9 mo  ·  No single word: 16 mo  ·  No walking: 18 mo  ·  No 2-word phrase: 24 mo</text>
+</svg>

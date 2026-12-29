@@ -39,6 +39,9 @@ tags: [pediatrics, nutrition, breastfeeding, colostrum, preterm-feeding, hmo, mi
 ---
 
 ## 1. Initiation, Latch-On & Preterm Feeding (p. 57)
+
+![[PED-14-latch-correct-incorrect.png]]
+*Breastfeeding latch comparison: incorrect (shallow latch, lower lip tucked in) vs. correct (deep attachment, lower lip flanged outward). Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Breastfeeding_-_Incorrect_vs_Correct_Latch-On.png).*
 - **Initiation:** As early as possible — **within 1 hour after birth** *(golden hour — applies to normal vaginal delivery; as soon as stable after LSCS!)*.
 - **Duration:** **Exclusive breastfeeding up to 6 months**; continued breastfeeding up to **2 years** (with complementary feeds after 6 mo).
 - **4 Signs of Correct Latch-On (Good Attachment — Mnemonic: `C-A-L-M`):**

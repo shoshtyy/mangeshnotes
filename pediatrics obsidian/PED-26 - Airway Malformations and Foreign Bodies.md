@@ -41,6 +41,9 @@ tags: [pediatrics, respiratory, laryngomalacia, cle, cpam, pulmonary-sequestrati
 ## 1. Congenital Airway & Lung Malformations (pp. 115–117)
 
 ### 1.1 Laryngomalacia (p. 115)
+
+![[PED-26-laryngomalacia.jpg]]
+*Normal infant larynx vs. **laryngomalacia** showing the classic **omega-shaped epiglottis** collapsing inward on inspiration. Source: [Wikimedia Commons (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:LaryngomalaciaDrawing.jpg).*
 - **Epidemiology:** **m/c congenital malformation of larynx** *(m/c cause of stridor in infants!)*.
 - **Structures affected (Supraglottic):** Epiglottis, arytenoids, aryepiglottic folds → floppy structures fall over glottic opening during inspiration.
 - **Clinical features:** **Onset:** soon after birth / within 2 weeks; **intermittent inspiratory stridor** (worse when crying/agitated/after feeding); **postural variation:** **Supine ↑, Prone ↓**.
@@ -76,6 +79,9 @@ tags: [pediatrics, respiratory, laryngomalacia, cle, cpam, pulmonary-sequestrati
 ---
 
 ## 2. Foreign Bodies in the Airway (pp. 117–118)
+
+![[PED-26-stridor-localization.svg]]
+*Airway obstruction localization by stridor phase (Inspiratory = extrathoracic, Biphasic = glottic/subglottic, Expiratory = intrathoracic) + Foreign Body aspiration triad. Verified vector diagram.*
 - **Paediatric emergency** | **Age:** usually **< 3 years** | **Common FBs:** Nuts (**peanut m/c!**), coins, small rounded plastic toys.
 - **Location:** **Lower airway > Upper airway** → **m/c: Bronchus (Right > Left)** *(right main bronchus is wider, shorter, more vertical!)*.
 - **Presentation:**

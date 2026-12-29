@@ -78,6 +78,12 @@ tags: [pediatrics, rheumatology, jdm, jia, mas, hsp, iga-vasculitis, kawasaki-di
 ---
 
 ## 3. Henoch-Schönlein Purpura (HSP) / IgA Vasculitis (pp. 229–231)
+
+![[PED-49-hsp-purpura.jpg]]
+*Severe bilateral **palpable purpura** over the lower extremities and dorsum of feet in **Henoch-Schönlein Purpura (IgA vasculitis)** (classic extensor/buttock distribution, normal platelets!). Source: [Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:HSP_Vasculitis.jpg).*
+
+![[PED-49-iga-immuno.jpg]]
+*Renal biopsy showing **mesangial IgA deposition** in HSP nephritis (histologically identical to IgA nephropathy / Berger's disease). Source: [Wikimedia Commons (CC BY 2.0)](https://commons.wikimedia.org/wiki/File:Henoch-Sch%C3%B6nlein_nephritis_IgA_immunostaining.jpg).*
 - **m/c childhood vasculitis *worldwide*** | Small-vessel **leukocytoclastic vasculitis** (fibrinoid necrosis + **IgA deposits**) | **Age: 4–8 yrs**.
 - **Clinical Features:**
   1. **Palpable purpura (m/c & characteristic):** **Non-blanching, NON-thrombocytopenic** over **dependent areas: lower limbs, buttocks & male genitalia**. *(Note: Thrombocytopenic purpura occurs **all over the body**!)*

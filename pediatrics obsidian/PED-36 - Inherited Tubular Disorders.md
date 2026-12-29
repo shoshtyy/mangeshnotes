@@ -40,6 +40,9 @@ tags: [pediatrics, genitourinary, itds, fanconi-syndrome, cystinosis, lowe-syndr
 
 ## 1. Master Comparison of the 4 Inherited Tubular Disorders (pp. 161–164)
 
+![[PED-36-tubular-nephron-map.jpg]]
+*Nephron site map of the 4 classic tubular disorders: **Fanconi (PCT)**, **Bartter (TAL — NKCC2)**, **Gitelman (DCT — NCC)**, and **Liddle (CD — ENaC)** + RTA Quick Key. Custom study diagram verified against Marrow Pediatrics Ed8 pp. 161–164.*
+
 | Feature | Fanconi Syndrome | Bartter Syndrome | Gitelman Syndrome | Liddle Syndrome |
 |---|---|---|---|---|
 | **Nephron Segment** | **PCT** (Type II RTA) | **Thick Ascending Loop of Henle** | **DCT** | **Collecting Duct** |

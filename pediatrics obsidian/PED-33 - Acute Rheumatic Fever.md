@@ -55,6 +55,9 @@ tags: [pediatrics, cardiovascular, acute-rheumatic-fever, jones-criteria, carey-
 
 ## 2. Major Manifestations (pp. 149–150)
 
+![[PED-33-erythema-marginatum.jpg]]
+*Classic **erythema marginatum** — evanescent, pink, annular/serpiginous non-pruritic rash with pale centers on a child's arm (often accentuated by a warm bath!). Major Jones criterion in ARF. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Erythema_marginatum.jpg).*
+
 ```mermaid
 flowchart LR
     A["GAS Pharyngitis"] --> B["1–3 wks:\nCarditis · Arthritis ·\nErythema Marginatum"]

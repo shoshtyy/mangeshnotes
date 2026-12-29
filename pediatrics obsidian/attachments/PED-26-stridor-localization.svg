@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Pediatric Stridor &amp; Airway Obstruction — Localize by Phase!</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Simple Airway Zone Map + Foreign Body Aspiration Classic Triad (PED-26)</text>
+
+  <!-- Simplified Airway Column on Left -->
+  <rect x="40" y="102" width="235" height="405" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="157" y="130" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">AIRWAY LEVEL</text>
+  <!-- Supraglottic -->
+  <rect x="75" y="150" width="165" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="157" y="185" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="700">Supraglottic /</text>
+  <text x="157" y="205" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="700">Extrathoracic</text>
+  <text x="157" y="226" text-anchor="middle" fill="#115E59" font-size="12">(Above vocal cords)</text>
+  <!-- Connector -->
+  <rect x="137" y="240" width="40" height="18" fill="#94A3B8"/>
+  <!-- Glottic/Subglottic -->
+  <rect x="85" y="258" width="145" height="80" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="157" y="292" text-anchor="middle" fill="#92400E" font-size="14" font-weight="700">Glottic /</text>
+  <text x="157" y="312" text-anchor="middle" fill="#92400E" font-size="14" font-weight="700">Subglottic</text>
+  <text x="157" y="329" text-anchor="middle" fill="#78350F" font-size="11.5">(Fixed narrow ring)</text>
+  <!-- Connector -->
+  <rect x="137" y="338" width="40" height="18" fill="#94A3B8"/>
+  <!-- Intrathoracic -->
+  <rect x="75" y="356" width="165" height="60" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="157" y="384" text-anchor="middle" fill="#991B1B" font-size="14" font-weight="700">Intrathoracic</text>
+  <text x="157" y="403" text-anchor="middle" fill="#7F1D1D" font-size="12">Trachea → Bronchi</text>
+  <!-- Forked bronchi -->
+  <path d="M 140 416 L 98 475" stroke="#DC2626" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 174 416 L 210 468" stroke="#DC2626" stroke-width="12" stroke-linecap="round"/>
+  <text x="86" y="497" text-anchor="middle" fill="#991B1B" font-size="11.5" font-weight="700">R (wider!)</text>
+  <text x="215" y="497" text-anchor="middle" fill="#991B1B" font-size="11.5" font-weight="700">L bronchus</text>
+
+  <!-- Arrows -->
+  <line x1="242" y1="195" x2="305" y2="195" stroke="#0D9488" stroke-width="3"/>
+  <polygon points="305,195 294,188 294,202" fill="#0D9488"/>
+  <line x1="232" y1="298" x2="305" y2="298" stroke="#D97706" stroke-width="3"/>
+  <polygon points="305,298 294,291 294,305" fill="#D97706"/>
+  <line x1="242" y1="386" x2="305" y2="386" stroke="#DC2626" stroke-width="3"/>
+  <polygon points="305,386 294,379 294,393" fill="#DC2626"/>
+
+  <!-- Right Zone Cards -->
+  <!-- Inspiratory -->
+  <rect x="310" y="102" width="850" height="128" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="310" y="102" width="235" height="128" rx="14" fill="#0D9488"/>
+  <rect x="528" y="102" width="17" height="128" fill="#0D9488"/>
+  <text x="427" y="158" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700">INSPIRATORY</text>
+  <text x="427" y="182" text-anchor="middle" fill="#CCFBF1" font-size="14" font-weight="600">STRIDOR</text>
+  <text x="568" y="136" fill="#0F172A" font-size="15.5" font-weight="700">• Laryngomalacia (m/c congenital stridor)</text>
+  <text x="582" y="158" fill="#475569" font-size="13.5">Omega-shaped epiglottis · Worse supine/feeding, better prone · Resolves by 18–24m</text>
+  <text x="568" y="186" fill="#0F172A" font-size="15.5" font-weight="700">• Croup (Steeple sign, barking) · Epiglottitis (Thumb sign, tripod/drooling)</text>
+  <text x="582" y="209" fill="#475569" font-size="13.5">Physics: Negative inspiratory pressure collapses floppy extrathoracic airway</text>
+
+  <!-- Biphasic -->
+  <rect x="310" y="246" width="850" height="114" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="310" y="246" width="235" height="114" rx="14" fill="#D97706"/>
+  <rect x="528" y="246" width="17" height="114" fill="#D97706"/>
+  <text x="427" y="296" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700">BIPHASIC</text>
+  <text x="427" y="320" text-anchor="middle" fill="#FEF3C7" font-size="14" font-weight="600">STRIDOR (In + Out)</text>
+  <text x="568" y="280" fill="#0F172A" font-size="15.5" font-weight="700">• Subglottic stenosis · Subglottic hemangioma</text>
+  <text x="568" y="307" fill="#0F172A" font-size="15.5" font-weight="700">• Vascular ring (Double aortic arch — #1 symptomatic ring)</text>
+  <text x="582" y="331" fill="#475569" font-size="13.5">Clue: Stridor + Dysphagia + Barium swallow posterior indentation</text>
+
+  <!-- Expiratory -->
+  <rect x="310" y="376" width="850" height="114" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="310" y="376" width="235" height="114" rx="14" fill="#DC2626"/>
+  <rect x="528" y="376" width="17" height="114" fill="#DC2626"/>
+  <text x="427" y="426" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700">EXPIRATORY</text>
+  <text x="427" y="450" text-anchor="middle" fill="#FEE2E2" font-size="14" font-weight="600">WHEEZE / STRIDOR</text>
+  <text x="568" y="410" fill="#0F172A" font-size="15.5" font-weight="700">• Tracheomalacia · Bronchomalacia</text>
+  <text x="568" y="437" fill="#0F172A" font-size="15.5" font-weight="700">• Bronchial Foreign Body (unilateral wheeze!)</text>
+  <text x="582" y="461" fill="#475569" font-size="13.5">Physics: Positive intrathoracic pressure during expiration collapses airway</text>
+
+  <!-- Bottom Highlight Card: Foreign Body -->
+  <rect x="40" y="528" width="1120" height="122" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="65" y="560" fill="#92400E" font-size="17" font-weight="700">⚠️ FOREIGN BODY ASPIRATION — Classic 1–3 Year Old Spotter!</text>
+  <text x="65" y="590" fill="#1E293B" font-size="15"><tspan font-weight="700">m/c object:</tspan> Peanuts / nuts (radiolucent!)   ·   <tspan font-weight="700">m/c site:</tspan> Right Main Bronchus (wider, shorter, more vertical)</text>
+  <text x="65" y="616" fill="#1E293B" font-size="15"><tspan font-weight="700">CXR (expiratory film!):</tspan> Ball-valve unilateral HYPERINFLATION (air trapping) · Mediastinal shift AWAY from affected side</text>
+  <text x="65" y="640" fill="#B45309" font-size="14.5" font-weight="700">Gold standard diagnosis &amp; removal: RIGID BRONCHOSCOPY (even if CXR is normal!)</text>
+</svg>

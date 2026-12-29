@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Pediatric Epilepsy Syndromes — EEG &amp; Drug of Choice</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Guaranteed NEET-PG / INI-CET Matching Questions (PED-40)</text>
+
+  <!-- 6 Cards (3x2) -->
+  <!-- Card 1: West Syndrome -->
+  <rect x="30" y="102" width="365" height="252" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="30" y="102" width="365" height="44" rx="14" fill="#DC2626"/>
+  <rect x="30" y="130" width="365" height="16" fill="#DC2626"/>
+  <text x="212" y="131" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">WEST SYNDROME (Infantile Spasms)</text>
+  <text x="48" y="176" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#B91C1C">Age:</tspan> 3–12 mo (peaks 4–7 mo)</text>
+  <text x="48" y="203" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#B91C1C">Triad:</tspan> Salaam spasms · Developmental</text>
+  <text x="48" y="223" fill="#1E293B" font-size="14">  regression · <tspan font-weight="700">Hypsarrhythmia</tspan> EEG</text>
+  <text x="48" y="251" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#B91C1C">Classic link:</tspan> Tuberous Sclerosis!</text>
+  <rect x="46" y="270" width="333" height="66" rx="8" fill="#FEF2F2"/>
+  <text x="60" y="294" fill="#991B1B" font-size="13.5" font-weight="700">DOC: ACTH / Prednisolone (1st-line)</text>
+  <text x="60" y="317" fill="#7F1D1D" font-size="13" font-weight="700">Tuberous Sclerosis: VIGABATRIN (DOC!)</text>
+
+  <!-- Card 2: Absence -->
+  <rect x="417" y="102" width="365" height="252" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="417" y="102" width="365" height="44" rx="14" fill="#2563EB"/>
+  <rect x="417" y="130" width="365" height="16" fill="#2563EB"/>
+  <text x="600" y="131" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">ABSENCE SEIZURE (Petit Mal)</text>
+  <text x="435" y="176" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#1D4ED8">Age:</tspan> 4–10 yr (school staring spells)</text>
+  <text x="435" y="203" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#1D4ED8">Feature:</tspan> Brief (&lt;15s) · NO post-ictal</text>
+  <text x="435" y="223" fill="#1E293B" font-size="14">  confusion · Trigger: Hyperventilation</text>
+  <text x="435" y="251" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#1D4ED8">EEG:</tspan> <tspan font-weight="700">3-Hz Spike-and-Wave</tspan> (generalized)</text>
+  <rect x="433" y="270" width="333" height="66" rx="8" fill="#EFF6FF"/>
+  <text x="447" y="294" fill="#1E40AF" font-size="13.5" font-weight="700">DOC: ETHOSUXIMIDE (T-type Ca²⁺ block)</text>
+  <text x="447" y="317" fill="#1E3A8A" font-size="13">If GTCS too: Valproate · Avoid Carbamazepine!</text>
+
+  <!-- Card 3: JME -->
+  <rect x="805" y="102" width="365" height="252" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="805" y="102" width="365" height="44" rx="14" fill="#0D9488"/>
+  <rect x="805" y="130" width="365" height="16" fill="#0D9488"/>
+  <text x="987" y="131" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">JUVENILE MYOCLONIC (JME)</text>
+  <text x="823" y="176" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">Age:</tspan> Teenager (12–18 yr)</text>
+  <text x="823" y="203" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">Clue:</tspan> Morning myoclonic jerks</text>
+  <text x="823" y="223" fill="#1E293B" font-size="14">  (dropping toothbrush/cup after waking!)</text>
+  <text x="823" y="251" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">EEG:</tspan> 4–6 Hz Polyspike-and-wave</text>
+  <rect x="821" y="270" width="333" height="66" rx="8" fill="#F0FDFA"/>
+  <text x="835" y="294" fill="#0F766E" font-size="13.5" font-weight="700">DOC: VALPROATE (boys) · Levetiracetam</text>
+  <text x="835" y="317" fill="#115E59" font-size="13">Avoid Valproate in females! · Lifelong Rx</text>
+
+  <!-- Row 2 -->
+  <!-- Card 4: Lennox-Gastaut -->
+  <rect x="30" y="378" width="365" height="260" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="30" y="378" width="365" height="44" rx="14" fill="#7C3AED"/>
+  <rect x="30" y="406" width="365" height="16" fill="#7C3AED"/>
+  <text x="212" y="407" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">LENNOX-GASTAUT SYNDROME</text>
+  <text x="48" y="452" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">Age:</tspan> 1–8 yr (often evolves from West!)</text>
+  <text x="48" y="479" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">Triad:</tspan> Multiple seizure types (atonic</text>
+  <text x="48" y="499" fill="#1E293B" font-size="14">  drop attacks!) · Severe ID · Slow EEG</text>
+  <text x="48" y="527" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">EEG:</tspan> <tspan font-weight="700">&lt; 2.5 Hz slow spike-and-wave</tspan></text>
+  <rect x="46" y="546" width="333" height="72" rx="8" fill="#F5F3FF"/>
+  <text x="60" y="570" fill="#5B21B6" font-size="13.5" font-weight="700">Rx: Valproate + Clobazam / Lamotrigine</text>
+  <text x="60" y="592" fill="#5B21B6" font-size="13">Refractory: Rufinamide · Cannabidiol ·</text>
+  <text x="60" y="610" fill="#5B21B6" font-size="13">Corpus callosotomy (drop attacks)</text>
+
+  <!-- Card 5: Benign Rolandic -->
+  <rect x="417" y="378" width="365" height="260" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="417" y="378" width="365" height="44" rx="14" fill="#D97706"/>
+  <rect x="417" y="406" width="365" height="16" fill="#D97706"/>
+  <text x="600" y="407" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">BENIGN ROLANDIC (BECTS)</text>
+  <text x="435" y="452" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#B45309">Age:</tspan> 3–13 yr · Nocturnal (sleep onset!)</text>
+  <text x="435" y="479" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#B45309">Feature:</tspan> Facial twitching + drooling +</text>
+  <text x="435" y="499" fill="#1E293B" font-size="14">  speech arrest · Normal IQ &amp; MRI</text>
+  <text x="435" y="527" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#B45309">EEG:</tspan> Centrotemporal spikes (drowsy)</text>
+  <rect x="433" y="546" width="333" height="72" rx="8" fill="#FFFBEB"/>
+  <text x="447" y="570" fill="#92400E" font-size="13.5" font-weight="700">Prognosis: Remits by adolescence!</text>
+  <text x="447" y="594" fill="#78350F" font-size="13">Rx: Often NONE needed; if frequent:</text>
+  <text x="447" y="612" fill="#78350F" font-size="13">Levetiracetam / Oxcarbazepine</text>
+
+  <!-- Card 6: Febrile Seizures -->
+  <rect x="805" y="378" width="365" height="260" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="805" y="378" width="365" height="44" rx="14" fill="#16A34A"/>
+  <rect x="805" y="406" width="365" height="16" fill="#16A34A"/>
+  <text x="987" y="407" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">FEBRILE SEIZURES (6 mo – 5 yr)</text>
+  <text x="823" y="452" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#166534">Simple:</tspan> Generalized · &lt; 15 min · Single</text>
+  <text x="823" y="476" fill="#1E293B" font-size="14">  in 24 hr · No CNS infection</text>
+  <text x="823" y="505" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#166534">Complex:</tspan> Focal OR ≥ 15 min OR ≥ 2/24h</text>
+  <text x="823" y="531" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#166534">Acute (&gt;5m):</tspan> IV/Buccal/PR Benzodiazepine</text>
+  <rect x="821" y="546" width="333" height="72" rx="8" fill="#F0FDF4"/>
+  <text x="835" y="570" fill="#166534" font-size="13.5" font-weight="700">Simple: Reassurance! No EEG / MRI / AED</text>
+  <text x="835" y="594" fill="#166534" font-size="13">Note: Antipyretics DO NOT prevent</text>
+  <text x="835" y="612" fill="#166534" font-size="13">recurrence (only improve comfort!)</text>
+</svg>

@@ -49,6 +49,9 @@ tags: [pediatrics, endocrine, dka, ispad, insulin-infusion, cerebral-edema, hypo
 
 ## 2. Management (ISPAD — 3 Pillars) (p. 213)
 
+![[PED-46-dka-timeline.svg]]
+*ISPAD hour-by-hour Pediatric DKA rescue timeline (fluids first → insulin after 1 hr → K⁺ & dextrose rules → avoid bicarb) + cerebral edema emergency action bar. Verified vector diagram.*
+
 ```mermaid
 flowchart TD
     A["Pediatric DKA\n(Glu > 200, pH < 7.3 / HCO₃ < 18, Ketones +)"] --> B["Hour 0: Fluids FIRST!\n• Shock → 20 mL/kg 0.9% NS\n• No shock → 10–20 mL/kg NS over 20–30 min\n(Slow deficit over 24–48 hrs!)"]

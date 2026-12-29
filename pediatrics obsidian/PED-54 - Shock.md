@@ -61,6 +61,9 @@ tags: [pediatrics, shock, compensated-shock, septic-shock, cold-shock, warm-shoc
 | **Respiratory rate** | **Increased** | **Increased** |
 
 ### 1.2 Bedside Hallmarks by Shock Type (p. 256)
+
+![[PED-54-shock-hemodynamics.svg]]
+*Hemodynamic arrow grid (`PCWP · CO · SVR · Skin/CRT · 1st-line Rx`) across all 4 shock types + Warm vs. Cold septic shock & Surviving Sepsis 2020 updates. Verified vector diagram.*
 | Type | Pathophysiology | Classic Bedside Findings |
 |---|---|---|
 | **Hypovolemic** | ↓ venous return → ↓ preload → **↓ CVP** | Dry mouth, ↓/absent tears, sunken eyes, oliguria, **↑ Cr, ↑ urea** |

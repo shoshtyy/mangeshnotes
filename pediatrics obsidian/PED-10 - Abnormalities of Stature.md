@@ -80,6 +80,9 @@ tags: [pediatrics, growth-development, short-stature, tall-stature, mid-parental
      - **BA > CA:** **Precocious puberty** (↑ sex steroids).
 
 ### 2.1 Constitutional Delay vs. Familial Short Stature (p. 45)
+
+![[PED-10-short-stature-ages.jpg]]
+*Visual Bone Age (BA) vs. Chronological Age (CA) vs. Height Age (HA) comparison across FSS, CDGP, pathological short stature, and precocious puberty, plus Mid-Parental Height formula. Custom study diagram verified against Marrow Pediatrics Ed8 pp. 44–46.*
 | Feature | Constitutional Delay | Familial Short Stature |
 |---|---|---|
 | **Final (adult) height** | **Normal** | **Short** (matches MPH) |

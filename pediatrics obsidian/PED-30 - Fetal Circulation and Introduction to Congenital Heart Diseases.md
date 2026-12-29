@@ -40,6 +40,9 @@ tags: [pediatrics, cardiovascular, fetal-circulation, chd, nadas-criteria, ductu
 ## 1. Fetal Circulation & Circulatory Changes at Birth (pp. 132–133)
 
 ### 1.1 Salient Features Before Birth (p. 132)
+
+![[PED-30-fetal-circulation.jpg]]
+*OpenStax **Fetal Circulatory System** illustrating all 3 fetal shunts (**ductus venosus**, **foramen ovale**, **ductus arteriosus**), placenta, and umbilical vessels. Source: [OpenStax / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:2916_Fetal_Circulatory_System-02.jpg).*
 - **Pulmonary vascular resistance (PVR):** **High** (fluid-filled non-functional lungs) → ↑ BP in right side of heart.
 - **3 Fetal Shunts (Communications):** **Ductus venosus**, **Foramen ovale**, **Ductus arteriosus**.
 - **Umbilical vessels:** **2 umbilical arteries** (deoxygenated blood) + **1 umbilical vein** (oxygenated blood).

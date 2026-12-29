@@ -37,6 +37,9 @@ tags: [pediatrics, genitourinary, vur, mcu, uti, dmsa-scan, bacteriuria, neet-pg
 ---
 
 ## 1. Vesico-Ureteric Reflux (VUR) (pp. 170–171)
+
+![[PED-38-vur-grading.jpg]]
+*International Grading of **Vesicoureteral Reflux (Grades I–V)** on VCUG showing progressive ureteral dilatation/tortuosity and calyceal blunting. Custom study diagram verified against Marrow Pediatrics Ed8 pp. 170–171.*
 - **Inheritance:** **Autosomal dominant → screen siblings**. **m/c anomaly in a child with recurrent UTI**.
 - **VUR + Bowel Bladder Dysfunction (BBD):** ↑ severity & delays spontaneous resolution.
 - **Diagnosis:** **Micturating Cystourethrogram (MCU) / VCUG** (confirms diagnosis & grades severity; retrograde flow of contrast into kidneys). **Radionuclide cystogram:** follow-up (less radiation, no accurate grading).

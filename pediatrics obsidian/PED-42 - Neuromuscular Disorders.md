@@ -58,6 +58,9 @@ tags: [pediatrics, cns, neuromuscular, sma, dmd, becker, fshd, lgmd, myotonic-dy
 
 ## 2. Muscular Dystrophies (pp. 194–197)
 
+![[PED-42-gowers-sign.png]]
+*Original Sir William Gowers illustration of **Gowers' sign** — proximal hip/thigh weakness forcing the child to "climb up his own legs" to stand (**Duchenne Muscular Dystrophy**). Source: [Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:Gowers%27s_sign.png).*
+
 ```mermaid
 flowchart LR
     A["Floppy / Weak Child"] --> B{"Pattern & Reflexes?"}

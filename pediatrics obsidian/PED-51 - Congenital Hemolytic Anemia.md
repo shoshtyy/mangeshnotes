@@ -38,6 +38,9 @@ tags: [pediatrics, hematology, hemolytic-anemia, hereditary-spherocytosis, g6pd,
 ---
 
 ## 1. Hereditary Spherocytosis (HS) — Membrane Defect (pp. 240–242)
+
+![[PED-51-spherocytes-smear.jpg]]
+*Peripheral smear showing **spherocytes** — small, dark, hyperchromic RBCs **lacking central pallor** (high MCHC, positive EMA binding test). Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Hereditary_Spherocytosis_smear_2010-03-17.JPG).*
 - **Inheritance:** **Autosomal Dominant** *(~75%; 25% recessive/de novo!)*.
 - **Pathogenesis:** RBC cytoskeletal protein defect (**Ankyrin = m/c defect**; **Band 3 = 2nd m/c & most severe** *(diagram p. 240 labels Spectrin/Band 3/Ankyrin/Band 4.1)*) → normal discoid RBC turns **spherical** → ↓ deformability → trapped & lysed in splenic microcirculation → **Splenomegaly (characteristic!)**.
 - **Clinical Features:**
@@ -69,6 +72,9 @@ tags: [pediatrics, hematology, hemolytic-anemia, hereditary-spherocytosis, g6pd,
 ---
 
 ## 3. Sickle Cell Anemia — Hemoglobinopathy (pp. 243–244)
+
+![[PED-51-hemoglobin-sc.jpg]]
+*Peripheral blood film of **Hemoglobin SC disease** clearly displaying **sickled/boat-shaped cells (`drepanocytes`)** alongside **target cells (`codocytes`)**. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Blood_film_of_Hemoglobin_SC_disease.jpg).*
 - **Inheritance:** **Autosomal Recessive** | **High incidence in India:** **Tribal populations of Madhya Pradesh & Maharashtra**.
 - **Pathogenesis:** **β-globin chain mutation** — **Glutamate → Valine at 6th position** → **HbS** *(polymerizes when deoxygenated!)*.
   - **Sickling triggers:** **Hypoxia · Dehydration · Fever · Metabolic acidosis**.
@@ -92,6 +98,12 @@ tags: [pediatrics, hematology, hemolytic-anemia, hereditary-spherocytosis, g6pd,
 ---
 
 ## 4. β-Thalassemia — Hemoglobinopathy (pp. 245–246)
+
+![[PED-51-target-cells.jpg]]
+*Peripheral blood smear showing classic bull's-eye **target cells (`codocytes`)** — hallmark of **thalassemia**, HbC/HbSC, liver disease & post-splenectomy. Source: [Wikimedia Commons (Apache 2.0)](https://commons.wikimedia.org/wiki/File:Codocytes-3.JPG).*
+
+![[PED-51-thalassemia-ribs.jpg]]
+*Chest X-ray in **β-thalassemia** showing marked **rib expansion / widening** and extramedullary hematopoiesis from severe marrow hyperplasia. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Auftreibung_der_Rippen_bei_Thalassaemie_28W_-_CR_pa_-_001.jpg).*
 - **Inheritance:** **AR** | Reduced (`β⁺`) or absent (`β⁰`) **β-globin chain** synthesis *(normal α:β = `1:1`)*.
 
 | Genotype | Name | Severity |

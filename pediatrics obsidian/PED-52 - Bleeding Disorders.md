@@ -41,6 +41,9 @@ tags: [pediatrics, hematology, bleeding-disorders, itp, hemophilia, factor-viii,
 ---
 
 ## 1. Etiology & Platelet vs. Coagulation Disorders (p. 247)
+
+![[PED-52-bleeding-lab-grid.svg]]
+*Lab pattern cheat grid (`Platelets · BT · PT · aPTT`) across ITP, vWD, Hemophilia A/B, Bernard-Soulier, Glanzmann, Vitamin K deficiency & DIC. Verified vector diagram.*
 - **Normal hemostasis depends on:** Blood vessel · Platelets · Clotting factors.
 - **Causes of bleeding disorders:**
   - **Vascular:** Vasculitis (**Henoch-Schönlein Purpura** — see [[PED-49 - Rheumatic Disorders of Childhood]]), **Scurvy** (Vit C deficiency — see [[PED-17 - Rickets and Scurvy]]), **Hereditary Hemorrhagic Telangiectasia (Osler-Weber-Rendu syndrome)**.

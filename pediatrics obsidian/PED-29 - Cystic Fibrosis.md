@@ -38,6 +38,9 @@ tags: [pediatrics, respiratory, cystic-fibrosis, cftr, df508, meconium-ileus, sw
 ---
 
 ## 1. Pathogenesis & Clinical Features (pp. 129–130)
+
+![[PED-29-digital-clubbing.jpg]]
+*Severe **drumstick digital clubbing** (bulbous fingertips, loss of nail-fold angle) — classic bedside clue in chronic suppurative lung disease / **cystic fibrosis**, bronchiectasis, and cyanotic CHD. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Clubbing_fingers_1.jpg).*
 - **Genetics:** **AR**; **CFTR (Chr 7q)** codes for **Cl⁻ channel**; **m/c mutation = ΔF508** (deletion of phenylalanine at position 508).
 
 ```mermaid

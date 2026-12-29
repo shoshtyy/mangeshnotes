@@ -73,6 +73,9 @@ tags: [pediatrics, growth-development, developmental-delay, dq, red-flag-signs, 
 
 ## 2. Causes & Variants of Developmental Disorders (p. 52)
 
+![[PED-12-development-disorders.svg]]
+*Quick differential grid: Global Developmental Delay (GDD), Autism Spectrum Disorder (ASD), Rett syndrome (`MECP2`), and Fragile X (`FMR1`) with milestone red flags. Verified vector diagram.*
+
 ### 2.1 Causes of Developmental Delay
 - **Congenital:** Chromosomal (**Down syndrome**), Genetic syndromes (**Fragile X, Rett syndrome**), **Congenital hypothyroidism**, Brain anomalies, **TORCH infections**.
 - **Acquired:** **Severe head trauma**, **Meningitis**, **Perinatal asphyxia**, **severe malnutrition / iron deficiency**.

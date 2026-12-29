@@ -60,6 +60,12 @@ tags: [pediatrics, endocrine, gh-deficiency, laron-dwarfism, congenital-hypothyr
 
 ### 2.1 Congenital Hypothyroidism (pp. 199–201)
 
+![[PED-43-hypothyroidism-infant.png]]
+*Classic **congenital hypothyroidism facies**: puffy coarse features, flat wide nasal bridge, open mouth with macroglossia, low hairline, and prolonged jaundice. Source: [Wikimedia Commons (CC BY 2.5)](https://commons.wikimedia.org/wiki/File:CDpic1.png).*
+
+![[PED-43-hypothyroidism-hernia.png]]
+*Classic **umbilical hernia & abdominal distension** in untreated congenital hypothyroidism (also note wide posterior fontanelle & constipation). Source: [Wikimedia Commons (CC BY 2.5)](https://commons.wikimedia.org/wiki/File:CDpic2.png).*
+
 ```mermaid
 flowchart TD
     A["Newborn Screen (Day 2–4 Heel Prick)"] --> B{"Dried Blood Spot TSH?"}

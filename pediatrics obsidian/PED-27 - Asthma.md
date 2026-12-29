@@ -57,6 +57,9 @@ tags: [pediatrics, respiratory, asthma, gina, spirometry, ics, laba, biologics, 
 
 ## 2. GINA Stepwise Management, Acute Exacerbations & Devices (pp. 120–122)
 
+![[PED-27-asthma-stepwise.svg]]
+*Chronic asthma severity ("Rule of 2s") & acute exacerbation ER escalation ladder (`SABA → Ipratropium → IV MgSO₄ → ICU`). Verified vector diagram.*
+
 ### 2.1 Long-Term Stepwise Management (Age 6–11 Years; ≥ 12 yrs = adult Track 1 ICS-Formoterol!) (p. 120)
 - **Reliever:** **SABA** (SOS) *(⚖️ **GINA major safety rule:** **NO SABA-only treatment!** Always pair with **ICS** even in Step 1!)*.
 - **Budesonide ICS doses (6–11 yrs):** Low **200–400 mcg** *(GINA low = 100–200)* | Medium **400–800 mcg** | High **> 800 mcg**.

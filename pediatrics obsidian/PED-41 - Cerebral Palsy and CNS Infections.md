@@ -59,6 +59,9 @@ tags: [pediatrics, cns, cerebral-palsy, meningitis, tb-meningitis, japanese-ence
 
 ## 2. CNS Infections (pp. 188–189, 191–192)
 
+![[PED-41-csf-profiles.svg]]
+*Lumbar puncture CSF 4-column comparison (**Normal vs. Bacterial vs. Viral vs. TB meningitis**) + empiric antibiotics & NTEP 12-month TB regimen. Verified vector diagram.*
+
 ### 2.1 Pyogenic / Bacterial Meningitis (pp. 188–189)
 - **Etiology:** **0–2 mo = *E. coli* / GBS** | **2–24 mo = *H. influenzae* > *S. pneumoniae*** *(post-Hib vaccine: *S. pneumoniae* > *N. meningitidis*!)* | **> 2 yrs = *S. pneumoniae* (overall m/c)**.
 - **Clinical:** Fever, GTCS, irritability; **↑ ICP** (Infant: bulging anterior fontanelle; Older: projectile vomiting, occipital headache, papilledema); **Meningeal signs** (uncommon < 2 yrs): **nuchal rigidity, Brudzinski's sign, Kernig's sign**.

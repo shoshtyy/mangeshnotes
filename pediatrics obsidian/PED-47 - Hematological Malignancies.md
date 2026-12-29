@@ -73,6 +73,9 @@ tags: [pediatrics, oncology, all, aml, apml, hodgkin-lymphoma, nhl, burkitt-lymp
 ---
 
 ## 2. Acute Myeloid Leukemia (AML) (pp. 216–217)
+
+![[PED-47-auer-rods.jpg]]
+*Peripheral smear showing **Auer rods** (pink needle-like fused azurophilic granules) inside a leukemic myeloblast — pathognomonic of **AML** (especially APL `t(15;17)`!). Source: [Wikimedia Commons (CC BY 2.0)](https://commons.wikimedia.org/wiki/File:Auer_Rods_in_Leukemic_Blast_(2434847298).jpg).*
 - **2nd m/c type of leukemia** *(⚠️ OCR/print on p. 216 clipped `"2nd"` → reads `"and m/c type"` — confirmed **2nd m/c**!)*.
 - **FAB Classification:** **M0** (minimal diff.) · **M1** (without maturation) · **M2** (with maturation) · **M3 (APML)** · **M4** (myelomonocytic) · **M5** (monocytic) · **M6** (erythroleukemia) · **M7** (megakaryoblastic — *Down `< 3 yrs`!*).
 - **WHO Genetic Risk:**

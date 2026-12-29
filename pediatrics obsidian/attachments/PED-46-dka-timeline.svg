@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Pediatric DKA — ISPAD Hour-by-Hour Rescue Timeline</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Diagnostic Triad · Fluid-First Rule · K⁺ Safety · Cerebral Edema Red Flags (PED-46)</text>
+
+  <!-- Diagnostic Triad Top Bar -->
+  <rect x="40" y="98" width="1120" height="66" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="600" y="124" text-anchor="middle" fill="#1E40AF" font-size="15" font-weight="700">DIAGNOSTIC TRIAD (ISPAD 2022)</text>
+  <text x="600" y="149" text-anchor="middle" fill="#1E3A8A" font-size="15.5" font-weight="700">1. Blood Glucose &gt; 200 mg/dL (11 mmol/L)   +   2. Venous pH &lt; 7.3 OR HCO₃⁻ &lt; 18 mmol/L   +   3. Ketonemia (≥ 3) / Ketonuria</text>
+
+  <!-- 4 Timeline Step Cards -->
+  <line x1="80" y1="215" x2="1120" y2="215" stroke="#94A3B8" stroke-width="4"/>
+
+  <!-- Step 1 -->
+  <circle cx="170" cy="215" r="22" fill="#2563EB"/>
+  <text x="170" y="222" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">1</text>
+  <rect x="40" y="250" width="260" height="230" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="170" y="279" text-anchor="middle" fill="#1D4ED8" font-size="15.5" font-weight="700">HOUR 0–1: FLUIDS ONLY</text>
+  <text x="58" y="310" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">0.9% NS:</tspan> 10 mL/kg over</text>
+  <text x="58" y="330" fill="#1E293B" font-size="13.5">  30–60 min (NO bolus push</text>
+  <text x="58" y="350" fill="#1E293B" font-size="13.5">  unless in frank shock!)</text>
+  <text x="58" y="382" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">DO NOT</tspan> give insulin yet!</text>
+  <text x="58" y="408" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">NO</tspan> IV Insulin bolus ever!</text>
+  <rect x="55" y="426" width="230" height="40" rx="8" fill="#EFF6FF"/>
+  <text x="170" y="451" text-anchor="middle" fill="#1E40AF" font-size="12.5" font-weight="700">Goal: Restore perfusion gently</text>
+
+  <!-- Step 2 -->
+  <circle cx="455" cy="215" r="22" fill="#0D9488"/>
+  <text x="455" y="222" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">2</text>
+  <rect x="325" y="250" width="260" height="230" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="455" y="279" text-anchor="middle" fill="#0F766E" font-size="15.5" font-weight="700">AFTER 1 HR: INSULIN</text>
+  <text x="343" y="310" fill="#1E293B" font-size="13.5">• Regular Insulin infusion:</text>
+  <text x="343" y="332" fill="#0F766E" font-size="14" font-weight="700">  0.05 – 0.1 U/kg/hr</text>
+  <text x="343" y="362" fill="#1E293B" font-size="13.5">• Replace deficit evenly</text>
+  <text x="343" y="382" fill="#1E293B" font-size="13.5">  over <tspan font-weight="700">24–48 hours</tspan></text>
+  <text x="343" y="408" fill="#1E293B" font-size="13.5">• Target BG drop: 50–90/hr</text>
+  <rect x="340" y="426" width="230" height="40" rx="8" fill="#F0FDFA"/>
+  <text x="455" y="451" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="700">WAIT 1 hr → lowers edema risk</text>
+
+  <!-- Step 3 -->
+  <circle cx="745" cy="215" r="22" fill="#D97706"/>
+  <text x="745" y="222" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">3</text>
+  <rect x="615" y="250" width="260" height="230" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <text x="745" y="279" text-anchor="middle" fill="#B45309" font-size="15.5" font-weight="700">K⁺ &amp; DEXTROSE RULES</text>
+  <text x="633" y="310" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">K⁺ &lt; 3.5:</tspan> HOLD insulin, give K⁺!</text>
+  <text x="633" y="336" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">K⁺ 3.5–5.5:</tspan> Add 40 mEq/L K⁺</text>
+  <text x="633" y="362" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">K⁺ &gt; 5.5:</tspan> Wait until urine flows</text>
+  <text x="633" y="392" fill="#B45309" font-size="13.5" font-weight="700">• BG ≤ 250–300 mg/dL:</text>
+  <text x="633" y="412" fill="#1E293B" font-size="13.5">  ADD 5% Dextrose (keep insulin!)</text>
+  <rect x="630" y="426" width="230" height="40" rx="8" fill="#FFFBEB"/>
+  <text x="745" y="451" text-anchor="middle" fill="#92400E" font-size="12.5" font-weight="700">Total body K⁺ is ALWAYS low!</text>
+
+  <!-- Step 4 -->
+  <circle cx="1030" cy="215" r="22" fill="#7C3AED"/>
+  <text x="1030" y="222" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">4</text>
+  <rect x="900" y="250" width="260" height="230" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="1030" y="279" text-anchor="middle" fill="#6D28D9" font-size="15.5" font-weight="700">NEVER DO BICARB!</text>
+  <text x="918" y="310" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">Avoid NaHCO₃</tspan> (triggers</text>
+  <text x="918" y="330" fill="#1E293B" font-size="13.5">  cerebral edema &amp; ↓ K⁺!)</text>
+  <text x="918" y="356" fill="#1E293B" font-size="13.5">  Only if pH &lt; 6.9 + life-threat.</text>
+  <text x="918" y="388" fill="#6D28D9" font-size="13.5" font-weight="700">• Stop IV insulin when:</text>
+  <text x="918" y="408" fill="#1E293B" font-size="13">  pH &gt; 7.3 · HCO₃⁻ &gt; 15 · AG normal</text>
+  <rect x="915" y="426" width="230" height="40" rx="8" fill="#F5F3FF"/>
+  <text x="1030" y="451" text-anchor="middle" fill="#5B21B6" font-size="11.5" font-weight="700">Overlap SC: rapid 15–30m / basal 1–2h</text>
+
+  <!-- Bottom Cerebral Edema Emergency Box -->
+  <rect x="40" y="508" width="1120" height="142" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="3"/>
+  <text x="65" y="542" fill="#991B1B" font-size="18" font-weight="700">🚨 #1 CAUSE OF DEATH IN PEDIATRIC DKA: CEREBRAL EDEMA (Usually 4–12 hrs after starting Rx!)</text>
+  <text x="65" y="574" fill="#7F1D1D" font-size="15"><tspan font-weight="700">Warning Signs:</tspan> Sudden headache · Vomiting · Inappropriate bradycardia · ↑ BP (Cushing triad) · Altered sensorium · Unequal pupils</text>
+  <text x="65" y="604" fill="#991B1B" font-size="15.5" font-weight="700">IMMEDIATE BEDSIDE ACTION (DO NOT WAIT FOR CT!):</text>
+  <text x="65" y="630" fill="#7F1D1D" font-size="14.5">1. Elevate head 30°  ·  2. Cut fluids by 1/3  ·  3. <tspan font-weight="700">IV Mannitol 0.5–1 g/kg</tspan> OR <tspan font-weight="700">3% Hypertonic Saline 2.5–5 mL/kg</tspan> over 10–15 min!</text>
+</svg>

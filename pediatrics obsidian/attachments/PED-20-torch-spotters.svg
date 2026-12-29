@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">TORCH Congenital Infections — 4 Classic Spotter Profiles</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Triads · Intracranial Calcification Pattern · Drug of Choice (PED-20)</text>
+
+  <!-- Toxo -->
+  <rect x="30" y="102" width="268" height="450" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="30" y="102" width="268" height="50" rx="14" fill="#D97706"/>
+  <rect x="30" y="136" width="268" height="16" fill="#D97706"/>
+  <text x="164" y="135" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">TOXOPLASMOSIS</text>
+  <text x="48" y="182" fill="#B45309" font-size="14" font-weight="700">Classic Triad:</text>
+  <text x="48" y="210" fill="#1E293B" font-size="14">• Chorioretinitis</text>
+  <text x="48" y="236" fill="#1E293B" font-size="14">• Hydrocephalus</text>
+  <text x="48" y="262" fill="#1E293B" font-size="14" font-weight="700">• DIFFUSE intracranial</text>
+  <text x="48" y="282" fill="#1E293B" font-size="14" font-weight="700">  calcifications</text>
+  <line x1="48" y1="304" x2="280" y2="304" stroke="#E2E8F0"/>
+  <text x="48" y="330" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Source:</tspan> Cat feces / raw meat</text>
+  <text x="48" y="356" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Risk:</tspan> ↑ transmission 3rd tri;</text>
+  <text x="48" y="376" fill="#1E293B" font-size="13.5">  ↑ severity 1st tri</text>
+  <text x="48" y="406" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Mom Rx (no fetal inf.):</tspan></text>
+  <text x="48" y="426" fill="#1E293B" font-size="13.5">  Spiramycin</text>
+  <rect x="44" y="454" width="240" height="80" rx="8" fill="#FFFBEB"/>
+  <text x="56" y="478" fill="#92400E" font-size="13" font-weight="700">Baby / Confirmed Fetal Rx:</text>
+  <text x="56" y="499" fill="#78350F" font-size="12.5">Pyrimethamine + Sulfadiazine</text>
+  <text x="56" y="518" fill="#78350F" font-size="12.5">+ Folinic acid × 12 months</text>
+
+  <!-- CMV -->
+  <rect x="320" y="102" width="268" height="450" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="320" y="102" width="268" height="50" rx="14" fill="#2563EB"/>
+  <rect x="320" y="136" width="268" height="16" fill="#2563EB"/>
+  <text x="454" y="135" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">CMV (m/c Overall!)</text>
+  <text x="338" y="182" fill="#1D4ED8" font-size="14" font-weight="700">Hallmark Features:</text>
+  <text x="338" y="210" fill="#1E293B" font-size="14" font-weight="700">• PERIVENTRICULAR</text>
+  <text x="338" y="230" fill="#1E293B" font-size="14" font-weight="700">  calcifications</text>
+  <text x="338" y="256" fill="#1E293B" font-size="14">• SNHL (m/c infectious cause!)</text>
+  <text x="338" y="282" fill="#1E293B" font-size="14">• Microcephaly · Petechiae</text>
+  <line x1="338" y1="304" x2="570" y2="304" stroke="#E2E8F0"/>
+  <text x="338" y="330" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Skin:</tspan> Blueberry muffin rash</text>
+  <text x="338" y="356" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Liver:</tspan> Hepatosplenomegaly</text>
+  <text x="338" y="382" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Pathology:</tspan> Owl-eye inclusions</text>
+  <text x="338" y="408" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Gold test:</tspan> Urine / Saliva PCR</text>
+  <text x="338" y="428" fill="#1E293B" font-size="13.5">  (within 2–3 wks of birth)</text>
+  <rect x="334" y="454" width="240" height="80" rx="8" fill="#EFF6FF"/>
+  <text x="346" y="478" fill="#1E40AF" font-size="13" font-weight="700">Rx (symptomatic CNS):</text>
+  <text x="346" y="499" fill="#1E3A8A" font-size="12.5">IV Ganciclovir / Oral</text>
+  <text x="346" y="518" fill="#1E3A8A" font-size="12.5">Valganciclovir × 6 months</text>
+
+  <!-- Rubella -->
+  <rect x="610" y="102" width="268" height="450" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="610" y="102" width="268" height="50" rx="14" fill="#DC2626"/>
+  <rect x="610" y="136" width="268" height="16" fill="#DC2626"/>
+  <text x="744" y="135" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">CONGENITAL RUBELLA</text>
+  <text x="628" y="182" fill="#B91C1C" font-size="14" font-weight="700">Classic Gregg Triad:</text>
+  <text x="628" y="210" fill="#1E293B" font-size="14">• Cataract (white pupil!)</text>
+  <text x="628" y="236" fill="#1E293B" font-size="14">• SNHL (deafness)</text>
+  <text x="628" y="262" fill="#1E293B" font-size="14" font-weight="700">• PDA (continuous murmur)</text>
+  <line x1="628" y1="304" x2="860" y2="304" stroke="#E2E8F0"/>
+  <text x="628" y="330" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Eye:</tspan> Salt-and-pepper retina</text>
+  <text x="628" y="356" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Skin:</tspan> Blueberry muffin (EMH)</text>
+  <text x="628" y="382" fill="#1E293B" font-size="13.5"><tspan font-weight="700">X-ray:</tspan> Celery-stalk metaphysis</text>
+  <text x="628" y="408" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Worst risk:</tspan> 1st tri (&lt; 12 wk!)</text>
+  <rect x="624" y="454" width="240" height="80" rx="8" fill="#FEF2F2"/>
+  <text x="636" y="478" fill="#991B1B" font-size="13" font-weight="700">Prevention (No specific Rx!):</text>
+  <text x="636" y="499" fill="#7F1D1D" font-size="12.5">MMR vaccine BEFORE pregnancy</text>
+  <text x="636" y="518" fill="#7F1D1D" font-size="12.5">(Live — contraindicated in preg.)</text>
+
+  <!-- Syphilis -->
+  <rect x="900" y="102" width="270" height="450" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="900" y="102" width="270" height="50" rx="14" fill="#0D9488"/>
+  <rect x="900" y="136" width="270" height="16" fill="#0D9488"/>
+  <text x="1035" y="135" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">CONGENITAL SYPHILIS</text>
+  <text x="918" y="182" fill="#0F766E" font-size="14" font-weight="700">Early (&lt; 2 yr):</text>
+  <text x="918" y="208" fill="#1E293B" font-size="13.5">• Snuffles (bloody rhinitis)</text>
+  <text x="918" y="232" fill="#1E293B" font-size="13.5">• Pemphigus (palms &amp; soles)</text>
+  <text x="918" y="256" fill="#1E293B" font-size="13.5">• Saddle nose · Wimberger sign</text>
+  <text x="918" y="280" fill="#1E293B" font-size="13.5">• Pseudoparalysis (Parrot)</text>
+  <line x1="918" y1="304" x2="1152" y2="304" stroke="#E2E8F0"/>
+  <text x="918" y="330" fill="#0F766E" font-size="14" font-weight="700">Late (Hutchinson Triad):</text>
+  <text x="918" y="356" fill="#1E293B" font-size="13.5">• Notched Hutchinson incisors</text>
+  <text x="918" y="380" fill="#1E293B" font-size="13.5">• Interstitial keratitis</text>
+  <text x="918" y="404" fill="#1E293B" font-size="13.5">• 8th nerve deafness</text>
+  <text x="918" y="428" fill="#1E293B" font-size="13.5">  (+ Saber shins · Mulberry molars)</text>
+  <rect x="914" y="454" width="242" height="80" rx="8" fill="#F0FDFA"/>
+  <text x="926" y="478" fill="#0F766E" font-size="13" font-weight="700">Drug of Choice (10 days):</text>
+  <text x="926" y="499" fill="#115E59" font-size="12.5">Aqueous crystalline Penicillin G</text>
+  <text x="926" y="518" fill="#115E59" font-size="12.5">(Watch Jarisch-Herxheimer!)</text>
+
+  <!-- Bottom Calcification Rule -->
+  <rect x="30" y="576" width="1140" height="72" rx="12" fill="#0F172A"/>
+  <text x="600" y="605" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">🧠 CT BRAIN CALCIFICATION RULE — Never Mix Them Up!</text>
+  <text x="600" y="632" text-anchor="middle" fill="#FFFFFF" font-size="15">CMV = PERIVENTRICULAR (hugging ventricles, like "C" curve)   vs.   TOXOPLASMOSIS = DIFFUSE (scattered everywhere)</text>
+</svg>

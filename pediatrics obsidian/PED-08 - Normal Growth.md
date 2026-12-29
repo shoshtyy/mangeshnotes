@@ -62,6 +62,9 @@ tags: [pediatrics, growth-development, normal-growth, tanner-smr, anthropometry,
 ---
 
 ## 2. Laws of Growth & Anthropometry (pp. 36–38)
+
+![[PED-08-growth-ratios.jpg]]
+*Weight doubling/tripling milestones, length & head circumference rules, and Upper:Lower segment ratios (with ↑ vs. ↓ ratio pathologies). Custom study diagram verified against Marrow Pediatrics Ed8 pp. 36–38 & Nelson.*
 - **Laws:** (1) **Cephalocaudal**; (2) Limbs: **Distal → Proximal**; (3) **Differential tissue growth (Scammon's curves):** **Brain (neural)** = 90% by **2 yrs** *(~95% by 6 yrs)*; **Lymphoid** = rapid **4–8 yrs** *(peaks **~200% of adult size** before involuting!)*; **Gonadal** = quiescent till puberty; **Skeletal (general)** = double-S curve, epiphyseal fusion **18 yrs (F)**, **20–22 yrs (M)**.
 - **Weight (Avg Indian birth weight: 2.8–3 kg):**
   - First 7 days: **↓ 10%** (up to 14% preterm); regains birth weight by **10 days** (14d preterm).

@@ -60,12 +60,18 @@ tags: [pediatrics, genitourinary, cakut, renal-agenesis, potters-syndrome, mcdk,
   - **Treatment:** **Dual transplantation (Renal + Hepatic)**.
 
 ### 1.3 Horseshoe Kidney (pp. 153–154)
+
+![[PED-34-horseshoe-ct.jpg]]
+*Coronal CT abdomen demonstrating **horseshoe kidney** with medially oriented lower poles. (4× increased Wilms' tumor risk; trapped by IMA during ascent!) Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Hufeisenniere_04_-_CT_-_coronar_-_017.jpg).*
 - **Defect:** Fusion of **lower poles** (isthmus — **arrested under Inferior Mesenteric Artery, IMA**!). **Genetic association:** **Turner's syndrome (30%)**.
 - **Complications:** Ureteral obstruction → **hydronephrosis, stones, UTI**; **4-fold ↑ risk of Wilms' tumor**.
 
 ---
 
 ## 2. Obstructive Uropathy & Cloacal Exstrophy (pp. 154–155)
+
+![[PED-34-puv-vcug.jpg]]
+*Lateral voiding cystourethrogram (VCUG) demonstrating **vesicoureteric reflux** and **urethral outflow obstruction/dilatation** (classic obstructive uropathy imaging). Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Reflux_Urethra.jpg).*
 - **Frequency:** **PUJ obstruction > Posterior Urethral Valve (PUV)**.
 
 ```mermaid

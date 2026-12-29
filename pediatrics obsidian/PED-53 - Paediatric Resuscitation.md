@@ -39,6 +39,9 @@ tags: [pediatrics, resuscitation, pals, cpr, aed, defibrillation, et-tube, io-ac
 ---
 
 ## 1. Cardiopulmonary Resuscitation (CPR) Algorithm (p. 252)
+
+![[PED-53-pals-algorithm.svg]]
+*PALS arrest & airway cheat sheet: CPR ratios (`30:2` / `15:2`), Shockable (`2 → 4 J/kg`) vs. Non-shockable, Epi dose, `H's & T's`, and ET tube formulas. Verified vector diagram.*
 - **Causes of cardiopulmonary arrest in a child:** **Respiratory causes > cardiac causes** (respiratory failure, terminal stages of shock).
 
 ```mermaid

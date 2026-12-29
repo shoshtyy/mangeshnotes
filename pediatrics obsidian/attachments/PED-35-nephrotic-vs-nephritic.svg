@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Nephrotic vs. Nephritic Syndrome — Side-by-Side Spotter</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Filter Leak vs. Inflammatory Damage — Never Swap Them! (PED-35)</text>
+
+  <!-- Left Card: Nephrotic -->
+  <rect x="40" y="102" width="540" height="465" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+  <rect x="40" y="102" width="540" height="52" rx="14" fill="#0D9488"/>
+  <rect x="40" y="138" width="540" height="16" fill="#0D9488"/>
+  <text x="310" y="137" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700">NEPHROTIC SYNDROME ("Leaky Filter")</text>
+
+  <text x="68" y="190" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#0F766E">Damage:</tspan> Podocyte foot-process effacement (charge barrier lost)</text>
+  <line x1="65" y1="206" x2="555" y2="206" stroke="#E2E8F0"/>
+  <text x="68" y="232" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#0F766E">Proteinuria:</tspan> MASSIVE (&gt; 40 mg/m²/hr · UPCR &gt; 2.0)</text>
+  <line x1="65" y1="248" x2="555" y2="248" stroke="#E2E8F0"/>
+  <text x="68" y="274" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#0F766E">Albumin:</tspan> &lt; 2.5 g/dL (Hypoalbuminemia → ↓ Oncotic P)</text>
+  <line x1="65" y1="290" x2="555" y2="290" stroke="#E2E8F0"/>
+  <text x="68" y="316" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#0F766E">Lipids:</tspan> ↑↑ Cholesterol &gt; 200 mg/dL · Fatty casts / oval fat</text>
+  <line x1="65" y1="332" x2="555" y2="332" stroke="#E2E8F0"/>
+  <text x="68" y="358" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#0F766E">Edema / BP:</tspan> SEVERE anasarca · BP usually Normal</text>
+  <line x1="65" y1="374" x2="555" y2="374" stroke="#E2E8F0"/>
+  <text x="68" y="400" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#0F766E">Hematuria:</tspan> Absent / rare · No RBC casts</text>
+  <line x1="65" y1="416" x2="555" y2="416" stroke="#E2E8F0"/>
+  <text x="68" y="442" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#0F766E">m/c Cause (Kids):</tspan> Minimal Change Disease (MCD, ~85%)</text>
+  <line x1="65" y1="458" x2="555" y2="458" stroke="#E2E8F0"/>
+  <rect x="62" y="472" width="496" height="72" rx="10" fill="#F0FDFA"/>
+  <text x="80" y="498" fill="#0F766E" font-size="14.5" font-weight="700">Rx (1st episode): Oral Prednisolone 2 mg/kg/day × 6 wk,</text>
+  <text x="80" y="518" fill="#0F766E" font-size="14.5" font-weight="700">then 1.5 mg/kg alternate day × 6 wk (ISPN 12 wk)</text>
+  <text x="80" y="537" fill="#115E59" font-size="12.5">Top risks: SBP (Pneumococcus!) · Renal vein thrombosis (↓ AT-III)</text>
+
+  <!-- Right Card: Nephritic -->
+  <rect x="620" y="102" width="540" height="465" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+  <rect x="620" y="102" width="540" height="52" rx="14" fill="#DC2626"/>
+  <rect x="620" y="138" width="540" height="16" fill="#DC2626"/>
+  <text x="890" y="137" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700">NEPHRITIC SYNDROME ("Inflamed Filter")</text>
+
+  <text x="648" y="190" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#B91C1C">Damage:</tspan> GBM inflammatory disruption (immune complexes!)</text>
+  <line x1="645" y1="206" x2="1135" y2="206" stroke="#E2E8F0"/>
+  <text x="648" y="232" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#B91C1C">Proteinuria:</tspan> Mild–moderate (sub-nephrotic, &lt; 3.5 g/d)</text>
+  <line x1="645" y1="248" x2="1135" y2="248" stroke="#E2E8F0"/>
+  <text x="648" y="274" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#B91C1C">Urine:</tspan> Cola / tea-colored · <tspan font-weight="700">Dysmorphic RBCs + RBC casts!</tspan></text>
+  <line x1="645" y1="290" x2="1135" y2="290" stroke="#E2E8F0"/>
+  <text x="648" y="316" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#B91C1C">BP / Volume:</tspan> HYPERTENSION · Oliguria · Azotemia</text>
+  <line x1="645" y1="332" x2="1135" y2="332" stroke="#E2E8F0"/>
+  <text x="648" y="358" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#B91C1C">Edema:</tspan> Mild (periorbital puffiness in morning)</text>
+  <line x1="645" y1="374" x2="1135" y2="374" stroke="#E2E8F0"/>
+  <text x="648" y="400" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#B91C1C">Complement C3:</tspan> LOW in PSGN (normalizes by 6–8 wk!)</text>
+  <line x1="645" y1="416" x2="1135" y2="416" stroke="#E2E8F0"/>
+  <text x="648" y="442" fill="#0F172A" font-size="15.5"><tspan font-weight="700" fill="#B91C1C">m/c Cause (Kids):</tspan> PSGN (1–2 wk throat / 3–6 wk skin GAS)</text>
+  <line x1="645" y1="458" x2="1135" y2="458" stroke="#E2E8F0"/>
+  <rect x="642" y="472" width="496" height="72" rx="10" fill="#FEF2F2"/>
+  <text x="660" y="498" fill="#991B1B" font-size="14.5" font-weight="700">Rx (PSGN): Supportive! Fluid/salt restriction + Loop diuretic</text>
+  <text x="660" y="518" fill="#991B1B" font-size="14.5" font-weight="700">+ Antihypertensive (Penicillin only for active GAS carriage)</text>
+  <text x="660" y="537" fill="#7F1D1D" font-size="12.5">EM spotter: Subepithelial "humps" (PSGN) · Low C3 &gt; 8 wk → Think MPGN!</text>
+
+  <!-- VS Badge -->
+  <circle cx="600" cy="128" r="24" fill="#0F172A" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="600" y="134" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">VS</text>
+
+  <!-- Bottom Strip -->
+  <rect x="40" y="588" width="1120" height="62" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="600" y="614" text-anchor="middle" fill="#1E40AF" font-size="15" font-weight="700">BIOPSY TRIGGERS IN NEPHROTIC: Age &lt; 1 yr or &gt; 12 yr · Steroid-resistant · Persistent hematuria/HTN · Low C3</text>
+  <text x="600" y="636" text-anchor="middle" fill="#1E3A8A" font-size="13.5">LOW C3 DIFFERENTIAL ("PLMS"): PSGN · Lupus nephritis (SLE) · MPGN · Shunt nephritis / Infective Endocarditis</text>
+</svg>

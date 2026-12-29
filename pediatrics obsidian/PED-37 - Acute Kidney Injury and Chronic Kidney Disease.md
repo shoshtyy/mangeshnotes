@@ -37,6 +37,9 @@ tags: [pediatrics, genitourinary, aki, ckd, schwartz-formula, hus, hyperkalemia,
 ---
 
 ## 1. Acute Kidney Injury (AKI) (pp. 165–166)
+
+![[PED-37-aki-prerenal-intrinsic-postrenal.svg]]
+*AKI differentiation matrix (**Prerenal vs. Intrinsic ATN vs. Postrenal**: `BUN:Cr`, `FENa`, `UNa`, `UOsm`, casts) + urgent dialysis **AEIOU** & Schwartz eGFR. Verified vector diagram.*
 - **Definition (KDIGO):** S. Cr **↑ ≥ 0.3 mg/dL over 48 hrs** OR **1.5–2× baseline over 7 days** OR **Urine output < 0.5 mL/kg/hr for > 6 hrs**.
 
 | AKI Stage | Serum Creatinine | Urine Output |

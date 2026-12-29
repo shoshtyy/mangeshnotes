@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Pediatric Shock — Hemodynamic Arrow Grid &amp; Pressors</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Hypovolemic · Cardiogenic · Distributive (Warm vs Cold) · Obstructive (PED-54 · Surviving Sepsis 2020)</text>
+
+  <!-- Table Header -->
+  <rect x="35" y="100" width="1130" height="52" rx="10" fill="#1E293B"/>
+  <text x="195" y="133" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">SHOCK TYPE</text>
+  <text x="395" y="133" text-anchor="middle" fill="#38BDF8" font-size="15.5" font-weight="700">PRELOAD (PCWP)</text>
+  <text x="560" y="133" text-anchor="middle" fill="#FB7185" font-size="15.5" font-weight="700">CO (Cardiac Out)</text>
+  <text x="720" y="133" text-anchor="middle" fill="#FBBF24" font-size="15.5" font-weight="700">SVR (Afterload)</text>
+  <text x="880" y="133" text-anchor="middle" fill="#A78BFA" font-size="15.5" font-weight="700">SKIN / CRT</text>
+  <text x="1060" y="133" text-anchor="middle" fill="#4ADE80" font-size="15.5" font-weight="700">1st-LINE Rx</text>
+
+  <!-- Row 1: Hypovolemic -->
+  <rect x="35" y="158" width="1130" height="66" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="52" y="187" fill="#0284C7" font-size="15" font-weight="700">HYPOVOLEMIC</text>
+  <text x="52" y="208" fill="#64748B" font-size="12.5">m/c in kids! (AGE / bleed)</text>
+  <text x="395" y="198" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="560" y="198" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↓</text>
+  <text x="720" y="198" text-anchor="middle" fill="#D97706" font-size="20" font-weight="700">↑</text>
+  <text x="880" y="196" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">Cold · Mottled · CRT &gt; 3s</text>
+  <text x="1060" y="196" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="700">Balanced crystalloid / RL</text>
+
+  <!-- Row 2: Cardiogenic -->
+  <rect x="35" y="224" width="1130" height="66" fill="#F1F5F9" stroke="#E2E8F0"/>
+  <text x="52" y="253" fill="#B91C1C" font-size="15" font-weight="700">CARDIOGENIC</text>
+  <text x="52" y="274" fill="#64748B" font-size="12.5">Myocarditis · CHD · SVT</text>
+  <text x="395" y="264" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↑↑</text>
+  <text x="560" y="264" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↓↓</text>
+  <text x="720" y="264" text-anchor="middle" fill="#D97706" font-size="20" font-weight="700">↑</text>
+  <text x="880" y="262" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">Cold · Gallop · Big liver!</text>
+  <text x="1060" y="262" text-anchor="middle" fill="#B91C1C" font-size="13.5" font-weight="700">Small 5–10 mL/kg + Epi/Milr</text>
+
+  <!-- Row 3: Distributive WARM -->
+  <rect x="35" y="290" width="1130" height="66" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="52" y="319" fill="#EA580C" font-size="15" font-weight="700">DISTRIBUTIVE — WARM</text>
+  <text x="52" y="340" fill="#64748B" font-size="12.5">Early Sepsis · Anaphylaxis</text>
+  <text x="395" y="330" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="560" y="330" text-anchor="middle" fill="#16A34A" font-size="20" font-weight="700">↑</text>
+  <text x="720" y="330" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↓↓</text>
+  <text x="880" y="328" text-anchor="middle" fill="#EA580C" font-size="13.5" font-weight="600">Warm · Flash CRT · Bounding</text>
+  <text x="1060" y="328" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="700">NOREPINEPHRINE</text>
+
+  <!-- Row 4: Distributive COLD (Septic in kids!) -->
+  <rect x="35" y="356" width="1130" height="66" fill="#F1F5F9" stroke="#E2E8F0"/>
+  <text x="52" y="385" fill="#7C3AED" font-size="15" font-weight="700">SEPTIC — COLD (Kids!)</text>
+  <text x="52" y="406" fill="#64748B" font-size="12.5">More common in children!</text>
+  <text x="395" y="396" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓ / N</text>
+  <text x="560" y="396" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↓</text>
+  <text x="720" y="396" text-anchor="middle" fill="#D97706" font-size="20" font-weight="700">↑</text>
+  <text x="880" y="394" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">Cold · Delayed CRT &gt; 3s</text>
+  <text x="1060" y="394" text-anchor="middle" fill="#6D28D9" font-size="13" font-weight="700">Epi (0.05–0.3 µg/kg/min)</text>
+
+  <!-- Row 5: Obstructive -->
+  <rect x="35" y="422" width="1130" height="66" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="52" y="451" fill="#0F766E" font-size="15" font-weight="700">OBSTRUCTIVE</text>
+  <text x="52" y="472" fill="#64748B" font-size="12.5">Tamponade · Tension PTX</text>
+  <text x="395" y="462" text-anchor="middle" fill="#64748B" font-size="16" font-weight="700">↑ / ↓</text>
+  <text x="560" y="462" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↓↓</text>
+  <text x="720" y="462" text-anchor="middle" fill="#D97706" font-size="20" font-weight="700">↑</text>
+  <text x="880" y="460" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">JVD ↑ · Pulsus paradoxus</text>
+  <text x="1060" y="460" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="700">Decompress / Drain NOW!</text>
+
+  <!-- Bottom 2 Golden Rule Cards -->
+  <rect x="35" y="512" width="550" height="136" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="58" y="544" fill="#991B1B" font-size="16" font-weight="700">⚠️ GOLDEN RULE: HYPOTENSION IS A LATE SIGN!</text>
+  <text x="58" y="572" fill="#7F1D1D" font-size="14">• Children compensate with <tspan font-weight="700">↑ HR + ↑ SVR</tspan> until they crash!</text>
+  <text x="58" y="596" fill="#7F1D1D" font-size="14">• <tspan font-weight="700">Min Systolic BP formula (1–10 yr):</tspan> 70 + (2 × Age in yr)</text>
+  <text x="58" y="620" fill="#7F1D1D" font-size="14">• Early shock clues: Tachycardia · Prolonged CRT · Low urine (&lt;1 mL/kg/h)</text>
+
+  <rect x="615" y="512" width="550" height="136" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="638" y="544" fill="#0F766E" font-size="16" font-weight="700">SURVIVING SEPSIS 2020 (PEDIATRIC) UPDATES</text>
+  <text x="638" y="572" fill="#115E59" font-size="14">• Prefer <tspan font-weight="700">Balanced Crystalloid (RL / Plasma-Lyte)</tspan> over 0.9% NS</text>
+  <text x="638" y="596" fill="#115E59" font-size="14">• Up to 40–60 mL/kg (in 10–20 mL/kg aliquots) if ICU available</text>
+  <text x="638" y="620" fill="#115E59" font-size="14">• <tspan font-weight="700">Epinephrine / Norepinephrine</tspan> over Dopamine (1st-line pressor!)</text>
+</svg>

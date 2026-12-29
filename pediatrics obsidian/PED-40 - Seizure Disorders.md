@@ -64,6 +64,12 @@ tags: [pediatrics, cns, seizures, febrile-seizures, absence-seizures, jme, west-
 
 ## 2. Absence Seizures, JME & Epilepsy Syndromes (pp. 182–184)
 
+![[PED-40-hypsarrhythmia-eeg.png]]
+*Classic **hypsarrhythmia EEG** — chaotic, asynchronous, high-voltage (`>200 µV`) slow waves & multifocal spikes pathognomonic of **West syndrome (infantile spasms)**. Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Hypsarrhythmia.png).*
+
+![[PED-40-epilepsy-syndromes.svg]]
+*6-card pediatric epilepsy syndrome matcher: **West**, **Absence (`3-Hz`)**, **JME**, **Lennox-Gastaut**, **Benign Rolandic**, and **Febrile Seizures**. Verified vector diagram.*
+
 | Syndrome | Age & Genetics | Clinical Features & Triggers | Classic EEG | Treatment (DOC) |
 |---|---|---|---|---|
 | **Absence Seizures** *(Petit mal)* | **> 5 yrs** (school-going) | Vacant stares, eye flutters (**up to 30 sec**, *no post-ictal drowsiness!*); triggered by **hyperventilation (diagnostic!)** & stress | **Typical: 3 Hz spike & wave**<br>**Atypical:** book prints *10 Hz* *(⚖️ standard textbooks: **slow < 2.5 Hz** spike & wave)* | **DOC in India: Valproate** *(⚖️ global 1st-line: **Ethosuximide** if pure absence!)*; 2nd line: **Lamotrigine** |

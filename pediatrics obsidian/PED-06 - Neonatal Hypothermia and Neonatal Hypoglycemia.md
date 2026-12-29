@@ -40,6 +40,9 @@ tags: [pediatrics, neonatology, hypothermia, kmc, brown-fat, hypoglycemia, idm, 
 ---
 
 ## 1. Temperature Regulation & Neonatal Hypothermia (pp. 24–25)
+
+![[PED-06-heat-loss-cutoffs.jpg]]
+*4 mechanisms of neonatal heat loss (evaporation, conduction, convection, radiation) with WHO temperature cutoffs and hypoglycemia rescue thresholds. Custom study diagram verified against Marrow Pediatrics Ed8 pp. 24–27 & WHO/AAP.*
 - **Normal temperature:** **36.5–37.5°C**; **Site:** Roof of **dry axilla**; **Instrument:** **Electronic thermometer**.
 - **Mechanisms of heat loss:**
   - **Radiation (Major mechanism)** — cold walls/windows nearby *(no contact!)*.
