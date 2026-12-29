@@ -202,6 +202,10 @@ Any abortion + septic foci = SEPTIC ABORTION
 
 ## 6. Management of Cervical Incompetence
 
+![[OBG-80-cervical-cerclage.png]]
+*Cervical cerclage placement diagram: **1** = placenta, **2** = uterine wall, **3** = cerclage suture ring placed at internal os, **4** = cervix. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Cervical_Cerclage-(international).png).*
+
+
 ### 6.1 Cervical circlage
 
 **Principle:** **sutures placed around the internal os** (stitch to hold it shut).
@@ -306,6 +310,25 @@ Any abortion + septic foci = SEPTIC ABORTION
 > - If **labour begins before 37 weeks with a McDonald stitch in place, cut the stitch immediately**; a stitch left in during contractions can **tear the cervix**.
 > - **Rescue circlage** is a *last-chance* procedure: it is acceptable with bulging membranes but only if **< 4 cm dilated, no infection, no contractions**.
 > - ➕ In a woman with **both** short cervix and previous loss, **combining** circlage + progesterone follows the book's flowchart.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Classic **cervical insufficiency** story: *"My water broke suddenly and the baby slipped out painlessly in 2nd trimester (`16–22 wk`) with barely any contractions."* — Contrast that with typical preterm labor (painful regular contractions first!).
+- **First-step clinic action:** In a singleton with **prior spontaneous preterm birth** and **TVS cervical length `< 25 mm`** (before 24 wk), offer **cervical cerclage** (history-indicated at **`12–14 wk`**) or vaginal **micronized progesterone**. Always screen & treat **vaginal/urine infections** before placing the stitch!
+- **Red flags & escalation:** **Active bleeding, regular contractions, PPROM, chorioamnionitis, or lethal fetal anomaly** = **absolute contraindications to cerclage**! And if a patient **with a cerclage** arrives in preterm labor or PPROM → **remove the stitch immediately** to prevent catastrophic **cervical laceration / uterine rupture**!
+- **Common bedside mistakes:** Scheduling removal too late — routinely cut a **McDonald cerclage at `36–37 wk`** in OPD (without anesthesia!), whereas an **abdominal/transabdominal cerclage** stays permanently and requires **elective LSCS**.
+- **Differential pearls:** **McDonald** (purse-string, no bladder dissection, **m/c, easiest**) vs. **Shirodkar** (higher near internal os, requires bladder/rectal mucosal dissection, harder to remove). Remember **3 consecutive painless 2nd-tri losses** = classic history-indicated cerclage; **≥ 2–3 total losses** = evaluate for **RPL** (parental karyotype, APLA, uterine anomaly, thyroid).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  RPL["Painless 2nd-Tri Loss\n(Cervical Incompetence)"] --> C["Cerclage 12-14 wk\n(McDonald / Shirodkar)"] --> REM["Remove at 36-37 wk\n(or earlier if ROM/labor!)"]
+```
 
 ---
 

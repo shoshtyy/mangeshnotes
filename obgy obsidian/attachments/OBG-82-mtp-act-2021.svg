@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">MTP Amendment Act 2021 (India) &amp; Abortion Regimens</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Gestational Age Opinion Rules · 1st-Tri MMA · Suction Evacuation · 2nd-Tri (OBG-82)</text>
+
+  <!-- 3 Legal Tiers -->
+  <rect x="35" y="102" width="365" height="225" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="35" y="102" width="365" height="44" rx="14" fill="#16A34A"/>
+  <rect x="35" y="130" width="365" height="16" fill="#16A34A"/>
+  <text x="217" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">UP TO 20 WEEKS</text>
+  <text x="217" y="176" text-anchor="middle" fill="#166534" font-size="20" font-weight="700">1 RMP Opinion</text>
+  <text x="55" y="210" fill="#1E293B" font-size="13.5">• Contraceptive failure extended</text>
+  <text x="55" y="234" fill="#1E293B" font-size="13.5">  to <tspan font-weight="700">UNMARRIED women too!</tspan></text>
+  <text x="55" y="260" fill="#1E293B" font-size="13.5">• Risk to life / physical / mental</text>
+  <text x="55" y="284" fill="#1E293B" font-size="13.5">• Rape · Fetal anomaly</text>
+  <text x="55" y="310" fill="#166534" font-size="12.5" font-weight="700">Strict confidentiality (penalty = 1 yr jail!)</text>
+
+  <rect x="417" y="102" width="365" height="225" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="417" y="102" width="365" height="44" rx="14" fill="#D97706"/>
+  <rect x="417" y="130" width="365" height="16" fill="#D97706"/>
+  <text x="600" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">20 TO 24 WEEKS</text>
+  <text x="600" y="176" text-anchor="middle" fill="#B45309" font-size="20" font-weight="700">2 RMP Opinions</text>
+  <text x="437" y="210" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">Special categories ONLY:</tspan></text>
+  <text x="437" y="234" fill="#1E293B" font-size="13.5">  Survivors of rape/incest · Minors</text>
+  <text x="437" y="258" fill="#1E293B" font-size="13.5">  Change of marital status · Disabled</text>
+  <text x="437" y="282" fill="#1E293B" font-size="13.5">  Mental illness · Disaster / emergency</text>
+  <text x="437" y="310" fill="#92400E" font-size="12.5" font-weight="700">(Also fetal malformation incompatible w/ life)</text>
+
+  <rect x="800" y="102" width="365" height="225" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="800" y="102" width="365" height="44" rx="14" fill="#DC2626"/>
+  <rect x="800" y="130" width="365" height="16" fill="#DC2626"/>
+  <text x="982" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">BEYOND 24 WEEKS</text>
+  <text x="982" y="176" text-anchor="middle" fill="#991B1B" font-size="18" font-weight="700">State Medical Board</text>
+  <text x="820" y="210" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">No upper limit</tspan> ONLY for:</text>
+  <text x="820" y="234" fill="#1E293B" font-size="13.5">  Substantial fetal abnormality</text>
+  <text x="820" y="258" fill="#1E293B" font-size="13.5">• Board members: Gynecologist +</text>
+  <text x="820" y="282" fill="#1E293B" font-size="13.5">  Pediatrician + Radiologist/Sonologist</text>
+  <text x="820" y="310" fill="#991B1B" font-size="12.5" font-weight="700">(Emergency life-save = 1 RMP anytime!)</text>
+
+  <!-- Medical Abortion Regimens -->
+  <rect x="35" y="352" width="555" height="205" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="352" width="555" height="42" rx="14" fill="#2563EB"/>
+  <rect x="35" y="378" width="555" height="16" fill="#2563EB"/>
+  <text x="312" y="380" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">MEDICAL ABORTION (MMA — Up to 9 wk / 63 d!)</text>
+  <text x="58" y="424" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Day 1:</tspan> <tspan font-weight="700">Mifepristone 200 mg PO</tspan> (antiprogestin!)</text>
+  <text x="58" y="452" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">24–48 hr later:</tspan> <tspan font-weight="700">Misoprostol 800 µg</tspan> (buccal / SL / PV)</text>
+  <text x="58" y="480" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">India Combipack (≤ 7 wk):</tspan> 200 mg Mife + 400 µg Miso</text>
+  <text x="58" y="508" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Follow-up:</tspan> Day 14 (rule out ongoing / retained)</text>
+  <text x="58" y="538" fill="#B91C1C" font-size="13" font-weight="700">🚫 Contraindications: Ectopic · Adrenal failure · IUD in situ · Severe anemia</text>
+
+  <rect x="610" y="352" width="555" height="205" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="610" y="352" width="555" height="42" rx="14" fill="#0D9488"/>
+  <rect x="610" y="378" width="555" height="16" fill="#0D9488"/>
+  <text x="887" y="380" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">SURGICAL (MVA / S&amp;E) &amp; ANTI-D RULES</text>
+  <text x="633" y="424" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">MVA (Manual Vacuum Asp.):</tspan> Up to <tspan font-weight="700">12 wk</tspan> (Karman!)</text>
+  <text x="633" y="452" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">D&amp;E (Dilatation &amp; Evac.):</tspan> 13–20+ wk (cervical prep!)</text>
+  <text x="633" y="480" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Antibiotic prophylaxis:</tspan> Doxycycline 200 mg PO stat</text>
+  <text x="633" y="508" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Rh− Anti-D:</tspan> <tspan font-weight="700">&lt;12 wk: 50 µg</tspan> · <tspan font-weight="700">≥12 wk: 300 µg</tspan> (72 hr!)</text>
+  <text x="633" y="538" fill="#0F766E" font-size="13" font-weight="700">Consent: ONLY the woman (≥ 18 yr — NO husband consent!)</text>
+
+  <!-- Bottom Strip -->
+  <rect x="35" y="580" width="1130" height="66" rx="12" fill="#0F172A"/>
+  <text x="600" y="619" text-anchor="middle" fill="#FDE047" font-size="15.5" font-weight="700">WHO CAN DO MTP?  Qualified OBG (MD/MS/DGO) OR MBBS trained in 25 MTPs (≥5 independent) · Only at approved centers!</text>
+</svg>

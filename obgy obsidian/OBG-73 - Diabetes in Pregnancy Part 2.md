@@ -58,6 +58,10 @@ source_pages: "Marrow OBG Ed8, Vol 2, pp. 381-385"
 
 ## 3. Diagnosis: DIPSI Criteria (pp. 381-382)
 
+![[OBG-72-gdm-dipsi-iadpsg.svg]]
+*Quick visual comparison of **DIPSI vs. IADPSG** diagnostic thresholds, target sugars, and postpartum 6–12 wk OGTT. Verified vector diagram.*
+
+
 ### 3.1 Recommendations (book)
 - **1st test: at the 1st antenatal visit.**
 - **Repeat: at 24-28 weeks of pregnancy** (if the first was normal).
@@ -310,6 +314,26 @@ source_pages: "Marrow OBG Ed8, Vol 2, pp. 381-385"
 > - **A normal 6-week OGTT = GDM resolved**; **abnormal = persistent diabetes or impaired glucose tolerance** (manage as T2DM).
 > - **Breast-feeding** improves maternal glucose handling and ↓ the baby's later obesity/diabetes risk (see [[OBG-110 - Puerperium]]).
 > - **Women with prior GDM** should have **annual glucose screening** and **lifestyle advice**; they carry a ~ 30-50% lifetime risk of type 2 diabetes.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **DIPSI** is massively practical in Indian OPDs because the mother does **not need to be fasting** — give `75 g` oral glucose in 300 mL water regardless of last meal and draw a single **2-hr venous plasma glucose** (`≥ 140 mg/dL` = GDM; `≥ 200` = overt DM!).
+- **First-step clinic action:** Start **Medical Nutrition Therapy (MNT) + 30 min daily walk** for **2 weeks** and track **SMBG targets**: **`Fasting < 95 mg/dL`**, **`1-hr PP < 140`**, **`2-hr PP < 120`**. If targets fail after 2 wk (or `2-hr PP ≥ 200` upfront), start **Insulin (gold standard!)** — metformin is an alternative if patient declines/cannot manage insulin.
+- **Red flags & escalation:** **Macrosomia (`EFW ≥ 4.0–4.5 kg`)**, polyhydramnios, or sudden **falling insulin requirement in late 3rd trimester** (ominous sign of **aging/failing placenta** → imminent **IUD**!) → admit promptly for NST/BPP/Doppler and delivery planning!
+- **Common bedside mistakes:** Stopping insulin on the morning of delivery without switching to an **intrapartum glucose + insulin sliding scale** (target **`70–110 / 70–120 mg/dL`** to prevent **neonatal hyperinsulinemic hypoglycemia!**), OR forgetting the **mandatory `6–12 wk` postpartum 75 g OGTT** (50% risk of future Type 2 DM!).
+- **Differential pearls:** **Insulin** does **NOT** cross the placenta (safest!); **metformin** & glyburide cross slightly (metformin preferred over glyburide for less neonatal hypoglycemia). **Avoid delivery < 39 wk** if well-controlled (GDM delays fetal lung surfactant!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  S["1st Visit / 24-28w\n75g DIPSI"] -- ">=140 mg/dL" --> MNT["MNT + Exercise x 2 wk"]
+  MNT -- "F>=95 / 2h>=120" --> INS["Start Insulin (Gold Std)\nor Metformin"] --> DEL["Deliver 39-40w\n(6-12w PP OGTT!)"]
+```
 
 ---
 

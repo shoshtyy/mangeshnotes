@@ -156,6 +156,10 @@ tags: [obg, gynaecology, vulva, bartholin-gland, hymen, clitoris, neet-pg, inice
 
 ## 3. Bartholin Gland (pp. 24-25)
 
+![[OBG-05-bartholin-cyst.png]]
+*Clinical photograph of a **right posterolateral Bartholin cyst** (classic `4/8 o'clock` vestibular swelling). Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Barthonlincyst2011.png).*
+
+
 ### 3.1 Anatomy
 - **Also known as: greater vestibular gland.**
 - **Location:** **between the labia minora and majora, at the junction of the anterior 2/3rd and posterior 1/3rd** (within the **superficial perineal pouch**).
@@ -240,6 +244,21 @@ BARTHOLIN CYST
 - **Bartholin gland: 4 and 8 o'clock, not palpable normally; cyst is painless unilateral, abscess is painful.**
 - **Management ladder: < 3 cm asymptomatic = watch; I and D + Word catheter for > 3 cm, symptomatic, abscess; marsupialisation if recurrent (< 40 years); excision + biopsy if ≥ 40 years.**
 - **Any solid or fixed vulval mass → biopsy.**
+- **What you actually see / ask on rounds:** **Bartholin gland cyst/abscess** sits strictly at **`4 o'clock` or `8 o'clock` posterolaterally** in the vestibule (never anteriorly — anterior = **Skene gland**!).
+- **First-step clinic action:** **Uncomplicated small cyst** → warm sitz baths; **painful abscess / recurrent cyst** → **I&D + Word catheter (4–6 wk) OR Marsupialization** (**never simply aspirate** — recurs!).
+- **Red flags & escalation:** **Bartholin mass in a woman `> 40 yr`** → **ALWAYS rule out Bartholin gland adenocarcinoma** (biopsy/excise — do NOT just marsupialize!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  B["Bartholin Cyst/Abscess\n(4 or 8 oclock!)"] --> S{"Symptomatic / >40 yr?"}
+  S -- "Small asymp." --> W["Warm sitz baths"]
+  S -- "Abscess/Recurrent" --> M["I&D + Word Cath / Marsup."]
+  S -- "Age > 40 yr" --> BX["BIOPSY (R/O Adenoca!)"]
+```
 
 ---
 

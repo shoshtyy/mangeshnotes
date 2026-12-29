@@ -128,6 +128,10 @@ This chapter gives the **shape, size, parts and relations** of the three organs 
 
 ## 4. Uterus (pp. 9-11)
 
+![[OBG-02-female-repro-diagram.png]]
+*Sagittal **Female Reproductive System** anatomy (uterine tube, ovary, uterus, cervix, fornix, vesicouterine & rectouterine pouches, greater vestibular gland). Source: [Blausen / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:Blausen_0400_FemaleReproSystem_02.png).*
+
+
 ### 4.1 General features
 - **Shape: pear-shaped.**
 - **Size: 3 × 2 × 1 inches.**
@@ -218,6 +222,27 @@ This chapter gives the **shape, size, parts and relations** of the three organs 
 > **"Uterovesical fold = where the bladder flap is made at C-section (bladder flap at the LUS)".** **Pouch of Douglas = lowest part of the peritoneal cavity in a standing/sitting woman: blood, pus and ascites collect here, so culdocentesis tests for them.** ➕ **Posterior fornix puncture** is how it is done.
 
 🩺 **Clinical importance:** the **"living ligature" is why massage and oxytocics stop PPH** (the muscle compresses vessels) ([[OBG-103 - Postpartum Hemorrhage]]). **A positive culdocentesis (non-clotting blood) in a woman with amenorrhoea and pain = ruptured ectopic.**
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Look for **adnexal tenderness + mobile cyst** vs. **fixed hard mass** on bimanual exam — and remember the **ovary has NO peritoneal covering over its surface**, so epithelial cancers shed early into the peritoneal cavity (**omental caking & ascites!**).
+- **First-step OT / clinic action:** When performing **salpingectomy or oophorectomy**, identify the **ureter entering the pelvis right beneath the IP ligament** (pelvic brim!) before firing bipolar or tying a ligature. In **ectopic pregnancy**, remember **ampulla = m/c site**, **isthmus = narrowest & earliest rupture**!
+- **Red flags & escalation:** Sudden **severe unilateral colicky pelvic pain + nausea/vomiting** in a woman with a known cyst or enlarged ovary → **ovarian torsion!** Don't wait hours for Doppler if clinical suspicion is high (**preserved arterial flow does NOT rule out torsion!**) — urgent **laparoscopic detorsion** preserves fertility!
+- **Common bedside mistakes:** Confusing **ovarian ligament** (connects ovary to uterus, *contains NO ovarian vessels!*) with the **infundibulopelvic / suspensory ligament** (connects ovary to pelvic wall, *contains the ovarian vessels!*).
+- **Differential pearls:** **Endometrium** = *stratum functionalis* (sheds monthly) vs. *stratum basalis* (regenerates — destroying this causes **Asherman syndrome**!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  O["Ovary (no peritoneum!)"] --> IP["IP Ligament\n(Ovarian vessels!)"] --> PA["Para-aortic LNs\n(L renal vein)"]
+  O -.-> OL["Ovarian Ligament\n(NO vessels! to Uterus)"]
+  FT["Fallopian Tube"] --> A["Ampulla (m/c fert. & ectopic)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Tube:** 10 cm; **interstitium (narrowest, anatomical sphincter) -> isthmus (2nd narrowest; ligation site; physiological sphincter) -> ampulla (widest/longest; fertilisation; ectopic; plicae) -> infundibulum (fimbriae).** **Peg cells in the lining.** **TB -> ampulla, B/L cornual block; gonorrhoea -> fimbrial block;** **HSG = IOC for patency;** **laparoscopic ligation at the isthmus; hysteroscopic (Essure) at the interstitium.**

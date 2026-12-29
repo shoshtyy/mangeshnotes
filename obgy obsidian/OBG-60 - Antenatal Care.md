@@ -21,6 +21,10 @@ You now know how to date a pregnancy ([[OBG-57 - Basics of Pregnancy Part 1]]), 
 
 ## 2. Antenatal Visits
 
+![[OBG-60-anc-visits-vaccines.svg]]
+*MoHFW (4-visit) vs. WHO 2016 (8-contact) ANC schedules, I-NIPI supplements, safe vs. contraindicated vaccines, danger signs & hyperemesis thiamine rule. Verified vector diagram.*
+
+
 *Book: p. 315*
 
 | Recommendation | Number of visits |
@@ -471,6 +475,25 @@ You now know how to date a pregnancy ([[OBG-57 - Basics of Pregnancy Part 1]]), 
 - **Unilateral painful swollen leg = DVT** until proven otherwise; do not label it varicose veins ([[Hematology MOC]]) ➕.
 - **Backache with fever, flank pain or urinary symptoms = pyelonephritis; rhythmic low backache with tightenings = preterm labour** ➕ ([[OBG-91 - Preterm Labor]]).
 - **Heartburn** (not in the book) is common in T2/T3 because of progesterone-relaxed lower oesophageal sphincter; treat with **antacids and positioning** ➕.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Booking ANC visit sets the tone for the whole pregnancy: check **BP, weight/BMI, pallor, pedal edema, urine dipstick, Hb, blood group/Rh, HIV, HBsAg, VDRL, TSH, and 75 g DIPSI/OGTT** — never send a pregnant patient home without checking her **Rh status** and **baseline BP**.
+- **First-step clinic action:** Start **folic acid `400 µg/day`** preconception through 12 wk (**`4–5 mg/day`** if prior NTD, DM, obesity, or on anti-epileptics); begin **IFA (`60 mg elemental Fe + 500 µg FA`)** after 12–14 wk (**180 tabs ANC + 180 tabs PNC** under I-NIPI) and **calcium (`500 mg × 2/day` — separate from iron by ≥ 2 hr!)**.
+- **Red flags & escalation:** Teach every mother the **danger signs** on day 1: **vaginal bleeding, severe headache/blurring/epigastric pain (PIH), leaking PV, fever, decreased fetal movements, convulsions, or breathlessness** → come to the hospital **immediately**.
+- **Common bedside mistakes:** Giving **IV dextrose BEFORE thiamine (Vitamin B1)** in **hyperemesis gravidarum** — triggers acute **Wernicke's encephalopathy** (ataxia, ophthalmoplegia, confusion)! Also accidentally giving **live vaccines** (`MMR, Varicella, BCG, Yellow fever`).
+- **Differential pearls:** **MoHFW India minimum** = **4 visits** (vs. **WHO 2016 = 8 contacts**); **Tdap** is ideally given at **`27–36 wk` in every pregnancy** (regardless of prior interval) for passive neonatal pertussis immunity.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  V1["1st Visit (<12w)\nLabs + Dating + FA"] --> V2["2nd (14-26w)\nTIFFA 18-22w + IFA + Td"] --> V3["3rd (28-34w)\nTdap + GDM + Anti-D (28w)"] --> V4["4th (36w-Term)\nLie / Presentation / Birth Plan"]
+```
 
 ---
 

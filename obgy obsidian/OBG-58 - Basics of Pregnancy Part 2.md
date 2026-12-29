@@ -273,6 +273,10 @@ Details of labour in [[OBG-98 - Stages of Labor Normal and Abnormal]] and [[OBG-
 
 ## 7. Height of the Uterus (Fundal Height)
 
+![[OBG-57-pregnancy-dating-edd.svg]]
+*Quick visual recap of **fundal height landmarks (`12–40 wk`)**, **1st-trimester signs**, and **GTPAL** obstetric scoring. Verified vector diagram.*
+
+
 *Book: p. 310*
 
 ### 7.1 Landmarks (book diagram)
@@ -344,6 +348,25 @@ Details of labour in [[OBG-98 - Stages of Labor Normal and Abnormal]] and [[OBG-
 - **Uterus larger than dates + pain + dark bleeding + hard woody uterus = concealed abruption** ([[OBG-86 - Antepartum Hemorrhage Part 1]]).
 - **Uterus smaller than dates + reduced movements** → **urgent growth scan with Doppler** ([[OBG-59 - Umbilical Cord and Doppler in Pregnancy]]).
 - **Transverse lie gives a wide, low fundus (small height, wide girth)**: see [[OBG-106 - Malpresentation Part 1]].
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Always ask the mother to empty her bladder** before measuring **symphysio-fundal height (SFH)** — a full bladder artificially pushes the uterus upward by `2–4 cm` and mimics polyhydramnios, twins, or macrosomia!
+- **First-step clinic action:** Record the obstetric score accurately using **GTPAL** (*Gravida, Term, Preterm, Abortion, Living*) and measure SFH from the **top of the pubic symphysis to the uterine fundus** (in cm, with the non-numbered side of the tape facing up first to prevent bias).
+- **Red flags & escalation:** **Size > Dates (`> 2–3 cm`)** → rule out wrong dates, **twins, polyhydramnios, macrosomia, fibroids, or molar pregnancy**; **Size < Dates (`> 2–3 cm`)** → rule out wrong dates, **FGR, oligohydramnios, transverse lie, or IUD**; obtain growth USG + Doppler promptly.
+- **Common bedside mistakes:** Counting **twins** as `P2` instead of **`P1`** (delivery of twins is **1 parity event**, though **`L2`** living children!), and forgetting that at **36 wk** the fundus peaks at the xiphisternum then **drops slightly toward 32 wk at 40 wk** due to **lightening** (engagement).
+- **Differential pearls:** **Presumptive** signs = maternal symptoms (amenorrhea, nausea, quickening); **Probable** = doctor's exam findings (Hegar, Goodell, Chadwick, Osiander, Palmer); **Positive** = **direct proof of fetus** (FHR on Doppler, fetal parts/movements felt by examiner, USG).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  FH["Fundal Height (SFH)"] --> W12["12 wk: Symphysis"] --> W20["20-24 wk: Umbilicus"] --> W36["36 wk: Xiphisternum\n(Highest!)"] --> W40["40 wk: Drops to 32 wk\n(Lightening!)"]
+```
 
 ---
 

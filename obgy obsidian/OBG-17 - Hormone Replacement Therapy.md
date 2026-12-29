@@ -98,6 +98,10 @@ It builds directly on [[OBG-16 - Menopause]] (symptoms and POI) and [[OBG-12 - H
 
 ## 3. Types of HRT and Their Advantages and Disadvantages (printed p. 88)
 
+![[OBG-16-menopause-poi-hrt.svg]]
+*Quick visual reference for **HRT regimen selection** (`intact uterus = E+P` · `hysterectomized = E-only` · `transdermal safest` · WHI timing hypothesis). Verified vector diagram.*
+
+
 ### 3.1 Estrogen-only HRT
 
 | **Advantage** | **Disadvantage** |
@@ -229,6 +233,29 @@ Normally, no uterus = **estrogen only.** But **E + P is still given** when there
 > [!tip] 🩺 Clinical tips and tricks
 > - **Why endometriosis?** Unopposed estrogen can **reactivate residual endometriotic deposits** (even after hysterectomy), and rare **malignant change** can occur. Adding progestogen reduces this. ➕
 > - **Why subtotal hysterectomy?** A cuff of **cervical canal endometrium** can remain and bleed or grow. If cyclic spotting occurs on E-only HRT after a subtotal hysterectomy, think of this. ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Before starting HRT, ask the **3 gating questions**: **1) Does she still have a uterus?**, **2) Is she `< 60 yr` or `< 10 yr` past menopause?** (*timing hypothesis!*), **3) Any VTE / breast Ca / stroke / liver / undiagnosed bleed CIs?**
+- **First-step clinic action:** Choose the **lowest effective dose** via the **safest route (`transdermal E2 patch/gel`!)** — bypasses hepatic first-pass effect, sharply lowering **VTE, stroke, and triglyceride spike**! **Add a progestin** (cyclic or continuous combined, or LNG-IUS!) if the **uterus is intact**.
+- **Red flags & escalation:** **New unscheduled heavy/persistent bleeding** after > 6 months of continuous combined HRT, **new breast lump**, or **unilateral calf pain/dyspnea** → stop & investigate promptly (**TVS/EB · mammogram · Doppler/CTPA**)!
+- **Common bedside mistakes:** Prescribing **estrogen-alone HRT** after hysterectomy in a woman with a history of **extensive endometriosis** (reactivated implants can even undergo malignant change!) or **endometrial cancer** — give **E + P** there! Also **NEVER prescribe systemic HRT solely to prevent heart disease or dementia**.
+- **Differential pearls:** **Isolated GSM (dryness/dyspareunia)** → **local vaginal E2 cream/tablet** (no systemic progestin needed!); **Vasomotor + intact uterus** → **transdermal E2 + micronized progesterone**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  H["HRT Indicated (<60y / <10y)"] --> CI{"Any Absolute CI?\n(Breast Ca / VTE / PMB)"} 
+  CI -- "YES" --> NH["Non-hormonal (SSRI / Fezolinetant)"]
+  CI -- "NO" --> U{"Uterus Intact?"}
+  U -- "YES" --> EP["Transdermal E2 + Progestin"]
+  U -- "NO" --> EO["Transdermal E2 ONLY"]
+```
 
 ---
 

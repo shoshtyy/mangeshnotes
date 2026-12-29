@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">46,XX DSD &amp; Congenital Adrenal Hyperplasia (CAH)</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">21α- vs. 11β- vs. 17α-Hydroxylase Blocks · Ambiguous Genitalia Rule (OBG-30)</text>  <rect x="35" y="100" width="1130" height="315" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="35" y="100" width="1130" height="40" rx="14" fill="#DC2626"/>
+  <rect x="35" y="126" width="1130" height="14" fill="#DC2626"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">STEROID ENZYME BLOCKS — 1-GLANCE 2×2 CHEAT MATRIX</text>
+  <text x="58" y="168" fill="#991B1B" font-size="13.5" font-weight="700">ENZYME DEFICIENCY</text>
+  <text x="295" y="168" fill="#991B1B" font-size="13.5" font-weight="700">BLOOD PRESSURE &amp; K⁺</text>
+  <text x="530" y="168" fill="#991B1B" font-size="13.5" font-weight="700">ANDROGENS / 17-OHP</text>
+  <text x="765" y="168" fill="#991B1B" font-size="13.5" font-weight="700">AMBIGUOUS IN 46,XX?</text>
+  <text x="975" y="168" fill="#991B1B" font-size="13.5" font-weight="700">AMBIGUOUS IN 46,XY?</text>
+  <line x1="55" y1="178" x2="1145" y2="178" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="218" fill="#1E293B" font-size="14" font-weight="700">21α-Hydroxylase (95% m/c!)</text>
+  <text x="295" y="218" fill="#DC2626" font-size="13.5" font-weight="700">↓ BP · ↓ Na⁺ · ↑ K⁺</text>
+  <text x="530" y="218" fill="#1E293B" font-size="13.5">↑↑ Androgens · <tspan font-weight="700">↑↑ 17-OHP</tspan></text>
+  <text x="765" y="218" fill="#DC2626" font-size="13.5" font-weight="700">YES (virilized!)</text>
+  <text x="975" y="218" fill="#16A34A" font-size="13.5">NO (precocious pub.)</text>
+  <rect x="50" y="236" width="1100" height="52" rx="6" fill="#FEF2F2"/>
+  <text x="58" y="267" fill="#1E293B" font-size="14" font-weight="700">11β-Hydroxylase (~5%)</text>
+  <text x="295" y="267" fill="#2563EB" font-size="13.5" font-weight="700">↑ BP · ↓ K⁺ (↑ 11-DOC!)</text>
+  <text x="530" y="267" fill="#1E293B" font-size="13.5">↑↑ Androgens · ↑ 11-deoxycort.</text>
+  <text x="765" y="267" fill="#DC2626" font-size="13.5" font-weight="700">YES (virilized!)</text>
+  <text x="975" y="267" fill="#16A34A" font-size="13.5">NO (precocious pub.)</text>
+  <text x="58" y="318" fill="#1E293B" font-size="14" font-weight="700">17α-Hydroxylase (Rare!)</text>
+  <text x="295" y="318" fill="#2563EB" font-size="13.5" font-weight="700">↑ BP · ↓ K⁺ (↑ DOC!)</text>
+  <text x="530" y="318" fill="#475569" font-size="13.5">↓↓ Androgens &amp; ↓↓ E2</text>
+  <text x="765" y="318" fill="#16A34A" font-size="13.5">NO (delayed pub.)</text>
+  <text x="975" y="318" fill="#DC2626" font-size="13.5" font-weight="700">YES (female pheno.!)</text>
+  <rect x="50" y="336" width="1100" height="58" rx="6" fill="#F0FDFA"/>
+  <text x="58" y="362" fill="#0F766E" font-size="13.5" font-weight="700">Quick Memory Trick:</text>
+  <text x="235" y="362" fill="#1E293B" font-size="13.5"><tspan font-weight="700">All "1"-ending enzymes (11β, 17α) → ↑ BP!</tspan> (11-DOC has mineralocorticoid action!) · Only <tspan font-weight="700">21α = Salt-Wasting (↓ BP, ↑ K⁺)!</tspan></text>
+  <text x="235" y="382" fill="#475569" font-size="12.5">Remember: All CAH = <tspan font-weight="700">Autosomal Recessive</tspan> · Prenatal Dx: CVS/Amnio · Prenatal Rx (prevent virilizing XX fetus): <tspan font-weight="700">Dexamethasone!</tspan></text>
+  <rect x="35" y="435" width="550" height="128" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="435" width="550" height="40" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="461" width="550" height="14" fill="#7C3AED"/>
+  <text x="310.0" y="462" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">OTHER 46,XX DSDs</text>
+  <text x="58" y="500" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#6D28D9">Ovotesticular DSD (True Hermaph.):</tspan> BOTH ovarian + testicular tissue</text>
+  <text x="58" y="525" fill="#475569" font-size="13">m/c karyotype = <tspan font-weight="700">46,XX</tspan> · Ovotestis m/c gonad!</text>
+  <text x="58" y="548" fill="#475569" font-size="12.5">Maternal luteoma / exogenous androgens → XX virilization (non-prog.)</text>
+  <rect x="615" y="435" width="550" height="128" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="615" y="435" width="550" height="40" rx="14" fill="#0D9488"/>
+  <rect x="615" y="461" width="550" height="14" fill="#0D9488"/>
+  <text x="890.0" y="462" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">GOLDEN RULE FOR 46,XX CAH</text>
+  <text x="638" y="500" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#0F766E">Internal organs:</tspan> <tspan font-weight="700">NORMAL Uterus, Tubes &amp; Ovaries!</tspan></text>
+  <text x="638" y="525" fill="#475569" font-size="13">• Newborn crisis (Day 7–14): Vomiting, shock, ↑K⁺, ↓Na⁺, ↓glu!</text>
+  <text x="638" y="548" fill="#0F766E" font-size="12.5" font-weight="700">Rx: IV Saline + Hydrocortisone + Fludrocortisone!</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">MOST COMMON CAUSE OF AMBIGUOUS GENITALIA IN A 46,XX NEWBORN = 21α-HYDROXYLASE CAH (CHECK 17-OHP!)</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Prenatal dexamethasone is started BEFORE 6–9 wk ONLY in high-risk prior-CAH families, then stopped if XY or unaffected!</text>
+</svg>

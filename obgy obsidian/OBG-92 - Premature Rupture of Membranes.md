@@ -126,6 +126,10 @@ source: Marrow OBG Ed8, Vol 2, pp. 477-480
 
 ## 5. Management: PROM vs Early PPROM vs Late PPROM (the key table)
 
+![[OBG-91-preterm-prom-guide.svg]]
+*Side-by-side reference for **PROM / PPROM** diagnosis (pooling/nitrazine/ferning), GA-based management, latency antibiotics & chorioamnionitis. Verified vector diagram.*
+
+
 | | **PROM (≥ 37 weeks)** | **Early PPROM (< 34 weeks)** | **Late PPROM (34-36+6 weeks)** |
 |---|---|---|---|
 | **Main risk** | **Chorioamnionitis** | **Chorioamnionitis + RDS** (both PPROM columns) | **Chorioamnionitis + RDS** |
@@ -207,6 +211,30 @@ source: Marrow OBG Ed8, Vol 2, pp. 477-480
 > - **Do not do a C-section just because of chorioamnionitis**: it raises endometritis and wound infection; reserve it for obstetric reasons.
 > - **Maternal fever with PPROM** should also prompt **blood cultures** ➕ and an early call to the **paediatrician** (the baby needs sepsis screening).
 > - **Steroids are contraindicated in chorioamnionitis** (see [[OBG-91 - Preterm Labor]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Patient reports *"a gush of warm clear fluid leaking down my thighs"* — **perform a STERILE SPECULUM EXAM ONLY!** (**NO digital PV exam** — even one digital exam significantly raises chorioamnionitis and shortens the latency period!).
+- **First-step labor-ward action:** Confirm **PROM/PPROM** via **3 classic bedside signs**: **1) Direct pooling** in posterior fornix (cough/fundal press), **2) Alkaline pH on Nitrazine (`blue`, pH > 6.5 — watch false+ from blood/semen/BV!)**, **3) Microscopic Ferning** (arborization pattern when dry!). Send high vaginal swab + CBC/CRP + confirm presentation & fetal heart on USG!
+- **Red flags & escalation:** **Maternal fever `≥ 38°C` + ANY 2** (*fetal tachycardia `>160`, maternal HR `>100`, uterine tenderness, foul liquor, ↑WBC*) = **Chorioamnionitis!** → **Immediate broad-spectrum IV antibiotics (`Ampicillin + Gentamicin`, add `Clindamycin` if CS!) + EXPEDITE DELIVERY regardless of GA!** (Don't wait 48 hr for steroids!).
+- **Common bedside mistakes:** Trying **tocolysis** in **established PPROM** (masks chorioamnionitis!), forgetting **7-day latency antibiotics** (**`Ampicillin + Erythromycin/Azithromycin` — AVOID `Amox-Clav` due to neonatal NEC risk!**), or discharging a leaking **PPROM `< 34 wk`** patient home without inpatient monitoring!
+- **Differential pearls:** **Term PROM (`≥ 37 wk`)** → **induce promptly (IV oxytocin)** + **GBS prophylaxis** (if unknown/positive or `≥ 18 hr` ROM); **`34–36+6 wk`** → shared decision / usually deliver; **`< 34 wk` (no infection)** → **expectant + steroids + 7d Abx + `MgSO₄ < 32 wk`**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  PR["Suspect PROM / PPROM"] --> SP["Sterile Speculum ONLY\n(Pool + Nitrazine + Fern)"]
+  SP --> C{"Chorioamnionitis?"}
+  C -- "YES" --> DN["IV Abx + DELIVER NOW!"]
+  C -- "NO" --> G{"GA?"}
+  G -- "<34w" --> EX["Expectant + 7d Abx + Steroids"]
+  G -- ">=37w" --> IN["Induce Now (Oxytocin!)"]
+```
 
 ---
 

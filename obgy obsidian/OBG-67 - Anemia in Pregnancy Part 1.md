@@ -139,6 +139,10 @@ In [[OBG-66 - Maternal Adaptations in Pregnancy]] you learnt that blood volume e
 
 ## 3. Types, Definitions and Adverse Effects of Anemia in Pregnancy (pp. 360-362)
 
+![[OBG-67-anemia-pregnancy.svg]]
+*WHO/ICMR hemoglobin cutoffs, pregnancy iron requirement (`~1,000 mg`), Ganzoni formula, and GA/Hb treatment matrix. Verified vector diagram.*
+
+
 ### 3.1 Physiological vs pathological anemia
 
 > [!abstract] Table (book)
@@ -359,6 +363,27 @@ In [[OBG-66 - Maternal Adaptations in Pregnancy]] you learnt that blood volume e
 > - **Mixed anemias** (iron + folate/B12) show a **dimorphic smear** or a "normal" MCV (macro- and micro-cytes cancel out); look at **RDW** (➕ it will be high).
 > - **Microcytic anemia not responding to iron** → think **thalassemia trait, ACD, sideroblastic anemia**; do **Hb electrophoresis** (see [[OBG-68 - Anemia in Pregnancy Part 2]]).
 > - **Don't give iron blindly in thalassemia major/hemochromatosis** (iron overload; ➕).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Look at the **tongue, palmar creases, conjunctiva, nail beds (koilonychia), and resting pulse** at every ANC visit — **severe anemia (`Hb < 7 g/dL`)** often hides behind vague fatigue until the stress of labor triggers acute **pulmonary edema and cardiac failure**!
+- **First-step clinic action:** Classify severity (`Mild 10–10.9 · Mod 7–9.9 · Severe < 7 g/dL`), send **CBC + peripheral smear + reticulocyte count + serum ferritin (`< 30 ng/mL` = diagnostic of IDA!)**; **microcytic hypochromic with normal/high ferritin** → think **thalassemia trait** (order Hb electrophoresis **before** giving lifelong IV iron!).
+- **Red flags & escalation:** **Hb `< 7 g/dL`**, resting tachycardia/dyspnea, basal crepitations, or **Hb `< 8 g/dL` at > 36 wk** → admit for supervised parenteral iron or **slow packed RBC transfusion with furosemide cover** to prevent circulatory overload.
+- **Common bedside mistakes:** Checking Hb only at booking and forgetting to repeat at **24–28 wk and 34–36 wk** (when peak hemodilution hits), or prescribing **calcium and iron tablets at the same meal** (calcium sharply blocks gut iron absorption — space them **≥ 2 hr apart**!).
+- **Differential pearls:** **Iron requirement** in a singleton pregnancy ≈ **`1,000 mg` total**; remember **Mentzer index (`MCV / RBC`)**: `< 13` favors **thalassemia trait**, **`> 13` favors IDA**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  HB["Check Hb (ANC)"] --> M["Mild 10-10.9\nOral IFA (2 tabs/d)"]
+  HB --> MD["Mod 7-9.9\n<34w Oral · ≥30-34w IV Fe"]
+  HB --> SV["Severe < 7.0\nIV Fe early · PRBC if >34w/CHF"]
+```
 
 ---
 

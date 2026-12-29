@@ -98,6 +98,10 @@ After the bleeding emergencies of [[OBG-86 - Antepartum Hemorrhage Part 1]] to [
 
 ## 5. Chorionicity and Amnionicity
 
+![[OBG-89-twin-chorionicity.svg]]
+*MZ split timeline (`D0–3 DCDA` · `D4–8 MCDA` · `D9–12 MCMA` · `≥D13 Conjoined`), **λ vs. T-sign** 1st-tri USG graphic, and **TTTS** Donor vs. Recipient. Verified vector diagram.*
+
+
 - **Zygosity: type of conception.**
 - **Chorionicity: type of placentation.**
 
@@ -218,6 +222,27 @@ After the bleeding emergencies of [[OBG-86 - Antepartum Hemorrhage Part 1]] to [
 
 > [!tip] Memorization tip
 > **"Para → Thoraco → Rachi → Cranio" = Pelvis → Thorax → Spine → Head** (m/c to L/c in the book). **All conjoined twins are MCMA → C-section at 32-34 weeks after steroids.**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Determine chorionicity FIRST at `11–14 wk`** — NOT zygosity, because **chorionicity predicts mortality** (shared placenta = monochorionic complications like **TTTS, TAPS, TRAP**!).
+- **First-step clinic action:** Look strictly at the **intertwin membrane insertion into the placenta** on 1st-trimester USG: **thick triangular wedge (`Lambda / λ` or twin-peak sign) = DCDA**; **thin `90°` perpendicular join (`T-sign`) = MCDA**; **no dividing membrane = MCMA**! Write chorionicity in **bold on the front of the ANC card!**
+- **Red flags & escalation:** **MCDA twins** require **serial USG every 2 weeks from `16 wk` onward** (to catch **TTTS** early!), **low-dose aspirin** for PE prophylaxis, and **planned delivery at `36–37 wk`** (vs. `37–38 wk` DCDA, and **`32–34 wk` LSCS for MCMA** due to fatal cord entanglement!).
+- **Common bedside mistakes:** Trying to judge chorionicity late in the 3rd trimester (the λ-sign disappears after 14–16 wk!), OR assuming **opposite-sex twins** are monozygotic (nearly always **dizygotic DCDA**!).
+- **Differential pearls:** **MZ split timeline:** **`D0–3` = DCDA (~25%)**, **`D4–8` = MCDA (~70–75%, m/c!)**, **`D9–12` = MCMA (~1–2%)**, **`≥D13` = Conjoined (`thoracopagus` m/c)**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  TW["Twin Preg. (11-14w USG)"] --> L["Lambda (λ) Sign\n= DCDA (2 placentas)"]
+  TW --> T["T-Sign (90°)\n= MCDA (1 placenta -> q2w USG!)"]
+  TW --> N["No membrane\n= MCMA (LSCS 32-34w!)"]
+```
 
 ---
 

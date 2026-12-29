@@ -100,6 +100,10 @@ Primary amenorrhoea?
 
 ## 2. Primary vs Secondary Dysmenorrhoea (table reproduced; printed p. 113)
 
+![[OBG-23-dysmenorrhoea-cpp.svg]]
+*Primary (`↑ PGF₂α`, Day 1 onset) vs. Secondary dysmenorrhoea (3–5 d pre-menses), PMS/PMDD (`SSRIs`), and chronic pelvic pain workup. Verified vector diagram.*
+
+
 | | **Primary dysmenorrhoea** | **Secondary dysmenorrhoea** |
 |---|---|---|
 | **Causes** | • **D/t release of PGF2α**<br>• **No pelvic pathology** | **D/t pelvic pathology:**<br>• **Endometriosis (m/c)**<br>• **Fibrosis**<br>• **Adenomyosis**<br>• **PID** |
@@ -191,6 +195,26 @@ Primary amenorrhoea?
 > [!tip] 🩺 Clinical tips and tricks
 > - **Chronic pelvic pain with a normal laparoscopy** is common (up to 35-40%): think **non-gynaecological** causes (IBS, bladder, musculoskeletal) and **psychological factors**, and manage in a **multidisciplinary** way. ➕
 > - **Laparoscopy lets you "see and treat"** (excise endometriosis, divide adhesions, drain a chocolate cyst). ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Ask **one magic timing question**: *"Does the pain start ON Day 1 of bleeding, or 3–5 days BEFORE bleeding?"* — **at onset (teens)** = **Primary (`↑ PGF₂α`)**; **days before (+ dyspareunia/dyschezia)** = **Secondary (`Endometriosis / Adenomyosis / PID`)**!
+- **First-step clinic action:** For **primary dysmenorrhoea**, start **NSAIDs** (`mefenamic acid / ibuprofen` — **start right at onset or 1 day prior** to block PG synthesis!) and/or **COCPs**; **only order TVS/laparoscopy** if pain fails 3–6 mo of NSAIDs+COCPs or exam is abnormal!
+- **Red flags & escalation:** **Midline cyclical pain + absent menses in a teenager** → **cryptomenorrhoea** (check introitus for **imperforate hymen**!). Acute unilateral severe pain + nausea → **torsion/ruptured cyst/ectopic** (never label acute abdomen "period cramps"!).
+- **Common bedside mistakes:** Telling **PMS/PMDD** patients *"it's normal"* — **PMDD** strictly peaks in the **luteal phase** and **disappears completely after menses starts**; **1st-line Rx = `SSRIs`** (fluoxetine/sertraline, continuous or luteal!).
+- **Differential pearls:** **Chronic pelvic pain (`≥ 6 mo`)** often hides **non-gynecologic mimics** (**IBS, interstitial cystitis, myofascial trigger points, depression**) — screen bladder & bowel symptoms on every visit!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D["Dysmenorrhoea"] --> P1["Day 1 onset · Teen · Normal exam\n-> PRIMARY (↑PGF2α) -> NSAIDs/COCP"]
+  D --> P2["3-5d pre-menses · Dyspareunia\n-> SECONDARY -> TVS (Endo/Adeno!)"]
+```
 
 ---
 

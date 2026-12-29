@@ -129,6 +129,10 @@ GESTATIONAL TROPHOBLASTIC DISEASES
 
 ## 3. Partial vs Complete Mole (the key comparison table)
 
+![[OBG-85-gtd-molar-comparison.svg]]
+***Complete vs. Partial hydatidiform mole** (`46,XX` vs. `69,XXX`, `p57 −` vs. `+`, snowstorm, GTN risk) + WHO/FIGO scoring & follow-up rules. Verified vector diagram.*
+
+
 | Feature | **Partial mole** | **Complete / vesicular mole** |
 |---|---|---|
 | **Pathogenesis** | **1 ovum + 2 sperms** | **Empty ovum (no maternal genetic material)**; zygote → chromosome duplication ⚠️ (printed "no duplication") |
@@ -298,6 +302,26 @@ GESTATIONAL TROPHOBLASTIC DISEASES
 > - **Low risk = single drug (MTX); high risk = multidrug (EMACO).**
 > - **Contraception is essential during follow-up** (a new pregnancy would make hCG uninterpretable).
 > - Always send **HPE** of the evacuated tissue; **choriocarcinoma has no villi**, which is how it is separated from an invasive mole.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Classic **complete mole**: 1st-trimester dark prune-juice bleeding ± passage of **grape-like vesicles**, **uterus LARGER than dates**, **hyperemesis**, **bilateral theca lutein cysts**, and **early-onset pre-eclampsia `< 20 wk`**!
+- **First-step clinic action:** Confirm **"snowstorm" appearance** (no fetus in complete mole!) on USG, send baseline **`β-hCG`, CBC, group/Rh, LFT, TSH, and CXR** (screen for lung mets!), then perform **suction evacuation** (start oxytocin *only after* evacuation starts/cervix dilates!) + **Anti-D** if Rh-negative!
+- **Red flags & escalation:** **Do NOT insert an IUCD** during post-molar follow-up (perforation risk!), and ensure **strict reliable contraception (`OCP / barrier`)** until **weekly `β-hCG` is negative × 3 consecutive weeks** (then monthly × 6 mo for complete mole) — otherwise a new pregnancy masks **choriocarcinoma / GTN**!
+- **Common bedside mistakes:** Performing **surgical excision of theca lutein cysts** (they regress spontaneously once β-hCG drops — leave them alone unless torsion/rupture!) or misinterpreting **FIGO/WHO GTN score**: **`< 7` (low risk) → single-agent `Methotrexate` (or Act-D)**; **`≥ 7` (high risk) → multi-agent `EMA-CO`**!
+- **Differential pearls:** **Complete mole** = **`46,XX` (all paternal)**, **NO fetus**, **`p57 NEGATIVE`**, **↑↑↑ hCG**, **~15–20% GTN risk**; **Partial mole** = **`69,XXX / XXY` (triploid)**, **fetal parts present**, **`p57 POSITIVE`**, **1–5% GTN risk**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  M["Hydatidiform Mole\n(Snowstorm + ↑↑ hCG)"] --> SE["Suction Evacuation\n+ Anti-D (if Rh-)"] --> FU["Weekly β-hCG till 3 neg\n(OCP/Barrier — NO IUD!)"]
+  FU -- "Plateau / Rise" --> GTN["GTN: Score <7 -> MTX\nScore >=7 -> EMA-CO!"]
+```
 
 ---
 

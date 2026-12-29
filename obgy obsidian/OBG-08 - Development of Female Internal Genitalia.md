@@ -146,6 +146,10 @@ Fundus of uterus becomes DOME-SHAPED
 
 ## 3. Müllerian Malformations (pp. 37-40)
 
+![[OBG-08-mullerian-anomalies.svg]]
+*Visual AFS/ASRM **Müllerian anomaly silhouettes** (MRKH, Unicornuate, Didelphys/OHVIRA, Bicornuate `>105°`, Septate `<90°`, T-shaped DES) + renal screening rule. Verified vector diagram.*
+
+
 **Defect: formation and fusion of the Müllerian ducts** (lateral fusion defects).
 
 ### Table 2: WHO / ASRM (American Society for Reproductive Medicine) classification
@@ -279,6 +283,21 @@ Fundus of uterus becomes DOME-SHAPED
 - **Didelphys: breech, two vaginas, obstructed hemivagina with ipsilateral renal agenesis.**
 - **IOC 3D USG; gold standard MRI; last resort laparoscopy + hysteroscopy.**
 - **Operate only for recurrent abortion; metroplasty means all future births by C-section.**
+- **What you actually see / ask on rounds:** **Every time you diagnose a Müllerian anomaly (`unicornuate, didelphys, bicornuate, septate`), scan the KIDNEYS (`USG / MRI`) immediately** — **`25–40%` have ipsilateral renal agenesis / ectopic pelvic kidney**!
+- **Red flags & escalation:** **Young girl with painful menses + unilateral pelvic mass (`OHVIRA` — didelphys + obstructed hemivagina + ipsilateral absent kidney)** → MRI before surgery!
+- **Common bedside mistakes:** Booking **septate vs. bicornuate surgery off an HSG alone** (**HSG only sees inside the cavity!** — ALWAYS confirm the **outer fundal contour on 3D TVS / MRI** first!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  M["Suspect Mullerian Anomaly"] --> I["3D TVS / Pelvic MRI\n(Outer Fundal Contour!)"]
+  I --> S["Smooth Fundus + <90°\n-> SEPTATE (Hyst. resect)"]
+  I --> B["Cleft >1cm + >105°\n-> BICORNUATE (Observe/Strassman)"]
+  I --> K["ALWAYS Scan Kidneys!"]
+```
 
 ---
 

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Vaginitis &amp; NACO Syndromic Kits — Instant Spotter</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">BV vs. Trichomonas vs. Candida (pH, Whiff, Microscopy, Rx) · NACO Color Kits (OBG-33)</text>  <rect x="35" y="100" width="1130" height="315" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="100" width="1130" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="126" width="1130" height="14" fill="#0D9488"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">THE 3 CLASSIC VAGINITIS TYPES (Normal Vaginal pH = 3.8–4.5!)</text>
+  <text x="58" y="168" fill="#0F766E" font-size="13.5" font-weight="700">FEATURE</text>
+  <text x="235" y="168" fill="#0F766E" font-size="13.5" font-weight="700">BACTERIAL VAGINOSIS (BV)</text>
+  <text x="560" y="168" fill="#0F766E" font-size="13.5" font-weight="700">TRICHOMONIASIS</text>
+  <text x="875" y="168" fill="#0F766E" font-size="13.5" font-weight="700">CANDIDIASIS (VVC)</text>
+  <line x1="55" y1="178" x2="1145" y2="178" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="210" fill="#1E293B" font-size="13.5" font-weight="700">Organism</text>
+  <text x="235" y="210" fill="#1E293B" font-size="13">Gardnerella (↓ Lactobacillus!)</text>
+  <text x="560" y="210" fill="#1E293B" font-size="13">Trichomonas vaginalis (STI!)</text>
+  <text x="875" y="210" fill="#1E293B" font-size="13">Candida albicans (fungus)</text>
+  <rect x="50" y="224" width="1100" height="40" rx="6" fill="#F0FDFA"/>
+  <text x="58" y="249" fill="#1E293B" font-size="13.5" font-weight="700">Discharge</text>
+  <text x="235" y="249" fill="#1E293B" font-size="13">Thin, gray-white, <tspan font-weight="700">FISHY odor</tspan></text>
+  <text x="560" y="249" fill="#1E293B" font-size="13"><tspan font-weight="700">Yellow-green, FROTHY</tspan>, foul</text>
+  <text x="875" y="249" fill="#1E293B" font-size="13"><tspan font-weight="700">Thick, curdy white</tspan>, itching!</text>
+  <text x="58" y="288" fill="#1E293B" font-size="13.5" font-weight="700">pH / Whiff Test</text>
+  <text x="235" y="288" fill="#DC2626" font-size="13" font-weight="700">&gt; 4.5 · Whiff POSITIVE (KOH)</text>
+  <text x="560" y="288" fill="#DC2626" font-size="13" font-weight="700">&gt; 4.5 · Whiff ±</text>
+  <text x="875" y="288" fill="#16A34A" font-size="13" font-weight="700">NORMAL (≤ 4.5!) · Whiff (−)</text>
+  <rect x="50" y="302" width="1100" height="40" rx="6" fill="#F0FDFA"/>
+  <text x="58" y="327" fill="#1E293B" font-size="13.5" font-weight="700">Microscopy</text>
+  <text x="235" y="327" fill="#1D4ED8" font-size="13" font-weight="700">CLUE CELLS (≥20% · Amsel!)</text>
+  <text x="560" y="327" fill="#1D4ED8" font-size="13" font-weight="700">Motile flagellated protozoa</text>
+  <text x="875" y="327" fill="#1D4ED8" font-size="13" font-weight="700">Pseudohyphae + buds (KOH)</text>
+  <text x="58" y="368" fill="#1E293B" font-size="13.5" font-weight="700">Cervix / Rx</text>
+  <text x="235" y="368" fill="#1E293B" font-size="13">Normal · <tspan font-weight="700">Metronidazole</tspan> (NO partner)</text>
+  <text x="560" y="368" fill="#DC2626" font-size="13"><tspan font-weight="700">Strawberry cx!</tspan> · Metro + <tspan font-weight="700">PARTNER!</tspan></text>
+  <text x="875" y="368" fill="#1E293B" font-size="13">Erythema · <tspan font-weight="700">Fluconazole / Clotrim.</tspan></text>
+  <text x="58" y="396" fill="#475569" font-size="12.5">Note: <tspan font-weight="700">Amsel Criteria (need 3 of 4)</tspan> for BV: Homog. discharge · pH &gt;4.5 · Whiff+ · Clue cells | <tspan font-weight="700">Nugent score ≥ 7</tspan> (Gram stain gold std!) | <tspan font-weight="700">Pregnancy VVC:</tspan> Topical azole ONLY (no PO fluc.!)</text>
+  <rect x="35" y="435" width="1130" height="128" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="435" width="1130" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="461" width="1130" height="14" fill="#2563EB"/>
+  <text x="600.0" y="462" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">NACO COLOR-CODED SYNDROMIC STI KITS (India — High-Yield!)</text>
+  <rect x="55" y="492" width="150" height="54" rx="8" fill="#94A3B8"/>
+  <text x="130" y="514" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">KIT 1 · GRAY</text>
+  <text x="130" y="534" text-anchor="middle" fill="#F8FAFC" font-size="11">Urethral/Cervic.</text>
+  <rect x="218" y="492" width="150" height="54" rx="8" fill="#16A34A"/>
+  <text x="293" y="514" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">KIT 2 · GREEN</text>
+  <text x="293" y="534" text-anchor="middle" fill="#F0FDF4" font-size="11">Vaginitis (Metro+Fluc)</text>
+  <rect x="381" y="492" width="150" height="54" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <text x="456" y="514" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="700">KIT 3 · WHITE</text>
+  <text x="456" y="534" text-anchor="middle" fill="#475569" font-size="11">Genital Ulcer (non-H)</text>
+  <rect x="544" y="492" width="150" height="54" rx="8" fill="#2563EB"/>
+  <text x="619" y="514" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">KIT 4 · BLUE</text>
+  <text x="619" y="534" text-anchor="middle" fill="#EFF6FF" font-size="11">Ulcer (Pen. allergic)</text>
+  <rect x="707" y="492" width="140" height="54" rx="8" fill="#DC2626"/>
+  <text x="777" y="514" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">KIT 5 · RED</text>
+  <text x="777" y="534" text-anchor="middle" fill="#FEF2F2" font-size="11">Herpes (Acyclovir)</text>
+  <rect x="860" y="492" width="140" height="54" rx="8" fill="#EAB308"/>
+  <text x="930" y="514" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="700">KIT 6 · YELLOW</text>
+  <text x="930" y="534" text-anchor="middle" fill="#422006" font-size="11">PID / Lower Abdo</text>
+  <rect x="1013" y="492" width="132" height="54" rx="8" fill="#0F172A"/>
+  <text x="1079" y="514" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">KIT 7 · BLACK</text>
+  <text x="1079" y="534" text-anchor="middle" fill="#CBD5E1" font-size="11">Inguinal Bubo</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">TREAT THE MALE PARTNER IN: Trichomoniasis · Chlamydia · Gonorrhea · Syphilis! (NOT required for BV or routine Candida!)</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Mucopurulent cervicitis: Chlamydia (Azithromycin / Doxycycline) + Gonorrhea (Ceftriaxone 500 mg IM single dose — CDC 2021!)</text>
+</svg>

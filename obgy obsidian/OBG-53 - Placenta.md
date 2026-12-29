@@ -110,6 +110,10 @@ It is **half baby, half mother**:
 
 ## 6. Formation of the Placenta: Villi (book p. 281)
 
+![[OBG-53-placenta-openstax.jpg]]
+*OpenStax **Placenta & Chorionic Villi** anatomy showing amnion, chorion, umbilical vessels, chorionic villi, and maternal blood in the intervillous space. Source: [OpenStax / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:2910_The_Placenta-02.jpg).*
+
+
 ### 6.1 The villous tree grows in three steps
 
 Remember the trophoblast from [[OBG-51 - Fertilization and Implantation]]: an outer **syncytiotrophoblast** layer and an inner **cytotrophoblast** layer. The finger-like projections of this shell into the decidua are the **villi**. They develop in stages:
@@ -222,6 +226,26 @@ There are **two separate circulations** that lie close together but never mix.
 | **Immunity** | **Maternal IgG crosses** (passive immunity for the newborn); IgM does not |
 | **Endocrine** | **hCG, hPL, progesterone, estrogen** (OBG-54) |
 | **Barrier (partial)** | Many drugs, viruses and bacteria **can cross**: see [[OBG-52 - Teratogenic Exposure of Fetus]] |
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Always inspect **both surfaces** of the delivered placenta on the labor-ward table before discarding it — smooth shiny **fetal surface** (amnion + chorionic vessels radiating from cord) vs. beefy-red **maternal surface** (15–20 cotyledons).
+- **First-step labor-ward action:** Hold the maternal surface under light to check for **missing cotyledons** (retained placental tissue → secondary PPH/infection!) and trace membranes around the rim for a **torn aberrant vessel** suggesting a left-behind succenturiate lobe.
+- **Red flags & escalation:** Placenta that fails to separate cleanly along **Nitabuch's layer** after 30 min despite active management → stop pulling on the cord and suspect **Placenta Accreta Spectrum (PAS)** or retained placenta; call senior obstetrician and cross-match blood.
+- **Common bedside mistakes:** Counting umbilical cord vessels from a crushed, clamped end — always cut a fresh 1–2 cm cross-section of cord to verify **2 thick-walled arteries + 1 wide thin-walled vein (`"AVA"`)**; missing a **single umbilical artery** misses renal/cardiac screening.
+- **Differential pearls:** **Primary villus** = cyto + syncytio; **Secondary** = adds mesoderm; **Tertiary** = adds fetal capillaries (functional unit!). Remember **Nitabuch's fibrinoid layer** is the physiological cleavage plane; its absence = **accreta**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  V1["Primary Villus\n(Cyto + Syncytio)"] --> V2["Secondary Villus\n(+ Mesoderm core)"] --> V3["Tertiary Villus\n(+ Fetal capillaries!)"]
+  V3 --> B["Placental Barrier (Hemochorial):\nFetal endo -> Mesoderm -> Cyto -> Syncytio"]
+```
 
 ---
 

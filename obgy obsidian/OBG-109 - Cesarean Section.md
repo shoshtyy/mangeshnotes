@@ -50,6 +50,10 @@ tags: [obg, obstetrics, labor, cesarean-section, incisions, vbac, tolac, classic
 
 ## 1. Incisions (p. 563)
 
+![[OBG-109-csection-vbac.svg]]
+*Uterine incisions (**Kerr low transverse vs. Kronig vs. Classical**) with scar rupture risks, **VBAC/TOLAC** candidacy, and `"NO Misoprostol in scarred uterus!"` rule. Verified vector diagram.*
+
+
 ### 1.1 Transverse skin incisions
 
 | Incision | Description |
@@ -250,6 +254,21 @@ PREVIOUS CAESAREAN SECTION
 - **Perimortem CS within 4 minutes;** left tilt of 15° for all CS;
 - **Elective CS (non-medical): 39 weeks.**
 - **GA only for: fetal distress, convulsions, hand-in-uterus manoeuvres.**
+- **What you actually see / ask on rounds:** Pull out the **previous operation note** on booking — **never rely on the skin scar!** A **Pfannenstiel (bikini) skin incision** can hide a **classical/inverted-T uterine scar**, which jumps rupture risk from **`0.5–1%` (low transverse Kerr)** to **`4–9%` (classical)!**
+- **First-step labor-ward action:** For **1 prior low transverse CS** with no contraindication, offer **TOLAC/VBAC** (`60–80%` success!): **continuous CTG monitoring** (FIRST & earliest sign of scar rupture = **prolonged fetal bradycardia / sudden variable-late decels!**), IV access + cross-matched blood ready, and **AVOID Misoprostol** completely!
+- **Red flags & escalation:** **Sudden abnormal CTG + constant suprapubic scar pain + vaginal bleeding + cessation of contractions + loss of station / easily felt fetal parts under skin** = **acute uterine rupture!** → **STAT Category-1 laparotomy**!
+- **Common bedside mistakes:** Giving **Misoprostol** for cervical ripening in a **prior LSCS**, attempting **VBAC after `≥ 2` classical scars / prior uterine rupture / placenta previa**, OR performing **elective repeat LSCS `< 39 wk`** without medical indication (drives **neonatal TTN/RDS**!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  PL["Prior Cesarean"] --> SC{"Prior Scar Type?"}
+  SC -- "1 Low Transverse\n(no CI)" --> VB["TOLAC / VBAC OK (60-80%)\n(NO Misoprostol! Monitor CTG)"]
+  SC -- "Classical / T-scar\n/ Prior rupture" --> RC["Elective Repeat LSCS\n(36-37 wk!)"]
+```
 
 ---
 

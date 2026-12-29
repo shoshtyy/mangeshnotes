@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Ovarian Tumours — WHO Classes, Markers &amp; Histology</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Epithelial vs. Germ Cell vs. Sex Cord-Stromal · Classic Spotters (OBG-47 &amp; OBG-48)</text>  <rect x="35" y="100" width="1130" height="315" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="100" width="1130" height="40" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="126" width="1130" height="14" fill="#7C3AED"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">HIGH-YIELD TUMOR MARKER &amp; HISTOLOGY MATRIX</text>
+  <text x="58" y="166" fill="#5B21B6" font-size="13.5" font-weight="700">TUMOR (CATEGORY)</text>
+  <text x="315" y="166" fill="#5B21B6" font-size="13.5" font-weight="700">MARKER</text>
+  <text x="485" y="166" fill="#5B21B6" font-size="13.5" font-weight="700">PATHOGNOMONIC CLUE / HISTOLOGY</text>
+  <text x="900" y="166" fill="#5B21B6" font-size="13.5" font-weight="700">KEY EXAM FACT</text>
+  <line x1="55" y1="175" x2="1145" y2="175" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="205" fill="#1E293B" font-size="13" font-weight="700">Serous Cystadenoca (Epithel.)</text>
+  <text x="315" y="205" fill="#DC2626" font-size="13" font-weight="700">CA-125 ↑</text>
+  <text x="485" y="205" fill="#1E293B" font-size="13"><tspan font-weight="700">Psammoma bodies</tspan> · Bilateral common!</text>
+  <text x="900" y="205" fill="#1E293B" font-size="12.5">m/c MALIGNANT ovarian (BRCA!)</text>
+  <rect x="50" y="218" width="1100" height="34" rx="5" fill="#F5F3FF"/>
+  <text x="58" y="240" fill="#1E293B" font-size="13" font-weight="700">Mucinous Cystadenoma (Epi.)</text>
+  <text x="315" y="240" fill="#1E293B" font-size="13">CEA / CA 19-9</text>
+  <text x="485" y="240" fill="#1E293B" font-size="13">Huge multiloculated · Pseudomyxoma peritonei</text>
+  <text x="900" y="240" fill="#1E293B" font-size="12.5">Largest ovarian tumor! (Appendix)</text>
+  <text x="58" y="271" fill="#1E293B" font-size="13" font-weight="700">Dermoid / Teratoma (GCT)</text>
+  <text x="315" y="271" fill="#475569" font-size="13">Normal (all −)</text>
+  <text x="485" y="271" fill="#1E293B" font-size="13">Hair, teeth, fat · <tspan font-weight="700">Rokitansky tubercle</tspan></text>
+  <text x="900" y="271" fill="#0F766E" font-size="12.5" font-weight="700">m/c BENIGN &amp; Torsion! (Struma!)</text>
+  <rect x="50" y="284" width="1100" height="34" rx="5" fill="#FEF2F2"/>
+  <text x="58" y="306" fill="#1E293B" font-size="13" font-weight="700">Dysgerminoma (GCT)</text>
+  <text x="315" y="306" fill="#DC2626" font-size="13" font-weight="700">LDH ↑↑ (+PLAP)</text>
+  <text x="485" y="306" fill="#1E293B" font-size="13">"Fried-egg" cells + fibrous septa w/ lymph.</text>
+  <text x="900" y="306" fill="#1D4ED8" font-size="12.5" font-weight="700">m/c malig. GCT · VERY radiosens.!</text>
+  <text x="58" y="337" fill="#1E293B" font-size="13" font-weight="700">Yolk Sac / EST (GCT)</text>
+  <text x="315" y="337" fill="#DC2626" font-size="13" font-weight="700">AFP ↑↑↑</text>
+  <text x="485" y="337" fill="#1E293B" font-size="13"><tspan font-weight="700">Schiller-Duval bodies</tspan> (glomeruloid!)</text>
+  <text x="900" y="337" fill="#1E293B" font-size="12.5">Young girls · BEP chemo!</text>
+  <rect x="50" y="350" width="1100" height="34" rx="5" fill="#F0FDFA"/>
+  <text x="58" y="372" fill="#1E293B" font-size="13" font-weight="700">Granulosa Cell (SCST)</text>
+  <text x="315" y="372" fill="#0F766E" font-size="13" font-weight="700">Inhibin B ↑ · E2 ↑</text>
+  <text x="485" y="372" fill="#1E293B" font-size="13"><tspan font-weight="700">Call-Exner bodies</tspan> · Coffee-bean nuclei</text>
+  <text x="900" y="372" fill="#DC2626" font-size="12.5">↑ Endo Hyperplasia / PMB / Precoc.!</text>
+  <text x="58" y="403" fill="#1E293B" font-size="13" font-weight="700">Krukenberg (Metastatic)</text>
+  <text x="315" y="403" fill="#475569" font-size="13">CEA / CA 19-9</text>
+  <text x="485" y="403" fill="#1E293B" font-size="13"><tspan font-weight="700">Signet-ring cells</tspan> · Bilateral!</text>
+  <text x="900" y="403" fill="#1E293B" font-size="12.5">m/c primary = <tspan font-weight="700">STOMACH!</tspan></text>
+  <rect x="35" y="435" width="550" height="128" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="435" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="461" width="550" height="14" fill="#2563EB"/>
+  <text x="310.0" y="462" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">OTHER CLASSIC SCST / ASSOCIATIONS</text>
+  <text x="58" y="499" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#1D4ED8">Sertoli-Leydig:</tspan> ↑↑ Testosterone · <tspan font-weight="700">Reinke crystals</tspan> (virilizes!)</text>
+  <text x="58" y="525" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#1D4ED8">Meigs Syndrome:</tspan> Ovarian <tspan font-weight="700">Fibroma</tspan> + Ascites + <tspan font-weight="700">R pleural eff.</tspan></text>
+  <text x="58" y="549" fill="#475569" font-size="12.5">Brenner tumor = "Coffee-bean" nuclei + Walthard nests (bladder-like!)</text>
+  <rect x="615" y="435" width="550" height="128" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="435" width="550" height="40" rx="14" fill="#DC2626"/>
+  <rect x="615" y="461" width="550" height="14" fill="#DC2626"/>
+  <text x="890.0" y="462" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">RMI, ROMA &amp; STAGING / CHEMO</text>
+  <text x="638" y="499" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">RMI = U × M × CA-125</tspan> (&gt;200 → refer gyn-onc!) · <tspan font-weight="700">ROMA = CA-125 + HE4!</tspan></text>
+  <text x="638" y="525" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">Epithelial Chemo:</tspan> <tspan font-weight="700">Carboplatin + Paclitaxel</tspan> (GCT = <tspan font-weight="700">BEP!</tspan>)</text>
+  <text x="638" y="549" fill="#475569" font-size="12.5">Malignancy in pregnancy: <tspan font-weight="700">Dysgerminoma</tspan> (operate T2: 14–16 wk!)</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">PROTECTIVE: COCPs · Pregnancy · Lactation · Tubal Ligation! | GENETIC: BRCA1/2 (RRSO 35–45 yr!) · Lynch (HNPCC)!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Remember: Clear cell &amp; Endometrioid ovarian cancers arise from Endometriosis! · Choriocarcinoma ovary = ↑↑↑ β-hCG!</text>
+</svg>

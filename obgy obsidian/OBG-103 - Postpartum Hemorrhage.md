@@ -168,6 +168,10 @@ tags: [obg, obstetrics, labor, pph, atonic-pph, uterotonics, bakri-balloon, comp
 
 ## 4. Management of Atonic PPH (p. 530)
 
+![[OBG-102-amtsl-uterotonics.svg]]
+*Quick drug/dose/contraindication grid + **WHO E-MOTIVE 2023** first-response PPH bundle & TXA (`1 g IV < 3 hr`)! Verified vector diagram.*
+
+
 **3 simultaneous steps:**
 1. **Bimanual uterine massage** (one hand on the abdomen, one hand inside the vagina)
 2. **Injection tranexamic acid**
@@ -347,6 +351,10 @@ MECHANICAL COMPRESSION (continue uterotonics)
 
 ### 5.3 Compression sutures (p. 532)
 
+![[OBG-103-blynch-suture.png]]
+***B-Lynch ("brace") compression suture** for refractory atonic PPH: suture threaded through LUS and over fundus (left), then tied tightly to compress anterior & posterior walls together (right). Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:B-LynchProcedure.svg).*
+
+
 | Suture | Note |
 |---|---|
 | **B-Lynch / Brace suture** | **Most common** (wraps the uterus like braces; uterus is compressed from fundus to LUS) |
@@ -389,6 +397,15 @@ MECHANICAL COMPRESSION (continue uterotonics)
 
 ---
 
+> [!warning] ⚖️ Guideline Update: WHO E-MOTIVE Bundle (2023)
+> Modern WHO guidance replaces sequential "wait-and-see" escalation with the **simultaneous E-MOTIVE first-response bundle** triggered at **≥ 500 mL** blood loss (calibrated drape) or any sign of hemodynamic instability:
+> - **E**arly detection (calibrated drape, not eyeball guess!)
+> - **M**assage of the uterus
+> - **O**xytocic drugs (first-line IV/IM oxytocin)
+> - **T**ranexamic acid (**1 g IV** slow over 10 min within **3 hr**)
+> - **I**V fluids (balanced crystalloids)
+> - **V**aginal / genital tract **E**xamination & **E**scalation (if bleeding persists!)
+
 ## 🩺 Clinical Tips and Tricks (whole chapter)
 
 - **The 4 Ts:** tone, trauma, tissue, thrombin: **feel the uterus first** (firm = trauma, soft = atony).
@@ -397,6 +414,19 @@ MECHANICAL COMPRESSION (continue uterotonics)
 - **Balloon tamponade → compression suture → devascularisation → hysterectomy:** always go from **least to most radical**.
 - **Don't forget TXA within 3 hours,** and **resuscitate early** (IV access, blood, urinary catheter).
 - **Shock index ≥ 0.9** means transfuse.
+- **What you actually see / ask on rounds:** **Calibrated blood-collection drapes** pick up PPH early — remember a young healthy woman keeps a "normal BP `110/70`" while her **pulse climbs to `120`** (**Shock Index `120/110 = 1.09` ≥ 0.9 → TRANSFUSE NOW!**).
+- **First-step labor-ward action:** Activate the **WHO E-MOTIVE 2023 Bundle** simultaneously (not sequentially!): **E**arly detection (`≥ 500 mL` VD or hemodynamic change) → **M**assage uterus → **O**xytocic drugs → **T**ranexamic acid (**`1 g IV` over 10 min, `< 3 hr`**!) → **I**V fluids → **V**aginal/genital tract **E**xamination + **E**scalation!
+- **Red flags & escalation:** Ongoing brisk bleeding despite uterotonics & intact genital tract → move briskly to **bimanual compression + Bakri/condom balloon tamponade (`12–24 hr`)** → **B-Lynch compression suture** → **O'Leary uterine artery ligation** → **internal iliac ligation** → **subtotal/total hysterectomy** (never delay hysterectomy once patient hits **DIC/lethal triad: hypothermia, acidosis, coagulopathy**!).
+- **Common bedside mistakes:** **Packing the uterus tightly with gauze** (masks ongoing hemorrhage, outdated!), forgetting to **inspect cervix/vaginal walls under good light** when uterus is *firm* (**traumatic PPH!**), or giving **Carboprost in asthma / Methergine in pre-eclampsia**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  P["PPH >= 500 VD / >= 1000 CS"] --> E["E-MOTIVE: Massage +\nOxytocin + TXA 1g IV (<3h)"] --> S2["Methergine / Carboprost\n/ Misoprostol"] --> B["Bakri Balloon (12-24h)"] --> S["B-Lynch -> Stepwise Devasc\n-> Hysterectomy"]
+```
 
 ---
 

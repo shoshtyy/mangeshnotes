@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Carcinoma Cervix — FIGO 2018 Staging &amp; Treatment</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Major 2018 Updates (IB3 · IIIC Nodes · Imaging!) · Surgery vs. CCRT (OBG-46)</text>  <rect x="35" y="100" width="1130" height="325" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="35" y="100" width="1130" height="40" rx="14" fill="#DC2626"/>
+  <rect x="35" y="126" width="1130" height="14" fill="#DC2626"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">FIGO 2018 STAGING + TREATMENT MAP (One Look = Every Stage!)</text>
+  <text x="58" y="166" fill="#991B1B" font-size="13.5" font-weight="700">STAGE</text>
+  <text x="195" y="166" fill="#991B1B" font-size="13.5" font-weight="700">DEFINITION (FIGO 2018 — Depth Only in IA!)</text>
+  <text x="740" y="166" fill="#991B1B" font-size="13.5" font-weight="700">TREATMENT OF CHOICE</text>
+  <line x1="55" y1="175" x2="1145" y2="175" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="205" fill="#1E293B" font-size="13.5" font-weight="700">IA1 (micro)</text>
+  <text x="195" y="205" fill="#1E293B" font-size="13">Depth <tspan font-weight="700">&lt; 3 mm</tspan> (no horiz. spread criterion!)</text>
+  <text x="740" y="205" fill="#0F766E" font-size="13" font-weight="700">Cone (fertility) or Type I Hyst. (Type II if +LVSI)</text>
+  <rect x="50" y="218" width="1100" height="36" rx="5" fill="#FEF2F2"/>
+  <text x="58" y="241" fill="#1E293B" font-size="13.5" font-weight="700">IA2</text>
+  <text x="195" y="241" fill="#1E293B" font-size="13">Depth <tspan font-weight="700">3 to &lt; 5 mm</tspan></text>
+  <text x="740" y="241" fill="#0F766E" font-size="13" font-weight="700">Type II Mod. Radical Hyst. + PLND (or Trachelect.)</text>
+  <text x="58" y="274" fill="#1E293B" font-size="13.5" font-weight="700">IB1 / IB2</text>
+  <text x="195" y="274" fill="#1E293B" font-size="13"><tspan font-weight="700">IB1:</tspan> ≥5 mm to &lt;2 cm · <tspan font-weight="700">IB2:</tspan> 2 to &lt;4 cm</text>
+  <text x="740" y="274" fill="#1D4ED8" font-size="13" font-weight="700">Type III Radical Hyst. + PLND (OR RT!)</text>
+  <rect x="50" y="287" width="1100" height="36" rx="5" fill="#FEF2F2"/>
+  <text x="58" y="310" fill="#DC2626" font-size="13.5" font-weight="700">IB3 / IIA2</text>
+  <text x="195" y="310" fill="#DC2626" font-size="13" font-weight="700">≥ 4 cm! (No parametrium; IIA2 = upper 2/3 vag.)</text>
+  <text x="740" y="310" fill="#DC2626" font-size="13" font-weight="700">CONCURRENT CHEMORADIATION (CCRT!)</text>
+  <text x="58" y="343" fill="#1E293B" font-size="13.5" font-weight="700">IIB – IVA</text>
+  <text x="195" y="343" fill="#1E293B" font-size="13"><tspan font-weight="700">IIB:</tspan> Parametrium · <tspan font-weight="700">IIIA:</tspan> Lower 1/3 vag. · <tspan font-weight="700">IIIB:</tspan> Sidewall/Hydro · <tspan font-weight="700">IVA:</tspan> Bladder/Rect.</text>
+  <text x="740" y="343" fill="#DC2626" font-size="13" font-weight="700">CCRT (Weekly Cisplatin + EBRT + Brachy!)</text>
+  <rect x="50" y="356" width="1100" height="36" rx="5" fill="#FFF7ED"/>
+  <text x="58" y="379" fill="#B45309" font-size="13.5" font-weight="700">IIIC (NEW 2018!)</text>
+  <text x="195" y="379" fill="#B45309" font-size="13" font-weight="700">IIIC1: Pelvic LN (+) · IIIC2: Para-aortic LN (+) [r=imaging, p=path!]</text>
+  <text x="740" y="379" fill="#DC2626" font-size="13" font-weight="700">CCRT (extended field if IIIC2!)</text>
+  <text x="58" y="411" fill="#1E293B" font-size="13.5" font-weight="700">IVB</text>
+  <text x="195" y="411" fill="#1E293B" font-size="13">Distant metastasis (lung / liver / supraclavicular)</text>
+  <text x="740" y="411" fill="#475569" font-size="13" font-weight="700">Systemic Chemo (± Bevacizumab / Pembro!)</text>
+  <rect x="35" y="444" width="550" height="120" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="444" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="470" width="550" height="14" fill="#2563EB"/>
+  <text x="310.0" y="471" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">KEY FACTS — NEVER FORGET!</text>
+  <text x="58" y="508" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#1D4ED8">m/c Cause of Death:</tspan> <tspan font-weight="700">Uremia / Renal Failure</tspan> (ureteric obstr.!)</text>
+  <text x="58" y="534" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#1D4ED8">m/c Type:</tspan> Squamous Cell (~80%) · 2nd: Adenoca (HPV 18!)</text>
+  <text x="58" y="556" fill="#475569" font-size="12.5">m/c Symptom: <tspan font-weight="700">Post-coital bleeding</tspan> (foul discharge late!)</text>
+  <rect x="615" y="444" width="550" height="120" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="615" y="444" width="550" height="40" rx="14" fill="#0D9488"/>
+  <rect x="615" y="470" width="550" height="14" fill="#0D9488"/>
+  <text x="890.0" y="471" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">SURGERY CUTOFF = IIA1 (&lt; 4 cm!)</text>
+  <text x="638" y="508" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#0F766E">Parametrial invasion (IIB) OR ≥4 cm (IB3):</tspan> <tspan font-weight="700" fill="#DC2626">NO surgery → CCRT!</tspan></text>
+  <text x="638" y="534" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#0F766E">Point A (Brachytherapy):</tspan> <tspan font-weight="700">2 cm up + 2 cm lateral</tspan> (uterine/ureter)</text>
+  <text x="638" y="556" fill="#475569" font-size="12.5">Point B = 2 cm up + 5 cm lateral (obturator / pelvic wall LNs!)</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">FIGO 2018 BIG CHANGE: Imaging (MRI/PET-CT) &amp; Pathology NOW allowed for staging! · Lymph node positivity = Stage IIIC!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Rad. Trachelectomy (fertility-sparing) works ONLY for tumor &lt; 2 cm (IA2–IB1), NO LVSI/LN! · Single worst symptom: foul-smelling bleed</text>
+</svg>

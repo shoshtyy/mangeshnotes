@@ -105,6 +105,10 @@ Endometrial hyperplasia (EH) is the **bridge between abnormal uterine bleeding a
 
 ## 5. Endometrial Hyperplasia (EH) With and Without Atypia (p. 221)
 
+![[OBG-42-endometrial-hyperplasia-cancer.svg]]
+*WHO 2-tier **Endometrial Hyperplasia (`with vs. without atypia`)**, **Type I vs. Type II** cancer & **FIGO 2023 molecular staging**. Verified vector diagram.*
+
+
 ### 5.1 EH WITHOUT atypia
 - **Risk of malignancy: 1-3%.**
 - **Next step: progesterone** (**downregulation of oestrogen receptors -> endometrial atrophy**).
@@ -134,6 +138,27 @@ Endometrial hyperplasia (EH) is the **bridge between abnormal uterine bleeding a
 
 > [!tip] Memorization tip
 > **FC + hysteroscopy "4 triggers": Atypia, Insufficient sample, Cervical stenosis, Failed medical treatment.** (Or "**A-I-C-F**".)
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **One single word on the pathology report dictates the entire treatment: `ATYPIA`!** Read carefully for **`"Without Atypia"`** (~1–3% cancer risk) vs. **`"With Atypia / EIN"`** (**~25–40% concurrent occult endometrial cancer!**).
+- **First-step clinic action:** **Without atypia** → **1st-line `LNG-IUS (Mirena)`** (or oral progestin × 6 mo) + **repeat endometrial biopsy every 6 mo** until 2 consecutive negatives! **With atypia (completed family)** → **Total Hysterectomy + BSO** (**DO NOT** settle for ablation or progestin alone!).
+- **Red flags & escalation:** **Unopposed estrogen exposure** (*obesity, PCOS, anovulation, tamoxifen, estrogen-only HRT, granulosa cell tumor*) is the engine behind almost all hyperplasia — always address **weight loss + underlying cause** alongside hormone therapy!
+- **Common bedside mistakes:** Sending an **endometrial ablation** patient home after diagnosing **atypical hyperplasia** (**hides/traps future cancer behind scar tissue!** — ablation is **CONTRAINDICATED**!), OR doing a **blind D&C** instead of **Pipelle / hysteroscopic directed biopsy** (focal lesions get missed!).
+- **Differential pearls:** **Fractional curettage (`FC`)** samples **endocervix FIRST → then endometrium** in separate labeled bottles (distinguishes **Stage I vs. Stage II** cervical involvement historically!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  EH["Endometrial Hyperplasia"] --> A{"Atypia Present?"}
+  A -- "NO (1-3%)" --> P["LNG-IUS / Progestin x 6m\n+ Repeat EB q6m"]
+  A -- "YES (25-40% Ca!)" --> H["Total Hyst. + BSO!\n(Progestin only if fertility)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **EH = over-growth of the endometrium from unopposed oestrogen; diagnosed by histology; classified AUB-M; presents as heavy bleeding in perimenopausal women.**

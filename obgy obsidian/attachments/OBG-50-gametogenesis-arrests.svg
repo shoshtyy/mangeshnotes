@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Gametogenesis — Spermatogenesis vs. Oogenesis &amp; Arrests</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Chromosome (n) vs. DNA Content (N) · Meiotic Arrest Points (OBG-50)</text>
+
+  <!-- Left: Spermatogenesis -->
+  <rect x="35" y="102" width="550" height="445" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="102" width="550" height="48" rx="14" fill="#2563EB"/>
+  <rect x="35" y="134" width="550" height="16" fill="#2563EB"/>
+  <text x="310" y="134" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700">SPERMATOGENESIS (Testis · Puberty → Lifelong)</text>
+
+  <rect x="75" y="172" width="470" height="46" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="310" y="200" text-anchor="middle" fill="#1E3A8A" font-size="14.5" font-weight="700">Spermatogonium (46, 2N) — Mitosis (puberty onward)</text>
+  <line x1="310" y1="218" x2="310" y2="236" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="310,238 304,228 316,228" fill="#2563EB"/>
+
+  <rect x="75" y="238" width="470" height="46" rx="8" fill="#DBEAFE" stroke="#60A5FA"/>
+  <text x="310" y="266" text-anchor="middle" fill="#1E3A8A" font-size="14.5" font-weight="700">Primary Spermatocyte (46, 4N) → MEIOSIS I (halves n!)</text>
+  <line x1="310" y1="284" x2="310" y2="302" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="310,304 304,294 316,294" fill="#2563EB"/>
+
+  <rect x="75" y="304" width="470" height="46" rx="8" fill="#BFDBFE" stroke="#3B82F6"/>
+  <text x="310" y="332" text-anchor="middle" fill="#1E3A8A" font-size="14.5" font-weight="700">2 Secondary Spermatocytes (23, 2N) → MEIOSIS II</text>
+  <line x1="310" y1="350" x2="310" y2="368" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="310,370 304,360 316,360" fill="#2563EB"/>
+
+  <rect x="75" y="370" width="470" height="46" rx="8" fill="#93C5FD" stroke="#2563EB"/>
+  <text x="310" y="398" text-anchor="middle" fill="#1E3A8A" font-size="14.5" font-weight="700">4 Spermatids (23, 1N) → Spermiogenesis (no division)</text>
+  <line x1="310" y1="416" x2="310" y2="434" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="310,436 304,426 316,426" fill="#2563EB"/>
+
+  <rect x="75" y="436" width="470" height="46" rx="8" fill="#1D4ED8"/>
+  <text x="310" y="464" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">4 Mature Spermatozoa (23, 1N) · Takes ~64–74 days!</text>
+
+  <text x="310" y="514" text-anchor="middle" fill="#1E40AF" font-size="13.5" font-weight="600">NO meiotic arrest · Equal cytokinesis · Error = mainly point mutations</text>
+  <text x="310" y="534" text-anchor="middle" fill="#475569" font-size="12.5">(Paternal age → Achondroplasia / Apert / Marfan!)</text>
+
+  <!-- Right: Oogenesis -->
+  <rect x="615" y="102" width="550" height="445" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.5"/>
+  <rect x="615" y="102" width="550" height="48" rx="14" fill="#DB2777"/>
+  <rect x="615" y="134" width="550" height="16" fill="#DB2777"/>
+  <text x="890" y="134" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700">OOGENESIS (Ovary · Fetal Life → Menopause)</text>
+
+  <rect x="655" y="172" width="470" height="46" rx="8" fill="#FDF2F8" stroke="#F9A8D4"/>
+  <text x="890" y="200" text-anchor="middle" fill="#831843" font-size="14.5" font-weight="700">Oogonium (46, 2N) — Mitosis ONLY in fetal life!</text>
+  <line x1="890" y1="218" x2="890" y2="236" stroke="#DB2777" stroke-width="2.5"/>
+  <polygon points="890,238 884,228 896,228" fill="#DB2777"/>
+
+  <rect x="655" y="238" width="470" height="58" rx="8" fill="#FCE7F3" stroke="#F472B6" stroke-width="2"/>
+  <text x="890" y="262" text-anchor="middle" fill="#831843" font-size="14.5" font-weight="700">Primary Oocyte (46, 4N) — Enters Meiosis I</text>
+  <text x="890" y="284" text-anchor="middle" fill="#BE185D" font-size="13" font-weight="700">⏸ ARREST #1: PROPHASE I (Diplotene) until LH surge!</text>
+  <line x1="890" y1="296" x2="890" y2="314" stroke="#DB2777" stroke-width="2.5"/>
+  <polygon points="890,316 884,306 896,306" fill="#DB2777"/>
+
+  <rect x="655" y="316" width="470" height="62" rx="8" fill="#FBCFE8" stroke="#EC4899" stroke-width="2"/>
+  <text x="890" y="340" text-anchor="middle" fill="#831843" font-size="14" font-weight="700">Secondary Oocyte (23, 2N) + 1st Polar Body (Ovulated!)</text>
+  <text x="890" y="364" text-anchor="middle" fill="#BE185D" font-size="13" font-weight="700">⏸ ARREST #2: METAPHASE II until FERTILIZATION!</text>
+  <line x1="890" y1="378" x2="890" y2="400" stroke="#DB2777" stroke-width="2.5"/>
+  <polygon points="890,402 884,392 896,392" fill="#DB2777"/>
+
+  <rect x="655" y="402" width="470" height="48" rx="8" fill="#BE185D"/>
+  <text x="890" y="431" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">1 Mature Ovum (23, 1N) + 2nd Polar Body</text>
+
+  <rect x="655" y="462" width="470" height="32" rx="6" fill="#FFF1F2"/>
+  <text x="890" y="483" text-anchor="middle" fill="#9F1239" font-size="12.5" font-weight="700">Peak oocytes: 20 wk fetus (~6–7M) → Birth (~1–2M) → Puberty (~3–4 Lakh)</text>
+
+  <text x="890" y="516" text-anchor="middle" fill="#9D174D" font-size="13.5" font-weight="600">2 long arrests · Unequal cytokinesis · Error = nondisjunction</text>
+  <text x="890" y="534" text-anchor="middle" fill="#475569" font-size="12.5">(Maternal age → Trisomy 21 / 18 / 13!)</text>
+
+  <!-- Bottom Key Strip -->
+  <rect x="35" y="568" width="1130" height="82" rx="12" fill="#0F172A"/>
+  <text x="600" y="598" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">MEMORY KEY:  "Pro-Dip = Puberty/Ovulation (Arrest 1)"   ·   "Met-2 = Met a Sperm / Fertilization (Arrest 2)"</text>
+  <text x="600" y="628" text-anchor="middle" fill="#E2E8F0" font-size="14">Meiosis I = Reduction division (46 → 23, number HALVES)   ·   Meiosis II = Equatorial (23 → 23, DNA halves 2N → 1N)   ·   SRY gene = Yp distal end</text>
+</svg>

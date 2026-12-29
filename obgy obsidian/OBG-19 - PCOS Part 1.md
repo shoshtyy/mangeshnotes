@@ -215,6 +215,10 @@ PCOS: ↑ Pulse frequency of GnRH
 
 ## 3. Diagnosis: Rotterdam Criteria (printed p. 97)
 
+![[OBG-19-pcos-rotterdam-mgmt.svg]]
+***PCOS Rotterdam 2-of-3 criteria**, endocrine signature (`↑LH:FSH`, `↑Insulin`, `↓SHBG`, `↑AMH`), and management split (**Cycle control vs. Fertility — `Letrozole` 1st line!**). Verified vector diagram.*
+
+
 ### 3.1 The three criteria (**any 2 (+) = provisional diagnosis of PCOS**)
 
 1. **↑Androgen levels:**
@@ -364,6 +368,28 @@ PCOS: ↑ Pulse frequency of GnRH
 > - **The vicious cycle:** high LH + high insulin → more androgen → follicles stuck → no ovulation → no progesterone → more unopposed estrogen → endometrial thickening. **Break the cycle at any point (weight loss, metformin, OCP, ovulation induction) and the whole picture improves.** ➕
 > - **First-line for every overweight PCOS woman: lifestyle change.** A **5-10% weight loss** often restores ovulation. ➕ (See OBG-20.)
 > - **Endometrial thickness ≥12 mm → biopsy** (the same threshold as in the reproductive-age AUB algorithm of [[OBG-14 - Atypical Uterine Bleeding]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Look at the **neck/axilla for velvety dark `acanthosis nigricans`** (insulin resistance!), check **BMI/waist**, **acne/hirsutism**, and **BP** — PCOS is a **lifelong metabolic syndrome**, NOT just an "ovary cyst problem"!
+- **First-step clinic action:** Apply **Rotterdam criteria (`≥ 2 of 3`: oligo-anovulation · hyperandrogenism · PCO on USG)** ONLY after **excluding thyroid, hyperprolactinemia, NC-CAH (`17-OHP`), Cushing, and androgen tumors**! Order a **75 g OGTT + fasting lipid profile** (normal HbA1c/FBS alone misses early impaired glucose tolerance!).
+- **Red flags & escalation:** An anovulatory PCOS patient going **`> 3–4 months` without a period** is soaking in **unopposed estrogen (`E1`)** → **endometrial hyperplasia/cancer risk!** Induce withdrawal bleed or protect with **COCPs / cyclic progestin / LNG-IUS** (biopsy if prolonged bleeding or thick ET!).
+- **Common bedside mistakes:** Calling **"PCOS" on USG alone in a healthy teenager** (`< 8 yr` post-menarche — **multifollicular ovaries are physiologically normal!**), OR promising weight loss isn't necessary before starting fertility pills!
+- **Differential pearls:** **Classic `LH:FSH ≥ 2–3:1`** and **`↑ AMH`** strongly support PCOS, **but are NOT required diagnostic criteria** under Rotterdam!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  R["Rotterdam (2 of 3)"] --> C1["Oligo/Anovulation"]
+  R --> C2["Hyperandrogenism"]
+  R --> C3["PCO Ovaries (TVS)"]
+  R --> EX["EXCLUDE: TSH · PRL\nNC-CAH · Cushing · Tumor"]
+```
 
 ---
 

@@ -48,6 +48,10 @@ tags: [obg, obstetrics, labor, induction, bishop-score, misoprostol, dinoproston
 
 ## 1. Bishop Score (p. 520)
 
+![[OBG-101-bishop-score-iol.svg]]
+***Bishop Score (`0–13` pts)**, ripening method selector (Foley balloon = safest in prior LSCS!), and absolute contraindications to induction. Verified vector diagram.*
+
+
 - **Purpose:** checks the **readiness of the cervix (and uterus)** before IOL.
 - **Maximum score: 13.**
 
@@ -257,6 +261,23 @@ CERVICAL RIPENING  ──────▶  INDUCTION OF LABOUR  ─────�
 - **Oxytocin in saline, not dextrose**; watch for water intoxication and hypotension.
 - **Tachysystole during induction:** stop the drug (or remove Cervidil), left lateral, O₂, IV fluids, ± terbutaline (see [[OBG-100 - Normal Labor]]).
 - **IUD at 20-28 weeks needs a bigger misoprostol dose** (600-800 mcg PV).
+- **What you actually see / ask on rounds:** Always document a **full 5-parameter Bishop score** (`Dilation · Effacement · Station · Consistency · Position`) + **presentation + placental site + intact/ruptured membranes + scar history** *before* ordering any induction agent!
+- **First-step labor-ward action:** **Unfavorable cervix (`Bishop ≤ 6`)** → ripen first (**PGE₂ dinoprostone gel/insert** or **low-dose misoprostol** *ONLY in unscarred uterus!*; **Foley balloon catheter** is safest mechanical option in **prior LSCS / oligohydramnios**!); **Favorable (`≥ 8`)** → **ARM + IV oxytocin**.
+- **Red flags & escalation:** **Uterine tachysystole (`> 5 contractions in 10 min`)** with FHR decelerations → **STOP oxytocin / pull out PGE₂ insert**, turn **left lateral**, give IV fluids, and consider **subcutaneous terbutaline `0.25 mg`**!
+- **Common bedside mistakes:** **NEVER use Misoprostol (PGE₁)** for induction/ripening in a **scarred uterus (prior LSCS/myomectomy)** — unacceptable risk of catastrophic **uterine rupture**! Also never start **oxytocin `< 4–6 hr` after PGE₂ gel**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  I["IOL Planned"] --> C{"Contraindications?"}
+  C -- "Previa / Classical / Transv." --> NO["NO IOL -> LSCS!"]
+  C -- "None" --> B{"Bishop Score?"}
+  B -- "<=6" --> R["Ripen (PGE2 / Foley if scar!)"]
+  B -- ">=8" --> O["ARM + IV Oxytocin"]
+```
 
 ---
 

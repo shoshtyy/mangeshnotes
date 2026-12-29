@@ -97,6 +97,10 @@ tags: [obg, obstetrics, labor, partogram, labour-care-guide, neet-pg, inicet]
 
 ## 2. The Modified WHO Partograph (pp. 506-508)
 
+![[OBG-99-who-partograph.svg]]
+***Modified WHO Partograph** (Alert line `4→10 cm @ 1 cm/hr`, Action line **4 hr to the right!**) vs. **WHO Labour Care Guide 2020** (`5 cm` active!) + liquor & moulding codes. Verified vector diagram.*
+
+
 The chart is divided into **three parts** (p. 507):
 
 | Part | Also called | What it records |
@@ -317,6 +321,20 @@ Named on p. 508 as "plan of action"; the form shows **assessment** and **plan** 
 - **A partogram is a screening tool, not a diagnosis**: delay on the chart prompts you to look for the "3 Ps": **P**ower (weak contractions), **P**assage (pelvis), **P**assenger (size, position of baby). (➕)
 - **Hypertonic contractions on oxytocin**: stop it first, then left lateral, then terbutaline.
 - **Alerts in the LCG are about the woman and baby, not just the cervix**: a "supine" posture or "no companion" is itself an alert.
+- **What you actually see / ask on rounds:** Verify **time of admission, membranes (`I/C/M/B`), bladder status, and descent in fifths** before every plot — **never plot a `3 cm` latent-phase patient** on the active line (makes normal labor look falsely "prolonged" and triggers unnecessary LSCS!).
+- **Red flags & escalation:** Crossing the **Action line** (4 hr right of Alert), **`+++` moulding**, **fresh meconium (`M`)**, **blood-stained liquor (`B`)**, or **tachycardia `≥ 120` / `BP ≥ 140/90` / `temp ≥ 37.5°C`** in the LCG mandates **immediate senior review** (rule out obstructed labor, abruption, or chorioamnionitis!).
+- **Common bedside mistakes:** Copying **PV dilatation** straight onto the graph without plotting **fetal descent (`O`)**, **contractions**, and **maternal vitals** — the **WHO Labour Care Guide 2020** explicitly monitors **respectful care** (companion, pain relief, oral fluids, upright posture) alongside cervical progress!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  P["Active Labor Plot"] --> N["Left of Alert\n(Normal progress)"]
+  P --> AL["Crosses Alert Line\n-> Reassess / Refer"]
+  P --> AC["Crosses Action Line (+4h)\n-> Senior Review / LSCS!"]
+```
 
 ---
 

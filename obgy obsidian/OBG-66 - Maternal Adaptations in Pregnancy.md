@@ -196,6 +196,10 @@ Everything you have learnt so far (placenta, hormones, fetal monitoring) happens
 
 ## 6. Hematological Changes (p. 356)
 
+![[OBG-66-maternal-adaptations.svg]]
+*6-system overview of physiological adaptations in pregnancy (CO `+40–50%`, plasma `+45%` vs. RBC `+20–30%`, `↓ FRC`, `↑ GFR`, `↑ ALP`, normal weight gain). Verified vector diagram.*
+
+
 ### 6.1 Table: parameters ↑ and ↓ (book)
 
 | Parameters **↑** | Parameters **↓** |
@@ -408,6 +412,28 @@ Everything you have learnt so far (placenta, hormones, fetal monitoring) happens
 > - **Supine hypotension syndrome:** in late pregnancy, lying flat on the back → dizziness, pallor, sweating, fetal heart rate drop (this is why we use the **left lateral position** during labour monitoring; see [[OBG-65 - Intrapartum Fetal Monitoring]]).
 > - **Postpartum:** cardiac output is highest **immediately after delivery** (autotransfusion from the contracted uterus, ~ 500 mL): dangerous for women with **stenotic valve lesions** (e.g., mitral stenosis) and heart failure.
 > - **Diastolic murmurs** or **loud/pansystolic murmurs** are **never** physiological: refer for echocardiography.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Pregnant women routinely present with signs that scream "disease" in non-pregnant adults — mild ankle edema, systolic ejection murmur (`≤ grade 2/6`), **physiologic S3**, `WBC 12,000–15,000/mm³`, `ESR 40–60`, `ALP 2× normal`, and mild **respiratory alkalosis (`pCO₂ ~30 mmHg`)**.
+- **First-step clinic action:** Always interpret **labs using pregnancy-specific reference ranges** before ordering expensive workups (e.g., `TSH` drops in T1; `creatinine > 0.9–1.0 mg/dL` is **already abnormal** in pregnancy because GFR rises +50%!; `ALT/AST` stay **normal** — any rise is pathological!).
+- **Red flags & escalation:** **Diastolic murmur, grade ≥ 3/6 systolic murmur, loud S2, resting dyspnea/orthopnea, or hemoptysis** are **NEVER physiologic** → urgent echo & cardiology review! Likewise, **Hb `< 11 g/dL`** (`< 10.5` in T2) is **anemia**, not just "normal hemodilution."
+- **Common bedside mistakes:** Putting a late-pregnancy mother flat on her back for exams, ECG, or C-section → **supine hypotension syndrome** (gravid uterus compresses **IVC**, dropping CO abruptly!). Always place a **left lateral tilt (15° wedge)**.
+- **Differential pearls:** **Right > Left hydronephrosis** is physiologic (dextrorotation + R ovarian vein); **ALP ↑** is placental (normal!), whereas **AST/ALT/bilirubin/bile acids ↑** = **liver pathology** (HELLP/AFLP/ICP/hepatitis).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  P["Pregnancy Hormones\n(E2 + P4 + hPL)"] --> CV["CO ↑40-50% · SVR ↓\n(Physiol. S3)"]
+  P --> HM["Plasma ↑45% > RBC ↑25%\n(Hypercoagulable!)"]
+  P --> RN["GFR ↑50% · Cr ↓\n(R>L hydronephrosis)"]
+  P --> RS["TV ↑40% · FRC ↓20%\n(Resp. Alkalosis)"]
+```
 
 ---
 

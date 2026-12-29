@@ -69,6 +69,10 @@ tags: [obg, obstetrics, puerperium, involution, lochia, breastfeeding, subinvolu
 
 ## 2. Anatomical and Physiological Changes (pp. 567-568)
 
+![[OBG-110-puerperium-lochia.svg]]
+*Uterine involution timeline (`~1 cm/day`, pelvic by Day 14), **Lochia Rubra → Serosa → Alba**, puerperal pyrexia/mastitis, mood disorders & breastfeeding contraception. Verified vector diagram.*
+
+
 ### 2.1 Uterus: involution (table, p. 567)
 
 | Time after delivery | Changes | Weight of uterus |
@@ -336,6 +340,21 @@ Continue BROAD-SPECTRUM ANTIBIOTICS + HEPARIN (LMWH)
 - **Subinvolution: USG, uterotonic, gentle curettage** (avoid Asherman).
 - **Fever not responding to antibiotics + cord-like right ovarian vein = septic pelvic thrombophlebitis → heparin.**
 - **Lateral cutaneous nerve of thigh commonest; femoral second; peroneal foot drop.**
+- **What you actually see / ask on rounds:** Perform the daily **4-B's + 3-W's postpartum round**: **B**reasts (engorgement vs. mastitis), **B**elly (fundus firm? dropping **`~1 cm/day`**? tender?), **B**leeding (lochia color/odor: **Rubra `1–4 d` → Serosa `5–9 d` → Alba `10–14+ d`**!), **B**owels/Bladder, **W**ound (CS/episiotomy), **W**alking (calves = DVT!), **W**ell-being (**blues vs. depression vs. psychosis!**).
+- **First-step ward action:** For **puerperal pyrexia (`≥ 38°C` on ≥ 2 occasions in Days 2–10, excluding first 24 hr)**: **tender boggy uterus + foul lochia = Endometritis** → **IV `Clindamycin + Gentamicin`** (gold standard!); **focal hot red wedge of breast = Mastitis** → **KEEP breastfeeding/expressing** + oral **`Cloxacillin / Dicloxacillin`**.
+- **Red flags & escalation:** **Unilateral calf swelling/redness** or **sudden pleuritic chest pain + hypoxia** = **DVT/PE** (highest risk in **1st 2–6 wk postpartum!**) → urgent Doppler / CTPA + **LMWH**! **Hallucinations, delusions, thoughts of harming baby** = **Postpartum Psychosis** (psychiatric emergency — **do NOT leave mother alone with baby!**).
+- **Common bedside mistakes:** **Stopping breastfeeding** during simple mastitis (worsens stasis → **breast abscess!**), OR prescribing **estrogen-containing COCs `< 6 wk` postpartum** (especially **in breastfeeding mothers `< 6 mo` — suppresses milk + spikes VTE risk!** Use **POP / DMPA / PPIUCD / barrier** instead!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  PP["Postpartum Fever >= 38°C"] --> E["Tender uterus + foul lochia\n-> Endometritis (Clinda + Genta)"]
+  PP --> M["Red tender breast wedge\n-> Mastitis (Keep BF + Cloxacillin)"]
+  PP --> U["UTI / Wound / DVT-PE"]
+```
 
 ---
 

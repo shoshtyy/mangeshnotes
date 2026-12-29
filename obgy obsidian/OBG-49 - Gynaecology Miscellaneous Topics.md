@@ -69,6 +69,10 @@ These three short topics produce **repeated one-line MCQs**: **"SUI: next test? 
 
 ## 2. Urinary Fistula (pp. 262-263)
 
+![[OBG-49-sui-vvf-ohss.svg]]
+*3-column high-yield summary of **SUI vs. Urge Incontinence**, **VVF & Moir's 3-swab test**, and **OHSS (`↑VEGF`, severe features & GnRH-trigger prevention)**. Verified vector diagram.*
+
+
 ### 2.1 Types (diagram, p. 262)
 1. **Ureterovaginal fistula.**
 2. **Vesicovaginal fistula.**
@@ -182,6 +186,28 @@ These three short topics produce **repeated one-line MCQs**: **"SUI: next test? 
 > **OHSS = "hMG + hCG + VEGF = leaky vessels".** **Risk: young, thin, PCOS, high AMH/AFC, E2 ≥ 2500 pg.** **Prevention = "Monitor, Withhold hCG (E2 ≥ 2500), Cabergoline, Freeze embryos (no transfer)".** **Ideal for hCG: E2 500-1500 pg (≈ 200 pg × 2-3 follicles ≥ 17 mm).** **Late OHSS = pregnancy hCG (worse and longer-lasting).**
 
 ➕ **Beyond the book (management and severity):** **mild OHSS** is managed with **rest, fluids and analgesia**; **moderate/severe** (ascites, haemoconcentration, ↑ haematocrit, oliguria, hypovolaemia, thrombosis risk, respiratory distress) needs **hospital admission, IV fluids, paracentesis, and thromboprophylaxis**. **Stopping or reducing the trigger, using a GnRH-agonist trigger instead of hCG, and freezing all embryos ("freeze-all")** are modern prevention strategies. Letrozole and clomiphene rarely cause OHSS.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Separate **3 types of leaking urine** in 10 seconds: **cough/laugh leak** = **SUI** (`TVT/TOT`); **sudden urge → leak before toilet** = **Urge / OAB** (`anticholinergic / Mirabegron`); **continuous painless leak, NO urge, NO dry interval** after obstructed labor/hysterectomy = **Urinary Fistula (`VVF / UVF`)**!
+- **First-step clinic action:** Run **`Moir's 3-swab test`** (methylene blue into bladder, watch 3 cotton swabs in vagina): **top wet & CLEAR** = **ureterovaginal fistula**; **top BLUE** = high VVF/vault; **middle BLUE** = **mid-VVF (m/c!)**; **bottom BLUE** = urethrovaginal!
+- **Red flags & escalation:** **Post-IVF `OHSS`** (**young PCOS + `↑↑ AMH/E2` + hCG trigger!**) with **tense ascites, `Hct > 45%`, oliguria, or dyspnea** → admit immediately for **IV balanced fluids + albumin + `LMWH` VTE prophylaxis + paracentesis** (*for dyspnea/oliguria!*). **AVOID vigorous bimanual exam** (**ruptures giant fragile ovaries!**).
+- **Common bedside mistakes:** Operating immediately on a **stale post-obstructed-labor VVF** (edematous ischemic tissue tears apart! — **wait `~3 months`** for sloughing/healing, OR treat tiny fresh surgical VVF with **continuous Foley drainage × 2–3 wk**!). And remember after **successful VVF repair**, deliver **ALL future pregnancies by `elective LSCS`!**
+- **Differential pearls:** **Best prevention of OHSS in PCOS IVF** = **GnRH-antagonist protocol + `GnRH-agonist` trigger (NO hCG!) + `Cabergoline` + Freeze-all embryos!**
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  L["Urinary Leak / Post-IVF"] --> S["Cough leak -> SUI (TVT/TOT)"]
+  L --> U["Urge leak -> OAB (Antichol./Mirabegron)"]
+  L --> V["Continuous -> VVF (3-Swab Test!)"]
+  L --> OH["IVF Ascites + Hct>45 -> OHSS\n(Fluids + Albumin + LMWH)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **SUI:** leakage with ↑ abdominal pressure; **bladder neck descent;** **Q-tip test.** **Burch colposuspension (abdominal; proximal urethra + bladder neck to Cooper's ligament; gold standard; hospital stay). TOT (via obturator foramen; day-care; most common) and TVT (via retropubic space; ↑ bladder/venous plexus injury)** support the **middle urethra.**

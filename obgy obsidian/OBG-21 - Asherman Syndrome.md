@@ -145,6 +145,10 @@ The whole chapter is **one page**, so every line is worth knowing. It links dire
 
 ## 6. Management
 
+![[OBG-21-asherman-syndrome.svg]]
+*Asherman syndrome etiology, negative E+P challenge, **hysteroscopic adhesiolysis (cold scissors!) + balloon + high-dose E2**, and Sheehan vs. Asherman pearl. Verified vector diagram.*
+
+
 1. **Hysteroscopic adhesiolysis** (cutting/removing the adhesions).
    **+**
 2. **Intra-uterine insertion of Foley's catheter: prevents re-adhesion.**
@@ -164,6 +168,25 @@ The whole chapter is **one page**, so every line is worth knowing. It links dire
 > [!tip] 🩺 Clinical tips and tricks
 > - A pregnancy after adhesiolysis is **high-risk** (miscarriage, preterm labour, **placenta accreta spectrum**, retained placenta): plan **early USG and close antenatal follow-up** (see [[OBG-88 - Placenta Accreta Spectrum]]). ➕
 > - **Severe disease with no regrowth of the lining** may need **assisted reproduction with a gestational carrier** or, in special centres, **uterine transplantation.** ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Classic bedside vignette: *"After an energetic D&C for retained placenta / septic abortion, my periods vanished (or became tiny drops of spotting) — and a progesterone + estrogen pill gave ZERO bleeding!"* → **Asherman syndrome**!
+- **First-step clinic action:** Confirm with **saline infusion sonography (SIS) or HSG** (irregular jagged filling defects), then book **GOLD STANDARD `hysteroscopic adhesiolysis`** (use **cold microscissors**, NOT thermal monopolar cautery, to spare remaining endometrium!).
+- **Red flags & escalation:** Even after successful pregnancy post-adhesiolysis, flag the chart in **BOLD** for **`Placenta Accreta Spectrum (PAS)`** and **retained placenta** — damaged decidua basalis invites abnormal trophoblast invasion!
+- **Common bedside mistakes:** Blindly repeating **D&C** for "retained tissue" without ultrasound guidance (worsens adhesions!), OR **skipping post-op prevention** (**intrauterine Foley balloon / Cu-free IUCD × 7–14 d + high-dose oral estrogen × 30 d** to keep raw walls apart while healing!).
+- **Differential pearls:** **Post-PPH + NO periods + normal hormones + negative E+P test** = **Asherman**; **Post-PPH + NO milk (failed lactation!) + low FSH/LH/TSH/ACTH + positive E+P test** = **Sheehan syndrome**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D["Post-PPH / D&C\nHypomenorrhea"] --> E["Negative E+P Test\n(Normal Hormones!)"] --> H["HSG / Hysteroscopy\n(Cold Scissors Lysis!)"] --> B["Foley Balloon (7-14d)\n+ High-Dose E2 (30d)"]
+```
 
 ---
 

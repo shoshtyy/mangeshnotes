@@ -84,6 +84,10 @@ PASSIVE management (NOT preferred)   ACTIVE management of the
 
 ## 2. Steps of AMTSL (p. 523)
 
+![[OBG-102-amtsl-uterotonics.svg]]
+*4 steps of **AMTSL**, complete **Uterotonic dose/contraindication table** (`Oxytocin · Carbetocin · Methergine · Carboprost · Misoprostol`), and **WHO E-MOTIVE 2023** bundle. Verified vector diagram.*
+
+
 | Step | Action |
 |---|---|
 | **1** | **Inject a uterotonic** to the mother **< 1 minute after delivery** OR at the time of delivery of the **anterior shoulder** |
@@ -273,6 +277,19 @@ PASSIVE management (NOT preferred)   ACTIVE management of the
 - **DCC in all (even preterm, COVID-19); ECC only for resuscitation, heart disease in baby, big maternal bleed, Rh-negative (relative).**
 - **Do not pull the cord without a contraction:** risk of **breakage** (→ manual removal under GA) and **inversion**.
 - **Persistent bleeding with a retained piece on USG** → think **succenturiate / bilobed placenta**.
+- **What you actually see / ask on rounds:** Prep **AMTSL before the baby arrives** — have a pre-drawn **`10 IU` Oxytocin syringe** (cold-chain checked!), clamp ready, and an empty kidney dish/calibrated drape under the buttocks to catch **actual blood loss** (visual estimation underestimates by 30–50%!).
+- **First-step labor-ward action:** **Verify NO undiagnosed second twin** on abdomen *before* giving IM oxytocin → **delay cord clamping `1–3 min`** (unless newborn needs immediate resuscitation or tight nuchal cord!) → perform **gentle controlled cord traction (`Brandt-Andrews`)** *with firm upward suprapubic counter-traction* ONLY during a contraction!
+- **Red flags & escalation:** If the **cord snaps** or placenta doesn't deliver within **`30 minutes`** (retained placenta), **STOP pulling**, monitor bleeding/vitals, call senior, and prepare for **manual removal of placenta (MRP) under anesthesia**!
+- **Common bedside mistakes:** Pulling on the cord **WITHOUT suprapubic counter-traction** or **without a contracted uterus** → acute **uterine inversion**! Also forgetting **`Carbetocin` (heat-stable oxytocin analogue, `100 µg IV/IM`)** is now a major WHO option where cold-chain fails!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  A1["1. Oxytocin 10 IU IM\n(within 1 min)"] --> A2["2. Delayed Cord Clamp\n(1-3 min)"] --> A3["3. Controlled Cord Traction\n(+ counter-traction)"] --> A4["4. Uterine Tone Check\n(q15 min x 2h)"]
+```
 
 ---
 

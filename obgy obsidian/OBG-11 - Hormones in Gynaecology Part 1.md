@@ -135,6 +135,10 @@ Features listed:
 
 ## 2. Synthetic GnRH
 
+![[OBG-11-gnrh-gonadotropins.svg]]
+*GnRH pulsatility switch (`fast → LH` · `slow → FSH` · `continuous → down-regulation`), agonist flare vs. antagonist, and shared α-subunit glycoprotein family. Verified vector diagram.*
+
+
 Two forms: **GnRH analogues** and **GnRH antagonists.**
 
 ### 2.1 GnRH analogues
@@ -281,6 +285,28 @@ Two forms: **GnRH analogues** and **GnRH antagonists.**
 > [!tip] 🩺 Clinical tips and tricks
 > - Any ovulation-induction drug that stimulates the ovary directly (hMG) carries **higher risk of multiple pregnancy** than clomiphene or letrozole. This is the classic exam link: *"most likely to cause OHSS / multiple pregnancy → gonadotropins."*
 > - If a patient on gonadotropins presents with **bloating, weight gain, breathlessness** → think **OHSS.**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Ask *exact* timing whenever you order **FSH, LH, or E2** — random mid-cycle LH spikes mimic PCOS or menopause! Always check **baseline FSH/LH/E2 on Cycle Day 2–3** (early follicular).
+- **First-step clinic action:** Before starting a **GnRH agonist** (e.g., leuprolide for endometriosis/fibroids), **warn the patient about the `1–2 week` initial flare** (brief worsening of pain/bleeding or spinal cord compression in metastatic prostate ca.!) — use a **GnRH antagonist** (e.g., cetrorelix/ganirelix) when you need **immediate LH suppression with NO flare** (IVF!).
+- **Red flags & escalation:** A woman on **gonadotropins (`hMG / rFSH`)** developing **rapid abdominal bloating, nausea, dyspnea, or weight gain > 1 kg/day** after the **hCG trigger** → suspect **OHSS** immediately (cancel fresh embryo transfer, check Hct/electrolytes/urine output!).
+- **Common bedside mistakes:** Thinking **continuous GnRH stimulates** the ovary (**NO — it down-regulates pituitary receptors → medical menopause!**; only **pulsatile GnRH q60–120 min** stimulates!).
+- **Differential pearls:** **`FSH · LH · TSH · hCG`** share the exact same **α-subunit** — that explains why sky-high **β-hCG** (twins / molar pregnancy) causes **hyperthyroidism**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  G["GnRH (Hypothalamus)"] --> F["Fast (q60m) -> LH"]
+  G --> S["Slow (q90-120m) -> FSH"]
+  G --> C["Continuous / Agonist\n-> FLARE then SHUTDOWN!"]
+  G --> A["Antagonist -> IMMEDIATE\nShutdown (NO flare!)"]
+```
 
 ---
 

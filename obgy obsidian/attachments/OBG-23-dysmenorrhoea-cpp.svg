@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Dysmenorrhoea, PMS/PMDD &amp; Chronic Pelvic Pain</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Primary (PGF2α) vs. Secondary (Endometriosis/Adenomyosis) · Treatment Ladder (OBG-23)</text>  <rect x="35" y="100" width="550" height="275" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="126" width="550" height="14" fill="#0D9488"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">PRIMARY (SPASMODIC) DYSMENORRHOEA</text>
+  <text x="58" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Age:</tspan> Teens / young women (1–2 yr post-menarche)</text>
+  <text x="58" y="198" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Pathology:</tspan> <tspan font-weight="700">NO pelvic lesion!</tspan> ↑↑ <tspan font-weight="700" fill="#DC2626">PGF₂α</tspan> (ovulatory!)</text>
+  <text x="58" y="228" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Pain timing:</tspan> Starts <tspan font-weight="700">AT onset of flow</tspan> (Day 1–2 only!)</text>
+  <text x="58" y="258" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Pelvic exam / USG:</tspan> <tspan font-weight="700" fill="#16A34A">Completely NORMAL</tspan></text>
+  <rect x="55" y="280" width="510" height="72" rx="10" fill="#F0FDFA"/>
+  <text x="310" y="308" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="700">1st-LINE Rx: NSAIDs (Mefenamic acid / Ibuprofen)</text>
+  <text x="310" y="334" text-anchor="middle" fill="#115E59" font-size="13">2nd-line: COCPs (blocks ovulation!) · Improves after childbirth!</text>
+  <rect x="615" y="100" width="550" height="275" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#DC2626"/>
+  <rect x="615" y="126" width="550" height="14" fill="#DC2626"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">SECONDARY (CONGESTIVE) DYSMENORRHOEA</text>
+  <text x="638" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">Age:</tspan> Older women (&gt;25–30 yr) · Progressively worsening!</text>
+  <text x="638" y="198" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">Causes:</tspan> <tspan font-weight="700">Endometriosis (m/c!)</tspan> · Adenomyosis · PID · Fibroid</text>
+  <text x="638" y="228" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">Pain timing:</tspan> Starts <tspan font-weight="700">3–5 days BEFORE flow</tspan> (peaks D1!)</text>
+  <text x="638" y="258" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">Associated:</tspan> Deep dyspareunia · Dyschezia · Infertility</text>
+  <rect x="635" y="280" width="510" height="72" rx="10" fill="#FEF2F2"/>
+  <text x="890" y="308" text-anchor="middle" fill="#991B1B" font-size="14" font-weight="700">WORKUP: TVS → Treat underlying cause!</text>
+  <text x="890" y="334" text-anchor="middle" fill="#7F1D1D" font-size="13">Note: Refractory pain despite NSAIDs + COCP → Laparoscopy!</text>
+  <rect x="35" y="395" width="1130" height="165" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="395" width="1130" height="40" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="421" width="1130" height="14" fill="#7C3AED"/>
+  <text x="600.0" y="422" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">PMS vs. PMDD &amp; CHRONIC PELVIC PAIN (≥ 6 Months!)</text>
+  <text x="60" y="462" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">PMS / PMDD:</tspan> Strictly <tspan font-weight="700">LUTEAL phase symptoms</tspan> (bloating + mood/anger) → <tspan font-weight="700" fill="#16A34A">RESOLVE completely in follicular phase!</tspan></text>
+  <text x="60" y="492" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">PMDD 1st-line Rx:</tspan> <tspan font-weight="700">SSRIs</tspan> (Fluoxetine/Sertraline — continuous or luteal!) · 2nd: Drospirenone COCP</text>
+  <text x="60" y="522" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">Chronic Pelvic Pain (CPP ≥ 6 mo):</tspan> Think beyond Gyn! (Endometriosis · Adhesions · IBS · Interstitial cystitis · Pelvic congestion!)</text>
+  <text x="60" y="546" fill="#475569" font-size="12.5">Note: <tspan font-weight="700">Mittelschmerz</tspan> = brief mid-cycle unilateral pain (~Day 14 ovulation, follicular fluid irritation — reassure!)</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">QUICK DIFFERENTIATOR: Pain DURING menses (teens) = Primary | Pain BEFORE menses (+ dyspareunia) = Endometriosis!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Remember: Anovulatory cycles are usually PAINLESS — ovulatory progesterone → luteal PGF2α drives cramping!</text>
+</svg>

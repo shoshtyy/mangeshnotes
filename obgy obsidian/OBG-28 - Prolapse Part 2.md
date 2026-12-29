@@ -91,6 +91,10 @@ Part 1 (OBG-27) taught you *what* prolapse is, its anatomy and grading. Part 2 i
 ➕ **Beyond the book:** McCall culdoplasty = sutures that **obliterate the pouch of Douglas** and pull the uterosacral ligaments together, anchoring the vault, so it prevents both enterocele and vault prolapse. Moschcowitz = purse-string sutures closing the pouch of Douglas (done through the abdomen); Halban = sagittal (front-to-back) sutures in the pouch.
 
 ## 5. Uterine Prolapse: Age-Dependent Management (pp. 142-144)
+
+![[OBG-27-popq-supports-surgery.svg]]
+*Surgery decision chart for uterine & vault prolapse (**Sling** for young fertility · **Ward-Mayo** completed family · **Sacrocolpopexy / Le Fort** vault/elderly). Verified vector diagram.*
+
 This is the **core table**. It is chosen by **age and wish for future childbearing**.
 
 | # | Condition | Management |
@@ -254,6 +258,28 @@ Step-by-step approach in the book's flow:
 
 > [!tip] Memorization tip
 > **Ward-Mayo = vaginal hysterectomy + anterior and posterior repair.** Then add the two "safety stitches": **McCall (stops enterocele)** and **Uterosacral suspension (stops vault prolapse)**.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Always check **4 items before choosing prolapse surgery**: **1) Age & medical fitness**, **2) Desire for future pregnancy**, **3) Desire for future vaginal intercourse**, **4) Presence of decubitus ulcer / UTI / occult SUI**!
+- **First-step clinic action:** **Mild Stage I–II** → **Kegel's pelvic floor exercises** ± **ring pessary**; **Decubitus ulcer present** → **reduce uterus + vaginal estrogen/glycerin pack** × 2–4 wk to heal *before* surgery!
+- **Red flags & escalation:** **Young woman desiring pregnancy** → **NEVER do Ward-Mayo or Fothergill!** (**Fothergill amputates the cervix → cervical stenosis, infertility, & 2nd-tri miscarriages!**) — choose a **conservative sling surgery (`Purandare / Khanna / Shirodkar`)**!
+- **Common bedside mistakes:** Doing **Le Fort partial colpocleisis** in a woman who still wants **penetrative intercourse** (it obliterates the vagina — **only for frail elderly women who explicitly agree to no future coitus!**). Also forgetting **McCall culdoplasty / uterosacral suspension** at vaginal hysterectomy (prevents future **vault prolapse**!).
+- **Differential pearls:** **Completed family + uterovaginal prolapse** → **`Ward-Mayo`** (*VH + anterior colporrhaphy + posterior colpoperineorrhaphy*); **Post-hysterectomy Vault Prolapse** → **Abdominal/Laparoscopic `Sacrocolpopexy` (Gold Std!)** or **Sacrospinous ligament fixation (`SSLF`)**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  P["Prolapse Surgery"] --> A{"Wants Pregnancy?"}
+  A -- "YES" --> SL["Sling (Purandare / Khanna)"]
+  A -- "NO (Family Complete)" --> WM["Ward-Mayo (VH + PFR)\nor Fothergill (keep uterus)"]
+  A -- "Vault / Elderly Unfit" --> V["Sacrocolpopexy / Le Fort"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Symptoms:** fullness, mass, **low backache (uterosacral stretch)**, incomplete voiding/UTI, SUI, bowel symptoms, decubitus ulcer.

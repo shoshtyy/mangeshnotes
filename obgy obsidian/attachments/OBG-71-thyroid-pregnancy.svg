@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Thyroid Disorders in Pregnancy — Targets &amp; Drug Switch</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Physiology (TBG ↑, hCG ↓TSH) · Hypothyroidism · Hyperthyroidism (PTU → Methimazole) (OBG-71)</text>
+
+  <!-- Physiology Bar -->
+  <rect x="35" y="100" width="1130" height="104" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600" y="130" text-anchor="middle" fill="#1E40AF" font-size="16.5" font-weight="700">NORMAL PREGNANCY THYROID PHYSIOLOGY (Don't Misdiagnose!)</text>
+  <text x="600" y="160" text-anchor="middle" fill="#1E293B" font-size="14.5">↑ Estrogen → <tspan font-weight="700">↑ TBG → ↑ Total T₃ &amp; T₄</tspan> (50%!)   |   <tspan font-weight="700">Free T₄ (FT4) stays NORMAL!</tspan>   |   ↑ β-hCG (shares α-subunit w/ TSH!) → <tspan font-weight="700">↓ TSH in 1st Tri</tspan></text>
+  <text x="600" y="186" text-anchor="middle" fill="#1D4ED8" font-size="13.5" font-weight="700">Normal TSH Ranges (ATA):  1st Tri: 0.1–2.5 mIU/L  ·  2nd Tri: 0.2–3.0 mIU/L  ·  3rd Tri: 0.3–3.0 mIU/L</text>
+
+  <!-- Left: Hypothyroidism -->
+  <rect x="35" y="226" width="550" height="320" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="226" width="550" height="46" rx="14" fill="#0D9488"/>
+  <rect x="35" y="256" width="550" height="16" fill="#0D9488"/>
+  <text x="310" y="257" text-anchor="middle" fill="#FFFFFF" font-size="18.5" font-weight="700">HYPOTHYROIDISM (↑ TSH, ↓ FT₄)</text>
+  <text x="58" y="302" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">m/c cause:</tspan> Hashimoto thyroiditis (Anti-TPO+)</text>
+  <text x="58" y="330" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Risks:</tspan> Abortion · Pre-eclampsia · Abruption · FGR</text>
+  <text x="58" y="356" fill="#1E293B" font-size="14">  · <tspan font-weight="700">Impaired fetal IQ / Neurodevelopment!</tspan></text>
+  <text x="58" y="388" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Drug of Choice:</tspan> <tspan font-weight="700">LEVOTHYROXINE (T₄)</tspan> (safe!)</text>
+  <text x="58" y="416" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Known hypothyroid:</tspan> <tspan font-weight="700">↑ dose by 25–30%</tspan> immediately!</text>
+  <text x="58" y="444" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Check TSH:</tspan> Every <tspan font-weight="700">4 weeks</tspan> (target &lt; 2.5 mIU/L)</text>
+  <rect x="55" y="466" width="510" height="62" rx="8" fill="#F0FDFA"/>
+  <text x="310" y="492" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="700">⚠️ Take SEPARATELY from Iron &amp; Calcium (≥ 4 hr gap!)</text>
+  <text x="310" y="514" text-anchor="middle" fill="#115E59" font-size="12.5">Drop back to pre-pregnancy dose immediately postpartum!</text>
+
+  <!-- Right: Hyperthyroidism -->
+  <rect x="615" y="226" width="550" height="320" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="226" width="550" height="46" rx="14" fill="#DC2626"/>
+  <rect x="615" y="256" width="550" height="16" fill="#DC2626"/>
+  <text x="890" y="257" text-anchor="middle" fill="#FFFFFF" font-size="18.5" font-weight="700">HYPERTHYROIDISM (↓ TSH, ↑ FT₄)</text>
+  <text x="638" y="302" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#B91C1C">m/c cause:</tspan> Graves' (vs. transient hCG thyrotoxicosis)</text>
+  <text x="638" y="330" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#B91C1C">Risks:</tspan> Thyroid storm · CHF · PE · Preterm · FGR</text>
+  <text x="638" y="362" fill="#991B1B" font-size="14.5" font-weight="700">• 1st TRIMESTER DOC: PROPYLTHIOURACIL (PTU)</text>
+  <text x="652" y="384" fill="#475569" font-size="12.5">(Avoid Methimazole in T1 → Aplasia cutis · Choanal/EA atresia!)</text>
+  <text x="638" y="414" fill="#1D4ED8" font-size="14.5" font-weight="700">• 2nd &amp; 3rd TRIMESTER: Switch to METHIMAZOLE!</text>
+  <text x="652" y="436" fill="#475569" font-size="12.5">(Avoid PTU late → Maternal fulminant hepatotoxicity!)</text>
+  <rect x="635" y="466" width="510" height="62" rx="8" fill="#FEF2F2"/>
+  <text x="890" y="492" text-anchor="middle" fill="#991B1B" font-size="13.5" font-weight="700">🚫 ABSOLUTELY CONTRAINDICATED: Radioactive Iodine (¹³¹I)!</text>
+  <text x="890" y="514" text-anchor="middle" fill="#7F1D1D" font-size="12.5">Target FT4 = Upper limit of normal (don't over-treat → fetal goiter!)</text>
+
+  <!-- Bottom Strip -->
+  <rect x="35" y="568" width="1130" height="76" rx="12" fill="#0F172A"/>
+  <text x="600" y="598" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">QUICK MNEMONIC:   "PTU in Pregnancy T1  →  Methimazole for Most of the rest!"   |   Check TRAb at 20–24 wk (neonatal Graves!)</text>
+  <text x="600" y="626" text-anchor="middle" fill="#E2E8F0" font-size="13.5">Transient Gestational Thyrotoxicosis (Hyperemesis + ↑↑ hCG): Negative TRAb · NO goiter/ophthalmopathy · Self-limited → Supportive Rx ONLY!</text>
+</svg>

@@ -101,6 +101,10 @@ The placenta works as the fetal lung. Oxygen moves from the mother's blood in th
 
 ## 5. Placental Hormones: Overview (book p. 284)
 
+![[OBG-54-placental-hormones.svg]]
+*Relative maternal hormone curves (`β-hCG`, `Progesterone`, `Estriol`, `hPL`) across gestation + `↑` vs. `↓` hCG differential. Verified vector diagram.*
+
+
 - **Steroid:** **estrogen, progesterone** (placental production **earliest by 8 weeks**).
 - **Peptide:** **hCG, hPL, relaxin.**
 - **Most common site of hormone production: syncytiotrophoblast.**
@@ -347,6 +351,26 @@ The placenta works as the fetal lung. Oxygen moves from the mother's blood in th
 | **PlGF (placental growth factor) and sFlt-1** | **↓ PlGF and ↑ sFlt-1** in **pre-eclampsia** (poor placental angiogenesis): [[OBG-75 - Pregnancy Induced Hypertension Part 1]] |
 | **PAPP-A** | Low in the first-trimester screen for aneuploidy: [[OBG-63 - Aneuploidy Screening]] |
 | **Placental CRH** | Rises in late pregnancy ("placental clock"), implicated in the timing of labour: [[OBG-91 - Preterm Labor]] |
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Classic early pregnancy symptom clues track directly with hormone curves — peak **β-hCG at 8–10 wk** matches peak morning sickness (and exaggerated vomiting in **twins or molar pregnancy**!), while **progesterone** explains constipation, heartburn, and mild dyspnea.
+- **First-step clinic action:** When interpreting serial **β-hCG** in early pregnancy of unknown location (PUL), check whether it rises **`≥ 53%` (roughly doubles) in 48 hours** — a sluggish rise or plateau warrants close TVS surveillance for **ectopic** or failing IUP.
+- **Red flags & escalation:** Abnormally **high β-hCG (`> 100,000 mIU/mL`)** with hyperemesis, uterine size > dates, or vaginal passage of grape-like vesicles → urgent TVS for **hydatidiform mole** (and remember the **high-dose hook effect** where urine dipstick can paradoxically read falsely negative!).
+- **Common bedside mistakes:** Treating low **estriol (E3)** as a purely placental defect — E3 requires the **fetoplacental unit** (fetal adrenal `DHEA-S` → fetal liver `16α-OH` → placenta aromatase), so absent/low E3 points to **anencephaly, fetal adrenal hypoplasia, or placental sulfatase deficiency**.
+- **Differential pearls:** **Corpus luteum** supports progesterone until **`7–10 wk` (luteoplacental shift)** — never remove an ovary containing the corpus luteum before 8–10 wk without exogenous progesterone support.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  FA["Fetal Adrenal\n(DHEA-S)"] --> FL["Fetal Liver\n(16α-OH-DHEA-S)"] --> PL["Placenta\n(Aromatase)"] --> E3["Estriol (E3)\n(Fetoplacental marker!)"]
+  PL --> CL["hCG peaks 8-10 wk\n-> saves Corpus Luteum"] --> LP["Luteoplacental Shift\n(7-10 wk: Progesterone)"]
+```
 
 ---
 

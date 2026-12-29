@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">PCOS — Rotterdam Criteria, Pathophysiology &amp; Management</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">2 of 3 Criteria · Hormonal Ratio · Fertility (Letrozole!) vs. Cycle Control (OBG-19 &amp; OBG-20)</text>  <rect x="35" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="126" width="550" height="14" fill="#7C3AED"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">ROTTERDAM CRITERIA (Need ≥ 2 of 3 + Exclude Others!)</text>
+  <text x="58" y="168" fill="#1E293B" font-size="14">✅ <tspan font-weight="700" fill="#6D28D9">1. Oligo- or Anovulation</tspan> (&lt;8 cycles/yr or &gt;35–38 d)</text>
+  <text x="58" y="198" fill="#1E293B" font-size="14">✅ <tspan font-weight="700" fill="#6D28D9">2. Hyperandrogenism</tspan> (Clinical hirsutism/acne OR ↑ T)</text>
+  <text x="58" y="228" fill="#1E293B" font-size="14">✅ <tspan font-weight="700" fill="#6D28D9">3. Polycystic Ovaries (TVS):</tspan> ≥ 12–20 follicles (2–9 mm)</text>
+  <text x="76" y="250" fill="#475569" font-size="13">OR ovarian volume <tspan font-weight="700">&gt; 10 mL</tspan> ("string of pearls"!)</text>
+  <rect x="55" y="266" width="510" height="44" rx="10" fill="#F5F3FF"/>
+  <text x="310" y="293" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="700">Exclude: Thyroid · PRL · NC-CAH (17-OHP) · Cushing · Tumor!</text>
+  <rect x="615" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#DB2777"/>
+  <rect x="615" y="126" width="550" height="14" fill="#DB2777"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">ENDOCRINE SIGNATURE OF PCOS</text>
+  <text x="638" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#BE185D">Fast GnRH pulses → ↑↑ LH :</tspan> Normal/↓ FSH (<tspan font-weight="700">LH:FSH ≥ 2–3:1</tspan>)</text>
+  <text x="638" y="196" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#BE185D">Insulin Resistance → ↑↑ Insulin:</tspan> ↑ Theca androgens + <tspan font-weight="700">↓↓ SHBG!</tspan></text>
+  <text x="638" y="224" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#BE185D">↑↑ AMH</tspan> (many arrested antral follicles!) · <tspan font-weight="700">↑ E1</tspan> (adipose!)</text>
+  <text x="638" y="252" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">Long-term risks:</tspan> T2DM (screen w/ 75g OGTT!) · MetS · OSA</text>
+  <text x="638" y="280" fill="#DC2626" font-size="13.5" font-weight="700">• Unopposed E1 → ENDOMETRIAL HYPERPLASIA &amp; CANCER!</text>
+  <text x="638" y="304" fill="#475569" font-size="12.5">Note: High LH:FSH is classic, NOT required for Rotterdam diagnosis!</text>
+  <rect x="35" y="345" width="550" height="220" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="345" width="550" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="371" width="550" height="14" fill="#0D9488"/>
+  <text x="310.0" y="372" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">NOT DESIRING PREGNANCY (Cycle + Skin!)</text>
+  <text x="58" y="413" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">1st-line (ALL PCOS!):</tspan> <tspan font-weight="700">Weight loss 5–10% + Exercise!</tspan></text>
+  <text x="72" y="436" fill="#475569" font-size="12.5">(Restores spontaneous ovulation in ~50%!)</text>
+  <text x="58" y="466" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Cycles + Hirsutism:</tspan> <tspan font-weight="700">COCPs</tspan> (protects endometrium!)</text>
+  <text x="58" y="496" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Insulin Resistance:</tspan> <tspan font-weight="700">Metformin</tspan> (or Myo-inositol)</text>
+  <text x="58" y="526" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Refractory hirsutism:</tspan> Add Spironolactone + Laser</text>
+  <rect x="615" y="345" width="550" height="220" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="615" y="345" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="615" y="371" width="550" height="14" fill="#2563EB"/>
+  <text x="890.0" y="372" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">DESIRING PREGNANCY (Ovulation Induction!)</text>
+  <text x="638" y="413" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#16A34A">1st-LINE DOC:</tspan> <tspan font-weight="700">LETROZOLE</tspan> (Aromatase inhibitor, 2.5–7.5 mg!)</text>
+  <text x="652" y="436" fill="#475569" font-size="12.5">(Higher live birth + less twins vs. Clomiphene!)</text>
+  <text x="638" y="466" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Alt 1st / 2nd:</tspan> Clomiphene Citrate (± Metformin)</text>
+  <text x="638" y="496" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">2nd-line:</tspan> Low-dose FSH OR <tspan font-weight="700">Lap. Ovarian Drilling</tspan> (4×4×4!)</text>
+  <text x="638" y="526" fill="#DC2626" font-size="13.5" font-weight="700">• 3rd-line: IVF (WATCH OUT FOR OHSS!)</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">CONTRAINDICATED IN PCOS + INFERTILITY: COCPs · Spironolactone · Flutamide · Finasteride · CPA (anti-androgenic / teratogenic!)</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Wait: In adolescents (&lt;8 yr post-menarche), DO NOT rely on USG PCO count alone — multifollicular ovaries are normal!</text>
+</svg>

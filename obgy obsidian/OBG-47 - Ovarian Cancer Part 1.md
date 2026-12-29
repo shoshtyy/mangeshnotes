@@ -263,6 +263,10 @@ Ovarian tumours are a **very high-yield, image-heavy topic**. The exam loves: **
 
 ## 10. Dermoid Cyst (Mature Cystic Teratoma) (pp. 255-256)
 
+![[OBG-47-dermoid-gross.jpg]]
+*Gross specimen of a **mature cystic teratoma (dermoid cyst)** demonstrating **teeth, hair, and sebaceous skin** inside the Rokitansky tubercle. Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Ovarian_teratoma.jpg).*
+
+
 **Features:**
 - **Most common ovarian tumour: in the reproductive age; in pregnancy; most common to undergo torsion.**
 - **Most commonly unilateral; bilateral in 10% of cases.**
@@ -304,6 +308,13 @@ Ovarian tumours are a **very high-yield, image-heavy topic**. The exam loves: **
 
 ## 12. Yolk Sac Tumour (Endodermal Sinus Tumour) (p. 256)
 
+![[OBG-47-schiller-duval.jpg]]
+*Histopathology of ovarian **yolk sac (endodermal sinus) tumor** showing a classic **Schiller-Duval body** (central capillary cuffed by tumor cells inside a glomeruloid space). Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Yolk_sac_tumor_schiller_duval_body.jpg).*
+
+![[OBG-47-ovarian-tumors-markers.svg]]
+*Master **WHO ovarian tumor marker & histology matrix** (`CA-125 · AFP · LDH · Inhibin B · HE4/ROMA`). Verified vector diagram.*
+
+
 **Features:**
 - **Most malignant GCT; worst prognosis; rapidly progressing tumour.**
 - **Acute abdomen ±.**
@@ -313,6 +324,30 @@ Ovarian tumours are a **very high-yield, image-heavy topic**. The exam loves: **
 
 > [!tip] Memorization tip
 > **Yolk sac = AFP + Schiller-Duval body (looks like a glomerulus) + young girl + rapid growth + 100% unilateral.** **Treated with surgery + chemotherapy (BEP: bleomycin, etoposide, cisplatin)** (➕).
+
+> [!note] ➕ Clarifying ROMA (`HE4` + `CA-125`)
+> **ROMA (Risk of Ovarian Malignancy Algorithm)** combines **two serum biomarkers — `CA-125` + `HE4` (Human Epididymis Protein 4)** — with **menopausal status** to better separate benign endometriomas from malignant epithelial ovarian tumors (`HE4` is much less falsely raised in endometriosis than `CA-125`!).
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Ovarian cancer is the `"silent killer"`** — subtle **bloating, early satiety, pelvic fullness, urinary urgency** lasting `> 2–3 wk` in a woman `> 50 yr` merits **TVS + `CA-125`**!
+- **First-step clinic action:** Stratify ANY adnexal mass with **`RMI` (`U × M × CA-125`; `> 200` → refer Gynecologic Oncologist!)** or **`ROMA` (`CA-125 + HE4 + menopausal status`)**. Remember **`CA-125`** is notoriously **nonspecific in premenopausal women** (rises in *endometriosis, fibroids, PID, TB, pregnancy, menses!*).
+- **Red flags & escalation:** **Young girl `< 25–30 yr` with a solid/complex adnexal mass** → **ALWAYS draw Germ Cell markers (`AFP, β-hCG, LDH`)** *before* surgery (**do NOT miss `Yolk Sac Tumor` or `Dysgerminoma`!**). **Acute severe pain + vomiting + adnexal mass = `Ovarian Torsion`** (*Dermoid cyst = m/c benign cause!*) → **urgent laparoscopic detorsion!**
+- **Common bedside mistakes:** **Rupturing a suspicious malignant cyst during laparoscopy** (spills cells → upstages **`IA → IC1`**!) OR doing **CA-125 screening** in low-risk healthy women (NO mortality benefit, causes unnecessary surgeries!).
+- **Differential pearls:** **Dermoid** = hair/teeth/fat (**Rokitansky tubercle**, normal markers!); **Dysgerminoma** = **`↑↑ LDH`**, "fried-egg" cells, **VERY radiosensitive**; **Yolk Sac (`EST`)** = **`↑↑↑ AFP`**, **Schiller-Duval bodies**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  M["Adnexal Mass"] --> A{"Age?"}
+  A -- "<30 yr (Solid/Complex)" --> GC["AFP · β-hCG · LDH\n(Yolk sac / Dysgerminoma!)"]
+  A -- "Postmenopausal" --> EP["CA-125 + HE4 (RMI / ROMA)\n-> Gyn-Onc Referral!"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Functional cysts:** follicular (m/c, ≥ 3 cm), corpus luteal (m/c to rupture), **theca lutein (↑hCG: molar, twins, ovulation induction).**

@@ -127,6 +127,13 @@ High-yield exam points: **Sampson's theory**, **m/c site (ovary → chocolate cy
 
 ## 3. Symptoms and Signs (printed pp. 116-117)
 
+![[OBG-24-endometriosis-blausen.png]]
+*Common anatomical sites of **endometriosis implants** (ovaries, fallopian tubes, uterine serosa, bowel peritoneum). Source: [Blausen / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:Blausen_0349_Endometriosis.png).*
+
+![[OBG-24-endometriosis-adenomyosis.svg]]
+*Side-by-side differential of **Endometriosis vs. Adenomyosis** + pain vs. fertility treatment rule (`NO hormonal suppression if trying to conceive!`). Verified vector diagram.*
+
+
 ### 3.1 Symptoms
 - **m/c: pain (2° dysmenorrhoea > chronic pelvic pain > dyspareunia).**
 - **2nd m/c: infertility.**
@@ -348,6 +355,27 @@ Endometrioma
 > [!tip] 🩺 Clinical tips and tricks
 > - **CA-125 can be raised in endometriosis, PID, fibroids, menses and pregnancy**: do not use it for screening. In a woman with a **complex adnexal mass and high CA-125**, endometriosis is a differential diagnosis against **ovarian cancer.** ➕
 > - **Bowel symptoms that worsen at periods** (painful defecation, rectal bleeding, cyclical constipation/diarrhoea) suggest **bowel endometriosis**; consider **MRI.**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Classic **endometriosis** triad (*progressive dysmenorrhea + deep dyspareunia + infertility*) — on bimanual exam, feel carefully for a **fixed retroverted uterus** and **tender nodularity along the uterosacral ligaments** (best felt on **rectovaginal exam during menses**!).
+- **First-step clinic action:** Tailor Rx strictly to **fertility desire**: **Pain only** → **NSAIDs + continuous COCPs / `Dienogest` (`2 mg/day`)** → GnRH agonist (+ **add-back** to save bone!) / **Elagolix**; **Trying to conceive** → **STOP hormonal suppression** (delays pregnancy without boosting live birth!) → COH+IUI / surgical excision / **IVF**!
+- **Red flags & escalation:** **Large endometrioma (`≥ 4 cm`)** with worsening pain, rapid growth, or solid mural nodules in an older woman → rule out **malignant transformation (`Clear Cell` or `Endometrioid` ovarian carcinoma!)**!
+- **Common bedside mistakes:** Aggressively stripping **bilateral recurrent endometriomas** before IVF (**destroys healthy ovarian reserve / drops AMH sharply!** — counsel egg freezing or go straight to IVF in repeat cases!), OR assuming **minimal pain = mild disease** (stage **does NOT** match pain!).
+- **Differential pearls:** **TVS `"ground-glass"` homogeneous low-echo cyst** = **endometrioma (chocolate cyst)**; **CA-125** is mildly elevated (`35–150`) — **never use CA-125 alone** to diagnose endometriosis!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  E["Endometriosis (Lap. Gold Std)"] --> G{"Primary Goal?"}
+  G -- "Pain Only" --> P["NSAIDs -> COCP / Dienogest\n-> GnRH Agonist (+ add-back)"]
+  G -- "Infertility" --> F["NO Hormonal Suppression!\nCOH+IUI / Excision / IVF"]
+```
 
 ---
 

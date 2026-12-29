@@ -261,6 +261,10 @@ PPH → Necrosis of pituitary gland
 
 ## 6. Work-up of a Case of 2° Amenorrhoea (algorithm reproduced; printed p. 112)
 
+![[OBG-22-secondary-amenorrhoea.svg]]
+*Classic **5-step secondary amenorrhoea workup** (`β-hCG → TSH/PRL → P challenge → E+P challenge → FSH/LH`), prolactinoma & Sheehan syndrome summary. Verified vector diagram.*
+
+
 ```
 Measure FSH and Estrogen
 ├─ FSH ↑ (>25 IU), Estrogen ↓  → Hypergonadotropic hypogonadism → POI
@@ -314,6 +318,29 @@ Measure FSH and Estrogen
 > [!tip] 🩺 Clinical tips and tricks
 > - **Sheehan vs apoplexy:** Sheehan (**slow**, necrosis of a normal gland: failure of lactation/amenorrhoea); **apoplexy (sudden, in a gland that has an adenoma: severe headache, visual loss, collapse).**
 > - **Emergency:** IV hydrocortisone, fluids, glucose, and **urgent MRI**; neurosurgical decompression if visual loss. ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **FIRST TEST = URINE `β-hCG`!** Never give a **progestin challenge (`MPA 10 mg × 5–10 d`)** before ruling out pregnancy — it's the #1 real-world cause of **secondary amenorrhoea**!
+- **First-step clinic action:** Walk cleanly through the **5-step sequence**: **`β-hCG`** → **`TSH + Prolactin`** → **Progestin challenge** (bleed = **PCOS/anovulation**!) → if no bleed, **E+P challenge** (no bleed = **Asherman/TB/stenosis**!) → if bleed on E+P, check **`FSH/LH`** (`↑↑` = **POI**, `↓/N` = **hypothalamic/pituitary → MRI!**).
+- **Red flags & escalation:** **Prolactin `> 100–200 ng/mL`** + headache or **bitemporal hemianopia** → **MRI pituitary** (**prolactinoma** — **1st-line = `Cabergoline`, NOT surgery!**). In **acute pituitary apoplexy** (sudden thunderclap headache + diplopia + shock) → **IV hydrocortisone STAT + neurosurgery**!
+- **Common bedside mistakes:** Starting **levothyroxine BEFORE hydrocortisone** in **Sheehan syndrome / panhypopituitarism** (speeds cortisol clearance → triggers fatal **acute adrenal crisis**!), OR panicking at mildly elevated prolactin (`30–60 ng/mL`) without checking **meds (metoclopramide, risperidone!), hypothyroidism, and chest-wall trauma**!
+- **Differential pearls:** **Microprolactinoma (`< 1 cm`)** vs. **Macroprolactinoma (`≥ 1 cm`)** — watch for the **"hook effect"** (falsely low PRL lab in giant tumor → order **1:100 diluted PRL**!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  S["2° Amenorrhoea"] --> H["1. β-hCG (R/O Preg!)"] --> T["2. TSH + Prolactin"] --> P["3. Progestin Challenge"]
+  P -- "Bleed +" --> O["PCOS / Anovulation"]
+  P -- "No Bleed" --> EP["4. E+P Challenge"]
+  EP -- "No Bleed" --> A["Asherman / TB"]
+  EP -- "Bleed +" --> F["5. FSH/LH (POI vs Pit/Hypo)"]
+```
 
 ---
 

@@ -167,6 +167,10 @@ What happens in each organ:
 
 ## 6. Management (p. 179)
 
+![[OBG-34-pid-cdc-regimens.svg]]
+*CDC **PID diagnostic criteria**, outpatient 3-drug vs. inpatient IV regimens (`Ceftriaxone 500 mg + Doxy + Metro`), **Fitz-Hugh-Curtis** & *Actinomyces*. Verified vector diagram.*
+
+
 ### 6.1 Treatment: outpatient (OPD) basis
 **Broad-spectrum antibiotics:**
 - **Inj. Ceftriaxone 250 mg IM single dose**
@@ -227,6 +231,27 @@ What happens in each organ:
 
 > [!tip] Memorization tip
 > **Patient = Yellow Kit 6 (cefixime + metronidazole + doxycycline).** **Partner = Grey Kit 1 (cefixime + azithromycin).** **UPT must be negative first** (rule out ectopic pregnancy).
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Keep a LOW threshold to treat PID!** Any sexually active young woman with lower abdominal pain + **cervical motion tenderness (`chandelier sign`), uterine tenderness, OR adnexal tenderness** — **treat empirically right away** to save her fallopian tubes from silent scarring!
+- **First-step clinic action:** Always run **UPT (`β-hCG`) first** (rule out **ectopic pregnancy!**). Outpatient mild–mod PID (**CDC 2021 3-drug!**): **`Ceftriaxone 500 mg IM × 1` + `Doxycycline 100 mg PO BD × 14 d` + `Metronidazole 500 mg PO BD × 14 d`** (**modern guidelines add metronidazole routinely** for anaerobic coverage!).
+- **Red flags & escalation:** **Fever `> 38.3°C`, vomiting/unable to keep PO down, pregnancy, tubo-ovarian abscess (`TOA`), immunodeficiency, or NO improvement after `72 hr` of oral Rx** → **admit for IV antibiotics!** Ruptured TOA = **surgical sepsis emergency**!
+- **Common bedside mistakes:** **Removing an existing IUD immediately** on diagnosing PID (**NO — leave it in and treat with antibiotics**, remove only if **no clinical improvement in `48–72 hr`!**), OR forgetting to **treat male sexual partners (past `60 days`)**!
+- **Differential pearls:** **RUQ pleuritic pain in a young woman with PID + normal LFTs** = **Fitz-Hugh-Curtis perihepatitis** (`"violin-string"` adhesions on liver capsule!). **IUD + sulfur granules** = ***Actinomyces israelii***!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  P["CMT / Uterine / Adnexal Tend."] --> H["1. Urine β-hCG (R/O Ectopic!)"] --> S{"Severe / Preg / TOA / Fail 72h?"}
+  S -- "NO (Outpt)" --> O["Ceftriaxone 500 IM +\nDoxy + Metro x 14d!"]
+  S -- "YES (Inpt)" --> I["IV Ceftriaxone + Doxy + Metro\n(or Clinda + Genta)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **PID = infection of the upper genital tract (endometritis, salpingitis, oophoritis); may spread to peritoneum/perihepatitis;** **polymicrobial; ascending infection with sperm (STD); age 15-35.**

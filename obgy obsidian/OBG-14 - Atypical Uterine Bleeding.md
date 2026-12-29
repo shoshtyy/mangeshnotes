@@ -47,6 +47,10 @@ source: Marrow OBG Ed8, Vol 1, pp. 68-75
 
 ## 1. Definition and Etiology
 
+![[OBG-14-aub-palm-coein.svg]]
+***PALM-COEIN** structural vs. non-structural classification of AUB, endometrial biopsy indications, and chronic HMB treatment ladder (`LNG-IUS` 1st line!). Verified vector diagram.*
+
+
 **AUB = any bleeding that deviates from the normal characteristics of the menstrual cycle** (the right edge of the first line on p. 68 is cut off; the sense is clear).
 
 ### 1.1 PALM-COEIN (flowchart reproduced)
@@ -440,6 +444,27 @@ USG: TVS → Endometrial thickness
 > - **Fluid overload with hysteroscopic procedures:** the distension fluid (glycine, sorbitol, saline) can be absorbed → **hyponatraemia (TURP-like syndrome).** 2nd-generation devices are "blind" (no fluid) so avoid it.
 > - Other 2nd-generation devices: **NovaSure (bipolar radiofrequency), microwave ablation (not in the book).**
 > - **Pre-ablation:** always get an **endometrial biopsy** first to exclude cancer or hyperplasia.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Run the **AUB checklist in exact order** for every bleeding woman: **1) Is she pregnant? (`β-hCG`)**, **2) Is she unstable? (`pulse/BP/Hb`)**, **3) Speculum** (rule out cervical cancer/polyp/vaginal tear!), **4) PALM-COEIN workup**!
+- **First-step clinic action:** Order **endometrial biopsy (Pipelle)** for **ALL women `≥ 45 yr`** with AUB (and `< 45 yr` with **obesity, PCOS, unopposed estrogen, tamoxifen, or failed medical therapy**)! In **adolescents with heavy first periods**, always check **PT/aPTT + vWD panel** (`~20%` have an underlying bleeding disorder!).
+- **Red flags & escalation:** **Acute soaked-pad hemorrhage with `Hb < 7 g/dL` or orthostasis** → admit, start **2 IV lines + cross-match + IV tranexamic acid (`1 g`) + high-dose IV conjugated estrogen (`25 mg q4–6h`) or multi-dose COCP taper**; **intracavitary Foley tamponade** if refractory while prepping OT!
+- **Common bedside mistakes:** Placing an **`LNG-IUS (Mirena)`** in a patient who **actively wants pregnancy next month**, OR jumping straight to **hysterectomy** for chronic AUB without trying **LNG-IUS** first (~90% bleed reduction!) or ruling out **Malignancy** via biopsy!
+- **Differential pearls:** **Regular heavy cycles** → think **PALM (fibroid, adenomyosis)** or **C/E**; **Unpredictable irregular cycles** → think **`AUB-O` (PCOS / perimenopause / thyroid)**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  A["AUB Presentation"] --> P["1. Urine β-hCG + Vitals + Speculum"] --> E{"Age >=45 or Risk?"}
+  E -- "YES" --> BX["Endometrial Biopsy (Pipelle!)"]
+  E -- "NO" --> T["TVS -> PALM-COEIN ->\nLNG-IUS (1st line HMB!)"]
+```
 
 ---
 

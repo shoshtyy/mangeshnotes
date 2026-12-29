@@ -144,6 +144,10 @@ The figure shows the **uterovesical fold**, a **normal placenta**, then the thre
 
 ## 4. Uterine Inversion (pp. 535-538)
 
+![[OBG-104-3rd-stage-complications.svg]]
+*3rd-stage emergencies compared: **Retained Placenta (`>30m`, MRP)**, **Uterine Inversion (Johnson's maneuver!)**, and **Amniotic Fluid Embolism** triad. Verified vector diagram.*
+
+
 - **Definition:** **prolapse of the fundus of the uterus into the uterine cavity** (the uterus turns inside out, so the fundus comes down through the cervix).
 
 ### 4.1 Uterine inversion versus uterine prolapse (figure, p. 535)
@@ -330,6 +334,22 @@ embolism ("pathognomonic")
 - **Shock out of proportion to blood loss immediately after delivery = inversion.** **Replace at once (Johnson), do not remove the placenta first, stop oxytocin until replaced.**
 - **Sudden breathlessness + hypotension at or just after delivery with a normal uterus = AFE.** Supportive ICU care; treat DIC early.
 - **The commonest cause of postpartum collapse is PPH.**
+- **What you actually see / ask on rounds:** **Postpartum collapse in 3 seconds**: touch the abdomen FIRST — **no fundus / dimpled cup** + mass bulging at introitus + **shock out of proportion to bleeding** = **acute uterine inversion**; **sudden dyspnea + cyanosis + hypotension + instant DIC** during/just after labor = **amniotic fluid embolism (AFE)**!
+- **First-step labor-ward action:** In **uterine inversion**: **Call HELP + STOP oxytocin immediately** → **do NOT remove the placenta first** if still attached (bleeds furiously!) → attempt **immediate manual repositioning (`Johnson's maneuver` — palm pushes fundus *upward along axis of vagina toward umbilicus*!)** ± uterine relaxants (**terbutaline/NTG/halothane**); once replaced, keep fist inside + **START oxytocin**!
+- **Red flags & escalation:** **AFE** has NO specific bedside test (clinical diagnosis of exclusion!) → **immediate ACLS/CPR, intubation, left uterine displacement (if undelivered), `1:1:1` massive transfusion protocol, and ICU admission**!
+- **Common bedside mistakes:** Pulling forcefully on an **adherent placenta** during inversion (converts partial to complete inversion + massive shock!), OR giving **oxytocin BEFORE reducing an inverted uterus** (clamps the cervical ring tight around the fundus, trapping it!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  C["Postpartum Collapse"] --> F{"Fundus?"}
+  F -- "Absent / Dimpled" --> INV["Uterine Inversion\n-> STOP Oxy + Johnsons!"]
+  F -- "Hard + Dyspnea + DIC" --> AFE["AFE (Exclusion)\n-> ICU / CPR / 1:1:1 Blood"]
+  F -- "Soft + High" --> AT["Atony / Retained Placenta\n-> Uterotonics / MRP"]
+```
 
 ---
 

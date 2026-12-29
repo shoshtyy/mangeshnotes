@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Aneuploidy Screening &amp; Invasive Testing — Master Grid</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Combined 1st-Tri · Quad Test Arrows (Down vs. Edwards vs. NTD) · NIPT · CVS / Amnio (OBG-63)</text>
+
+  <!-- Table Header -->
+  <rect x="35" y="100" width="1130" height="48" rx="10" fill="#1E293B"/>
+  <text x="175" y="130" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">CONDITION</text>
+  <text x="345" y="130" text-anchor="middle" fill="#FBBF24" font-size="14.5" font-weight="700">NT (11–13+6)</text>
+  <text x="480" y="130" text-anchor="middle" fill="#38BDF8" font-size="14.5" font-weight="700">PAPP-A</text>
+  <text x="615" y="130" text-anchor="middle" fill="#FB7185" font-size="14.5" font-weight="700">β-hCG</text>
+  <text x="760" y="130" text-anchor="middle" fill="#4ADE80" font-size="14.5" font-weight="700">MSAFP</text>
+  <text x="905" y="130" text-anchor="middle" fill="#C084FC" font-size="14.5" font-weight="700">uE3 (Estriol)</text>
+  <text x="1065" y="130" text-anchor="middle" fill="#FB923C" font-size="14.5" font-weight="700">INHIBIN-A</text>
+
+  <!-- Down T21 -->
+  <rect x="35" y="154" width="1130" height="58" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="55" y="180" fill="#1D4ED8" font-size="15" font-weight="700">Down Syndrome (T21)</text>
+  <text x="55" y="200" fill="#64748B" font-size="12">Mnemonic: "HI!" (hCG + Inhibin ↑)</text>
+  <text x="345" y="190" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↑↑</text>
+  <text x="480" y="190" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="615" y="190" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↑↑</text>
+  <text x="760" y="190" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="905" y="190" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="1065" y="190" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↑↑</text>
+
+  <!-- Edwards T18 -->
+  <rect x="35" y="212" width="1130" height="58" fill="#F1F5F9" stroke="#E2E8F0"/>
+  <text x="55" y="238" fill="#0F766E" font-size="15" font-weight="700">Edwards Syndrome (T18)</text>
+  <text x="55" y="258" fill="#64748B" font-size="12">EVERYTHING is LOW!</text>
+  <text x="345" y="248" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↑</text>
+  <text x="480" y="248" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓↓</text>
+  <text x="615" y="248" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓↓</text>
+  <text x="760" y="248" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="905" y="248" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="1065" y="248" text-anchor="middle" fill="#64748B" font-size="16" font-weight="700">N / ↓</text>
+
+  <!-- Patau T13 -->
+  <rect x="35" y="270" width="1130" height="54" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="55" y="303" fill="#6D28D9" font-size="15" font-weight="700">Patau Syndrome (T13)</text>
+  <text x="345" y="303" text-anchor="middle" fill="#DC2626" font-size="20" font-weight="700">↑</text>
+  <text x="480" y="303" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓↓</text>
+  <text x="615" y="303" text-anchor="middle" fill="#2563EB" font-size="20" font-weight="700">↓</text>
+  <text x="760" y="303" text-anchor="middle" fill="#64748B" font-size="15">N</text>
+  <text x="905" y="303" text-anchor="middle" fill="#64748B" font-size="15">N / ↓</text>
+  <text x="1065" y="303" text-anchor="middle" fill="#64748B" font-size="15">N</text>
+
+  <!-- NTD -->
+  <rect x="35" y="324" width="1130" height="54" fill="#F1F5F9" stroke="#E2E8F0"/>
+  <text x="55" y="357" fill="#B91C1C" font-size="15" font-weight="700">Open NTD / Gastroschisis</text>
+  <text x="345" y="357" text-anchor="middle" fill="#64748B" font-size="15">N</text>
+  <text x="480" y="357" text-anchor="middle" fill="#64748B" font-size="15">N</text>
+  <text x="615" y="357" text-anchor="middle" fill="#64748B" font-size="15">N</text>
+  <text x="760" y="357" text-anchor="middle" fill="#DC2626" font-size="18" font-weight="700">↑↑ (&gt;2.5 MoM)</text>
+  <text x="905" y="357" text-anchor="middle" fill="#64748B" font-size="15">N</text>
+  <text x="1065" y="357" text-anchor="middle" fill="#64748B" font-size="15">N</text>
+
+  <!-- Detection Rates Card -->
+  <rect x="35" y="400" width="555" height="145" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="58" y="430" fill="#1E40AF" font-size="15.5" font-weight="700">SCREENING TEST ACCURACY (Down Syndrome)</text>
+  <text x="58" y="458" fill="#1E3A8A" font-size="14">• <tspan font-weight="700">NIPT (cfDNA, ≥ 10 wk):</tspan> <tspan font-weight="700">&gt; 99%</tspan> sensitive (NOT diagnostic!)</text>
+  <text x="58" y="483" fill="#1E3A8A" font-size="14">• <tspan font-weight="700">1st-Tri Combined (11–13+6 wk):</tspan> ~85–90% (NT+PAPP-A+β-hCG)</text>
+  <text x="58" y="508" fill="#1E3A8A" font-size="14">• <tspan font-weight="700">Quadruple (15–20 wk):</tspan> ~80% (Triple ~70%)</text>
+  <text x="58" y="532" fill="#1E40AF" font-size="13" font-weight="700">Abnormal NT = ≥ 3.0 mm (or &gt;95th centile) · Also check Nasal Bone!</text>
+
+  <!-- Invasive Diagnostic Card -->
+  <rect x="615" y="400" width="550" height="145" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="638" y="430" fill="#991B1B" font-size="15.5" font-weight="700">CONFIRMATORY / DIAGNOSTIC TESTS (Karyotype / CMA)</text>
+  <text x="638" y="458" fill="#7F1D1D" font-size="14">• <tspan font-weight="700">CVS:</tspan> <tspan font-weight="700">10–13 wk</tspan> (EARLIEST! Limb defect if &lt;10 wk! No AFP)</text>
+  <text x="638" y="483" fill="#7F1D1D" font-size="14">• <tspan font-weight="700">Amniocentesis:</tspan> <tspan font-weight="700">15–20 wk</tspan> (Loss ~0.1–0.3% · Checks AChE/AFP!)</text>
+  <text x="638" y="508" fill="#7F1D1D" font-size="14">• <tspan font-weight="700">Cordocentesis (PUBS):</tspan> <tspan font-weight="700">≥ 18 wk</tspan> (Fetal blood / anemia / IUT)</text>
+  <text x="638" y="532" fill="#991B1B" font-size="13" font-weight="700">Always give Anti-D if mother is Rh-negative &amp; unsensitized!</text>
+
+  <!-- Bottom Strip -->
+  <rect x="35" y="568" width="1130" height="76" rx="12" fill="#0F172A"/>
+  <text x="600" y="598" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">GOLDEN RULE: ALWAYS Confirm a Positive NIPT or Screen with CVS / Amniocentesis BEFORE Terminating!</text>
+  <text x="600" y="626" text-anchor="middle" fill="#E2E8F0" font-size="13.5">Soft markers of Down on TIFFA (18–22 wk): Thickened nuchal fold (≥6 mm) · Absent/hypoplastic nasal bone · Echogenic bowel · Short femur/humerus · Pyelectasis</text>
+</svg>

@@ -158,6 +158,10 @@ The book's mnemonic: **"Family has old aunt."** The list:
 
 ## 6. Staging (p. 225-226)
 
+![[OBG-42-endometrial-hyperplasia-cancer.svg]]
+***FIGO 2023 Endometrial Cancer** staging update with **4 molecular subgroups (`POLEmut · MMRd · NSMP · p53abn`)** + PMB `ET > 4 mm` rule. Verified vector diagram.*
+
+
 ### 6.1 FIGO 2009
 
 | **Stage** | **Feature** |
@@ -260,6 +264,27 @@ The book's mnemonic: **"Family has old aunt."** The list:
 > **PMB: "≤ 4 mm = reassure/treat; > 4 mm = biopsy".** **In India, the commonest cause of PMB is cancer of the cervix** (screening and clinical examination matter: see [[OBG-46 - Cancer Cervix]]). **Persistent bleeding despite a thin lining = suspect Type II cancer (they arise in thin, atrophic endometrium)**, so go to FC + hysteroscopy.
 
 🩺 **Clinical importance:** every PMB needs **TVS first**, not a Pap smear. **The thin-lining-bleeding paradox** is a favourite exam point: a thin ET doesn't fully rule out Type II (serous) cancer.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **ANY postmenopausal bleeding (`PMB` — even a single streak of pink!) = Endometrial Cancer until proven otherwise!** Do **NOT** reassure on a clinical exam alone — **book TVS immediately** (`ET ≤ 4 mm` = ~99% NPV; **`ET > 4 mm` OR persistent/recurrent bleeding = MANDATORY biopsy!**).
+- **First-step clinic action:** Remember **Endometrial Cancer is staged `SURGICALLY` (`FIGO 2023`!)**: **Total Hysterectomy + BSO + Sentinel LN biopsy (or pelvic/para-aortic LND)** + **peritoneal washings** + **molecular profiling (`POLE`, `MMR`, `p53`!)**.
+- **Red flags & escalation:** **Young woman `< 50 yr` with endometrial cancer + family history of colon/ovarian cancer** → **Lynch Syndrome (`HNPCC` — `MMR` defect!)**! Order **universal `MMR/IHC` testing** on every endometrial cancer specimen!
+- **Common bedside mistakes:** Forgetting **`FIGO 2023` molecular upstaging/downstaging**: **`POLEmut` = BEST prognosis** (downstages early disease!), **`p53abn` = WORST prognosis** (upstages even non-aggressive-looking tumors to **`IICm`**!), **`MMRd` = eligible for immunotherapy**!
+- **Differential pearls:** **Type I (`80%` — Endometrioid)**: obese/DM/HTN/PCOS, **PTEN**, estrogen-driven, **good prognosis**; **Type II (`20%` — Serous/Clear cell)**: thin older women, **atrophic lining (`ET may be ≤ 4 mm`!)**, **`p53` mutant**, **poor prognosis**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  PMB["PMB (ANY Bleed!)"] --> TVS["TVS First"] --> E{"ET > 4 mm or Recur?"}
+  E -- "NO" --> R["Reassure"]
+  E -- "YES" --> BX["Endometrial Biopsy ->\nFIGO 2023 + POLE/MMR/p53!"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Hyperoestrogenic state; risk: obesity (most common), PCOS, early menarche/late menopause, nulliparity, DM, HTN, tamoxifen (2nd), oestrogen-only HRT, granulosa cell tumour, atypical hyperplasia, familial syndromes.** **Protective: multiparity, pregnancy, OCP.**

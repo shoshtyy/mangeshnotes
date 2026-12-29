@@ -101,6 +101,10 @@ Male factors cause **about half** of infertility, and this chapter holds **three
 
 ## 3. Semen Analysis (p. 196)
 
+![[OBG-38-male-infertility-who2021.svg]]
+***WHO 2021 (6th ed.)** semen analysis cutoffs (`1.4 mL · 16M/mL · 39M total · 42%/30% motility · 4% morph.`), azoospermia split & IUI/IVF/ICSI matchmaker. Verified vector diagram.*
+
+
 **Collection and handling:**
 - **After 3 days of abstinence (2-7 days).**
   - **< 2 days: false low sperm concentration.**
@@ -343,6 +347,27 @@ Male factors cause **about half** of infertility, and this chapter holds **three
 
 > [!tip] Memorization tip
 > **"Eosin stains the Dead"** (dead cells have leaky membranes, so dye enters). **HOST tests tail-membrane integrity: swelling = alive.** Both are used when **asthenospermia is severe** and one needs to choose a **live (but immotile) sperm for ICSI**. **Endtz test (peroxidase) = pus cells (WBCs), indicating infection.**
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** When a couple hands you an abnormal **semen analysis**, **CHECK 3 THINGS FIRST**: **1) Exact abstinence (`2–7 days`!)**, **2) Complete collection (no spilled 1st drop — richest in sperm!)**, **3) Recent fever/illness in the last `3 months`** (a single flu wipes out sperm for **`~74 days`** — always **repeat in 2–3 mo** before labelling male infertility!).
+- **First-step clinic action:** Use **WHO 2021 (`6th ed.`) cutoffs**: **Vol `≥ 1.4 mL` · Conc. `≥ 16M/mL` · Total `≥ 39M` · Total motility `≥ 42%` · Prog. `≥ 30%` · Morphology `≥ 4%`**! If **zero sperm (`azoospermia`)**, confirm on **centrifuged pellet**, then check **`testicular size + FSH + LH + T` (+ `fructose` if low volume/acidic pH!)**.
+- **Red flags & escalation:** **Severe oligospermia (`< 5M/mL`) or non-obstructive azoospermia** → order **Karyotype (`Klinefelter 47,XXY!`) + Y-chromosome microdeletion (`AZFa/b/c`)**! **Absence of vas deferens (`CBAVD`)** → test **BOTH partners for `CFTR` (Cystic Fibrosis!)** before ICSI!
+- **Common bedside mistakes:** Giving **exogenous testosterone injections** to boost "low sperm" (**CAUSES azoospermia via negative feedback shutting down FSH/LH!**), OR repairing **subclinical varicoceles** seen only on Doppler (repair **ONLY palpable varicoceles** with abnormal semen!).
+- **Differential pearls:** **Normal FSH + normal testes = Obstructive (`PESA/TESA + ICSI`!)**; **↑↑ FSH + small soft testes = Non-obstructive (`micro-TESE + ICSI`!)**; **Low volume/absent ejaculate → check post-ejaculate urine for retrograde ejaculation!**
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  SA["Azoospermia (centrifuged)"] --> F{"Testis Size & FSH?"}
+  F -- "Normal" --> OB["Obstructive (CBAVD/Vasect.)\n-> PESA/TESA + ICSI"]
+  F -- "Small + ↑↑ FSH" --> NO["Non-Obstructive (Klinefelter)\n-> micro-TESE + ICSI"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Infertility = no conception after 1 year** (6 months if female ≥ 35; 3 months > 45 as printed). **Primary = never conceived; secondary = conceived before.**

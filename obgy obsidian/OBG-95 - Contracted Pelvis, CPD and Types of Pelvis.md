@@ -118,6 +118,10 @@ source: Marrow OBG Ed8, Vol 2, pp. 488-489
 
 ## 4. Types of Normal Pelvis: Caldwell-Moloy Classification
 
+![[OBG-94-pelvis-caldwell-moloy.svg]]
+*Caldwell-Moloy pelvic shape comparison + contracted inlet thresholds (`Obstetric conjugate < 10 cm`, `Interspinous < 9 cm`). Verified vector diagram.*
+
+
 | | **Gynaecoid (m/c)** | **Android** | **Anthropoid** | **Platypelloid (least common)** |
 |---|---|---|---|---|
 | **Type of pelvis** | **Female** | **Male** | **Ape-like** | **Bowl-shaped** |
@@ -142,6 +146,27 @@ source: Marrow OBG Ed8, Vol 2, pp. 488-489
 > - **Android pelvis → expect trouble in the mid-pelvis and at the outlet** (deep transverse arrest, rotation failure). That is where the **ischial spines** matter ([[OBG-94 - Maternal Pelvis]]).
 > - **Most women have a "mixed" pelvis**; pure types are uncommon, but exam questions use the pure shapes.
 > - **Sub-pubic angle: obtuse = female/gynaecoid; acute = male/android.**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Suspect **CPD (Cephalopelvic Disproportion)** in a **primigravida with a floating / unengaged head (`4/5–5/5` above brim) at `38–40 wk`** — perform the **Müller-Munro Kerr maneuver** (one hand pushes head downward into inlet, internal fingers feel if parietal eminence overlaps symphysis pubis!).
+- **First-step labor-ward action:** **CPD is relative (head vs. pelvis!)**: **grossly contracted pelvis** (`OC < 9.5 cm` / severe android / kyphoscoliosis / prior obstructed labor) → **elective LSCS**; **borderline/mild** → **carefully monitored Trial of Labor (TOL)** with **partograph + continuous CTG** (ready for CS within 30 min!).
+- **Red flags & escalation:** **Never push oxytocin hard in suspected CPD** — worsening **caput (`+++`), severe moulding (`+++`, irreducible overlapping bones!), hematuria, Bandl's ring, or maternal exhaustion** signals **obstructed labor** (rupture imminent!) → **abort TOL → immediate LSCS!**
+- **Common bedside mistakes:** Diagnosing **"android pelvis" on X-ray alone** (CT/X-ray pelvimetry is poorly predictive and NOT routinely indicated!) — the **true best pelvimeter is the fetal head during active labor!**
+- **Differential pearls:** **Caldwell-Moloy shapes**: **Gynecoid** (round, m/c `50%`, **best**), **Anthropoid** (long AP oval, **OP persistent / face-to-pubis!**), **Android** (heart-shaped/funnel, **deep transverse arrest!**), **Platypelloid** (flat transverse kidney, **head enters transverse, minimal descent**).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  CP["Suspect CPD (High head @ term)"] --> T{"Severe Contracted Pelvis?\n(OC <9.5 / Android)"} 
+  T -- "YES" --> CS["Elective LSCS"]
+  T -- "Borderline" --> TL["Trial of Labor (TOL)\nClose CTG + Partograph!"]
+```
 
 ---
 

@@ -127,6 +127,10 @@ The fluid comes from **different sources at different times**: *this decides whi
 
 ## 6. Polyhydramnios vs Oligohydramnios (The Master Table)
 
+![[OBG-56-amniotic-fluid-afi.svg]]
+*Oligohydramnios (`AFI < 5 / SDP < 2`) vs. Normal vs. Polyhydramnios (`AFI > 24–25 / SDP ≥ 8`) — causes, Potter sequence, complications, delivery timing & fluid colors. Verified vector diagram.*
+
+
 *Book: pp. 297-298*
 
 | | **Polyhydramnios** | **Oligohydramnios** |
@@ -328,6 +332,27 @@ The fluid comes from **different sources at different times**: *this decides whi
 > **Memorization tip:** *"Keyhole = Kidney outflow block (PUV) → Oligo; Double bubble = Duodenum → Poly + Down."*
 
 **➕ Beyond the book:** PUV occurs only in **male** fetuses; it may cause **hydronephrosis, bladder wall thickening, and later renal failure**; an early finding may be **megacystis** in the first trimester. Duodenal atresia is **linked with trisomy 21 in ~25-30%** of cases ➕ ([[OBG-63 - Aneuploidy Screening]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** SFH lagging **`≥ 3–4 cm`** behind dates with easily palpable fetal parts → suspect **oligohydramnios**; tense, shiny abdomen where fetal parts are hard to feel and heart sounds are muffled → suspect **polyhydramnios** (especially if maternal dyspnea or leg edema develops).
+- **First-step clinic action:** Quantify with ultrasound using **SDP (`single deepest pocket`)** — preferred over AFI in **twins** and **mild oligohydramnios** because AFI over-diagnoses oligohydramnios (`AFI < 5 cm`, `SDP < 2 cm`) and drives unnecessary early inductions; always rule out **PPROM** by sterile speculum exam first!
+- **Red flags & escalation:** Severe polyhydramnios (`SDP ≥ 8–12 cm`) with sudden maternal dyspnea → admit for evaluation of **GDM, fetal GI atresia (double-bubble/TEF), hydrops, or twin TTTS**; if labor occurs, **avoid sudden uncontrolled ARM** (risk of **cord prolapse** and **placental abruption** from rapid decompression!).
+- **Common bedside mistakes:** Using **indomethacin** beyond **`32 wk`** for symptomatic polyhydramnios (causes premature closure of **ductus arteriosus** and oliguria!) or attributing isolated oligohydramnios solely to "poor maternal water intake" without checking **BP, Doppler, PPROM, and fetal kidneys**.
+- **Differential pearls:** **Green meconium** = fetal distress/post-term; **Golden yellow** = Rh isoimmunization; **Dark brown/tobacco juice** = old IUD; **Saffron** = post-maturity; **Port-wine/red** = placental abruption.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  AF["Measure Fluid (USG)"] --> L["Oligohydramnios\nAFI < 5 / SDP < 2\n(PPROM · Renal · FGR)"]
+  AF --> N["Normal\nAFI 5-24 / SDP 2-8"]
+  AF --> H["Polyhydramnios\nAFI > 24 / SDP >= 8\n(GDM · EA/TEF · Idiopathic)"]
+```
 
 ---
 

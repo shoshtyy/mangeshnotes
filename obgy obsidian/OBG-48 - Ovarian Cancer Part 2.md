@@ -38,6 +38,10 @@ This chapter completes the ovary. Expect: **granulosa cell tumour (oestrogen, in
 
 ## 1. Sex Cord-Stromal Tumours (p. 257)
 
+![[OBG-48-granulosa-call-exner.jpg]]
+*Teaching micrograph of **granulosa cell tumor** showing a rosette-like **Call-Exner body** (top left) and longitudinally grooved **"coffee-bean" nuclei** (top right & inset). Credit: Dr Roshan Nasimudeen, Calicut Medical College — [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Granulosa_cell_tumor_ovary.jpg).*
+
+
 | **Group** | **Tumours** |
 |---|---|
 | **Sex cord tumours: oestrogen-producing (feminising)** | **Granulosa cell tumour** |
@@ -93,6 +97,10 @@ This chapter completes the ovary. Expect: **granulosa cell tumour (oestrogen, in
 > **Meigs = "benign solid ovarian tumour (fibroma) + ascites + right pleural effusion that disappear after removal".** **Pseudo-Meigs = same picture with a different tumour/condition.** *Note: CA-125 can be high in Meigs, so a "raised CA-125 + ascites + pelvic mass" can mimic ovarian cancer.* ➕ The effusion is usually **right-sided**.
 
 ## 2. Metastatic Tumours of the Ovary (p. 258)
+
+![[OBG-48-krukenberg-tumor.jpg]]
+***Krukenberg tumor** (metastatic signet-ring cell carcinoma to ovary — m/c primary = **stomach**): gross bosselated surface, firm solid cut surface, and H&E showing mucin-filled **signet-ring cells**. Source: [Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:Gross_pathology_and_histopathology_of_signet_ring_cell_carcinoma_metastasis_to_the_ovary.jpg).*
+
 - **Primary sites: stomach (most common), GIT, breast carcinoma.**
 - **Spread: retrograde lymphatics / transcoelomic spread -> ovary.**
 
@@ -183,6 +191,27 @@ This chapter completes the ovary. Expect: **granulosa cell tumour (oestrogen, in
 ➕ **Beyond the book:** **maintenance therapy** with **PARP inhibitors (olaparib) in BRCA-mutated cancers** and **bevacizumab** have changed practice; **neoadjuvant chemotherapy followed by interval debulking** is used when the disease is too extensive for primary surgery. **CA-125** is followed to monitor response.
 
 🩺 **Clinical importance:** the **principle is: stage surgically, remove everything visible, and give platinum-based chemotherapy.** **Optimal debulking (no residual > 1 cm, ideally none)** is the strongest **prognostic factor** in advanced disease.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Postmenopausal woman presenting with `PMB` + adnexal mass + thick endometrium** → think **estrogen-secreting `Granulosa Cell Tumor` (`↑ Inhibin B`, `Call-Exner bodies`, coffee-bean nuclei!)**! Always do an **endometrial biopsy** alongside removing the ovary (**high rate of concurrent endometrial hyperplasia / cancer!**).
+- **First-step clinic action:** Remember **Ovarian Cancer is staged `SURGICALLY`** (full midline laparotomy: **peritoneal washings + TAH-BSO + omentectomy + pelvic/para-aortic LNs + peritoneal biopsies**). **Standard epithelial chemo = `Carboplatin + Paclitaxel`** (vs. **Germ Cell Tumor = `BEP`!**).
+- **Red flags & escalation:** **Bilateral solid smooth ovarian masses + GI symptoms/weight loss** → rule out **`Krukenberg tumor`** (**signet-ring cells, m/c primary = `STOMACH`**!) — order **upper GI endoscopy + colonoscopy** *before* assuming primary ovarian cancer!
+- **Common bedside mistakes:** Operating aggressively on **`Meigs syndrome`** (*ovarian fibroma + ascites + right pleural effusion!*) thinking it's incurable Stage IV cancer — **removing the benign fibroma cures BOTH ascites and pleural effusion completely!**
+- **Differential pearls:** **Virilizing ovarian mass (`T > 150–200 ng/dL`)** = **`Sertoli-Leydig` (`Reinke crystals`!)**; **Granulosa cell tumors** are infamous for **late recurrences (`10–20 years later!`)** — track **`Inhibin B` long term**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  O["Special Ovarian Tumors"] --> GC["Granulosa: Call-Exner + Inhibin B\n(Rule out Endo Ca!)"]
+  O --> SL["Sertoli-Leydig: Reinke + ↑T"]
+  O --> KR["Krukenberg: Signet-ring B/L\n(Stomach primary!)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Sex cord-stromal tumours:** perimenopausal, unilateral, hormone-active, **best prognosis (sex cord > GCT > epithelial).**

@@ -146,13 +146,17 @@ If the morula cannot be moved along, it **implants in the tube** = **ectopic pre
 🩺 **Clinical tips & tricks:**
 - **Failure of a progesterone-only contraceptive** is more likely to be an *ectopic* than a normal pregnancy, so always rule out an ectopic if a woman on POP/LNG-IUS/implant becomes pregnant ([[OBG-39 - Contraception Part 1]], [[OBG-40 - Contraception Part 2]]).
 - **Kartagener** ties to the chest: situs inversus + bronchiectasis/sinusitis + immotile cilia (sperm and tubal cilia). Cross-link to [[Pulmonology MOC]] (bronchiectasis).
-- Other ➕ risk factors for ectopic: previous ectopic, tubal surgery/ligation failure, IUCD in situ, ART, smoking. Full detail: [[OBG-83 - Ectopic Pregnancy Part 1]] and [[OBG-34 - Pelvic Inflammatory Disease]].
+- Other ➕ risk factors for ectopic: previous ectopic, tubal surgery/ligation failure, IUCD in situ, ART, smoking. Full detail: [[OBG-83 - Ectopic Pregnancy Part 1]] and [[OBG-34 - Pelvic Inflammatory Disease (PID)]].
 
 **➕ Beyond the book:** **Estrogen** increases ciliary beat; **progesterone** reduces tubal contractility. This is why POPs and emergency contraception (high-dose levonorgestrel) slow transport.
 
 ---
 
 ## 5. Implantation
+
+![[OBG-51-blastocyst-implantation.jpg]]
+*Blastocyst **apposition & adhesion** to luminal epithelium via L-selectin, integrins, pinopodes, LIF & down-regulated MUC1. Source: [Wikimedia Commons (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:Apposition_and_adhesion_of_blastocyst_to_luminal_epithelium.jpg).*
+
 
 *Book: p. 270*
 
@@ -359,6 +363,10 @@ A blastocyst has:
 
 ## 10. The Master Calendar (Learn This Table)
 
+![[OBG-51-fertilization-calendar.svg]]
+*Post-ovulation calendar from Day 0 fertilization through Day 12 implantation, plus PGT biopsy windows and MZ twinning split timeline. Verified vector diagram.*
+
+
 *Days after fertilisation (fertilisation = ovulation ≈ day 14 of a 28-day cycle).*
 
 | Days post-fertilisation | Cycle day | Event | Source |
@@ -375,6 +383,25 @@ A blastocyst has:
 | **16-18 weeks** | | **Amniocentesis** (7 layers) | Book |
 
 > **Memorization tip:** **0-4-5-6-8-10** (days): *Fertilise, Uterus, Hatch, Implant, Chorion, Amnion.* "**F-U-H-I-C-A**" (a word you can chant: *"Fuh-hee-kah"*).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** A woman presenting with light spotting 6–12 days after ovulation (around missed period) often thinks it is a scant period — think **implantation bleeding** (`Hartman's sign`) vs. early threatened miscarriage or ectopic pregnancy.
+- **First-step clinic action:** Always obtain a quantitative **urine/serum β-hCG** (detectable in serum ~Day 8–9 post-fertilization, urine ~Day 14) before any imaging or medication in a reproductive-age woman with amenorrhea or atypical bleeding.
+- **Red flags & escalation:** Unilateral lower abdominal pain + missed period + positive β-hCG + adnexal tenderness → rule out **ectopic pregnancy** (failed tubal transport past the ampulla/isthmus) immediately with TVS before sending her home.
+- **Common bedside mistakes:** Ordering **PGT** at the wrong stage — Day 3 cleavage biopsy removes 1–2 blastomeres (higher mosaicism), whereas modern practice prefers **Day 5–6 blastocyst trophectoderm biopsy** (5–10 cells, leaves inner cell mass untouched).
+- **Differential pearls:** **Monozygotic split timing** tells you chorionicity — `D0–3` = DCDA, `D4–8` = MCDA, `D9–12` = MCMA, `≥D13` = conjoined; always confirm clinically by first-trimester **λ vs. T-sign** on USG.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  A["D0: Fertilization\n(Ampulla)"] --> B["D1-2: 2-4 cell\n(Cleavage)"] --> C["D3: Morula\n(16-cell, enters uterus)"] --> D["D4-5: Blastocyst\n(Hatching / PGT)"] --> E["D6-7: Implantation\n(Pinopodes / Post. wall)"] --> F["D8-12: hCG starts\n(Cyto + Syncytio)"]
+```
 
 ---
 
@@ -432,7 +459,7 @@ A blastocyst has:
 - **Related (Gynaecology):**
   - [[OBG-10 - Menstrual Cycle]], [[OBG-11 - Hormones in Gynaecology Part 1]]: secretory phase and progesterone
   - [[OBG-21 - Asherman Syndrome]]: scarred endometrium, implantation failure
-  - [[OBG-34 - Pelvic Inflammatory Disease]]: tubal damage
+  - [[OBG-34 - Pelvic Inflammatory Disease (PID)]]: tubal damage
   - [[OBG-36 - Female Infertility Part 1]], [[OBG-37 - Female Infertility Part 2]], [[OBG-38 - Male Infertility]]: IVF/ICSI
   - [[OBG-39 - Contraception Part 1]], [[OBG-40 - Contraception Part 2]]: progesterone-only methods
 - **Medicine vault:** [[Hematology MOC]] (sickle cell, thalassaemia), [[Pulmonology MOC]] (cystic fibrosis, Kartagener/bronchiectasis)

@@ -140,6 +140,10 @@ Estrogen + Progesterone
 
 ## 3. Management of Infertility in PCOS
 
+![[OBG-19-pcos-rotterdam-mgmt.svg]]
+*Quick visual recap of **Letrozole (1st-line fertility!) vs. Clomiphene / LOD / IVF** and drugs **contraindicated in PCOS + infertility**. Verified vector diagram.*
+
+
 ### 3.1 Step-wise plan (flowchart reproduced; printed p. 102)
 
 **1st step:** **Advice weight loss** → followed by **trial of natural conception + folic acid supplementation.**
@@ -356,6 +360,27 @@ Estrogen + Progesterone
 > [!note] ➕ Beyond the book
 > - **Pregnancy luteoma** and **theca lutein cysts** are **pregnancy-related and regress after delivery**: they cause **maternal virilisation** (and sometimes a virilised female fetus) in the 2nd-3rd trimester. Theca lutein cysts are seen with **high hCG** (molar pregnancy, twins, choriocarcinoma; see OBG-85).
 > - **Gestrinone** (like danazol) is an **anti-progestogenic and anti-estrogenic androgen derivative** used for endometriosis; causes androgenic side effects.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Start EVERY PCOS management visit with **one branching question**: *"Are you trying to conceive right now, or do you want cycle control/skin improvement?"* — the drug lists are **complete opposites**!
+- **First-step clinic action:** **Always prescribe `5–10%` weight loss + regular exercise FIRST** (restores ovulation alone in many!). **Not wanting pregnancy** → **COCPs** (with anti-androgenic progestin like **drospirenone**) ± **metformin / spironolactone**; **Wanting pregnancy** → **`LETROZOLE` (`2.5–7.5 mg` D3–7) is 1st-line** (superior live-birth & fewer twins vs. clomiphene!).
+- **Red flags & escalation:** PCOS women undergoing **gonadotropin induction or IVF** are the **#1 highest-risk group for severe OHSS** (`AMH > 3.5`, >20 follicles!) — use **low-dose step-up FSH**, **GnRH antagonist + GnRH-agonist trigger**, and consider **freeze-all**!
+- **Common bedside mistakes:** Prescribing **metformin alone as a fertility drug** (inferior to letrozole/clomiphene for live birth!) OR keeping a PCOS patient trying to conceive on **spironolactone/CPA/finasteride** (**teratogenic — stops male genital differentiation!**).
+- **Differential pearls:** **2nd-line ovulation induction** after letrozole/CC failure → **low-dose FSH** OR **Laparoscopic Ovarian Drilling (`LOD`: Rule of 4s — 4 punctures, 4 sec, 40 W!)**; **3rd-line** → **IVF**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  P["PCOS Management"] --> W["1st: Weight Loss 5-10%"] --> G{"Desires Pregnancy?"}
+  G -- "NO" --> CY["COCPs ± Metformin / Spiro"]
+  G -- "YES" --> F["1st: LETROZOLE -> 2nd: FSH / LOD\n-> 3rd: IVF (watch OHSS!)"]
+```
 
 ---
 

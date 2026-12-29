@@ -148,6 +148,13 @@ source: Marrow OBG Ed8, Vol 2, pp. 452-456
 
 ## 3. Management of Abruptio Placenta
 
+![[OBG-87-placental-abruption-blausen.png]]
+*Revealed (**external**) vs. concealed (**internal**) placental abruption — blood trapped behind the placenta in concealed abruption drives disproportionate shock & DIC! Source: [Blausen / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:Blausen_0737_PlacentalAbruption.png).*
+
+![[OBG-87-abruption-gross.jpg]]
+*Gross pathology specimen demonstrating a large dark **retroplacental blood clot (abruption)** separating placenta from myometrium. Source: [Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:Gross_pathology_of_placental_abruption.jpg).*
+
+
 **Patient presents with labour pain** (sudden, constant uterine pain and bleeding).
 
 ```
@@ -248,6 +255,29 @@ source: Marrow OBG Ed8, Vol 2, pp. 452-456
 > - **Previous LSCS + labour + sudden pain + loss of station + fetal bradycardia = uterine rupture** → emergency laparotomy.
 > - **A "tense, tender, rigid" uterus in a woman in preterm labour should raise abruption** (Part 1 note).
 > - ➕ I will confirm which later chapter (labour/third-stage complications) gives the book's full treatment of **uterine rupture**.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** In **abruptio placentae**, **fetal status + maternal stability** write the exact management plan in 10 seconds: check **CTG**, **pulse/BP/shock index**, **urine output**, and **bedside clotting tube test / DIC panel** (`Plt, PT/INR, fibrinogen < 200 mg/dL = severe!`).
+- **First-step labor-ward action:** For **placenta previa**, minor bleeding + preterm + stable → **expectant Macafee/Johnson regimen** (admit, cross-matched blood ready, **steroids `24–34 wk`**, Anti-D if Rh−, plan elective **LSCS `36–37 wk`**). For **abruption**: **live fetus + distress → STAT LSCS**; **dead fetus (IUD) → ARM + oxytocin → vaginal delivery** (watch **DIC & PPH**!).
+- **Red flags & escalation:** **Placenta previa with prior LSCS** — immediately screen for **Placenta Accreta Spectrum (PAS)**! **Abruption with dark/absent urine** → **acute tubular / cortical necrosis** (push crystalloids/blood to keep **`UO ≥ 30 mL/hr`**!).
+- **Common bedside mistakes:** Doing a **"double setup" exam** casually without a scrubbed OT & blood ready, OR performing **unnecessary hysterectomy for Couvelaire uterus** (uterus looks bruised/purple from extravasated blood, **but if it contracts with uterotonics, leave it in!**).
+- **Differential pearls:** **Biggest risk factor for Abruption = prior abruption** (then **chronic/PIH hypertension!**); **Biggest risk factor for Previa = prior Cesarean section** (scarring!). Remember **Kleihauer-Betke** in Rh− abruption!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  AB["Abruptio Placenta"] --> F{"Fetus Alive?"}
+  F -- "YES + Distress" --> CS["STAT LSCS + Blood / DIC Prep"]
+  F -- "YES + Reassuring" --> V{"Term/Labor?"}
+  V -- "Yes" --> ARM["ARM + Oxytocin + Close CTG"]
+  F -- "NO (IUD)" --> IUD["ARM + Vaginal Delivery\n(Watch DIC & PPH!)"]
+```
 
 ---
 

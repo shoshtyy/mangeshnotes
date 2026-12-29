@@ -273,6 +273,10 @@ Slow progress of labour
 
 ## 7. Cardinal Movements of Labour (pp. 515-516)
 
+![[OBG-100-leopold-maneuvers.jpg]]
+*Classic **4 Leopold's Maneuvers**: **a** = Fundal grip (pole), **b** = Lateral grip (fetal back), **c** = Pawlik's 3rd grip (engagement/floating), **d** = Pelvic 4th grip (flexion/descent). Source: [Wikimedia Commons (Public Domain)](https://commons.wikimedia.org/wiki/File:Handgriffe.JPG).*
+
+
 Cardinal movements are the **seven** turns of the baby's head and body as it passes the pelvis.
 
 | No. | Movement |
@@ -497,6 +501,19 @@ EXPULSION of the baby
 - **Misoprostol is the commonest cause of tachysystole**; the response is stop drug source → left lateral → O₂ → ± terbutaline.
 - **Pain pathways:** "T10-L1 and S2-S4" (1st stage) → "S2-S4" (2nd stage). Pudendal block works only in the **2nd stage** and not on the cervix.
 - **Epidural:** T10, sensory + sympathetic, monitor BP and FHR; **12-24 h gap after anticoagulants**.
+- **What you actually see / ask on rounds:** Differentiate **true vs. false labor** before admitting: **true labor** = regular, increasingly intense contractions radiating back-to-front + **bloody show** + **progressive effacement & dilatation** (NOT relieved by sedation/rest!).
+- **First-step labor-ward action:** Support **delayed ambulation / upright positioning**, continuous birth companion, oral clear fluids, and check bladder every 2–3 hr; coach gentle breathing rather than prolonged Valsalva breath-holding before full dilatation.
+- **Red flags & escalation:** **Fetal bradycardia `< 110`**, **fresh thick meconium**, **arrest of descent > 2–3 hr in Stage 2**, or **sudden cessation of contractions + loss of fetal station** (classic **uterine rupture**!) → summon senior + OT immediately!
+- **Common bedside mistakes:** Performing **routine enemas, pubic shaving, or forced supine lithotomy** (outdated, harmful!), OR giving **oxytocin** without continuous FHR monitoring & clear documentation of adequate resting tone between contractions.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  M1["Engagement"] --> M2["Descent + Flexion"] --> M3["Internal Rotation\n(to OA)"] --> M4["Extension\n(Delivery of head)"] --> M5["Restitution +\nExt. Rotation"] --> M6["Expulsion\n(Ant. -> Post. shoulder)"]
+```
 
 ---
 

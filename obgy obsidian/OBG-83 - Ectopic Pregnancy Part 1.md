@@ -149,7 +149,7 @@ In [[OBG-51 - Fertilization and Implantation]] you learned that the embryo shoul
 > - A woman who **gets pregnant with an IUCD in place or after a tubal ligation** → **think ectopic until the pregnancy is located** (the contraceptive prevented most pregnancies, but the few that occur are disproportionately ectopic).
 > - **Contraceptives do NOT cause ectopic pregnancy**; they lower its overall *frequency*. The risk is *relative*: among the few failures, a larger share is ectopic.
 > - ➕ Other risk factors (beyond the book): **previous pelvic or abdominal surgery**, **endometriosis**, **in-utero DES exposure**, **tubal anomalies**, **emergency contraception failure**.
-> - See [[OBG-34 - Pelvic Inflammatory Disease]] and [[OBG-39 - Contraception Part 1]] / [[OBG-40 - Contraception Part 2]].
+> - See [[OBG-34 - Pelvic Inflammatory Disease (PID)]] and [[OBG-39 - Contraception Part 1]] / [[OBG-40 - Contraception Part 2]].
 
 ---
 
@@ -178,6 +178,10 @@ In [[OBG-51 - Fertilization and Implantation]] you learned that the embryo shoul
 ---
 
 ## 6. Ruptured Ectopic Pregnancy
+
+![[OBG-83-ectopic-blob-sign.png]]
+*Labeled TVS ultrasound showing classic **ectopic "blob" mass**, free/coagulated blood in pouch of Douglas, ovary, and empty uterus (with IUD casting acoustic shadow). Source: [Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:Blob_sign_of_ectopic_pregnancy.png).*
+
 
 ### 6.1 Diagnosis
 - **UPT positive.**
@@ -242,6 +246,27 @@ In [[OBG-51 - Fertilization and Implantation]] you learned that the embryo shoul
 
 ---
 
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Every woman of reproductive age** walking into ER with **syncope, shoulder-tip pain (`Kehr's sign`), abdominal tenderness, or unexplained shock** — **assume RUPTURED ECTOPIC PREGNANCY until urine/serum β-hCG says negative!**
+- **First-step ER action:** **Do NOT stop to order an MRI or send her to Radiology!** Secure **two large-bore IVs (`16–18G`)**, start balanced crystalloid/blood cross-match, get bedside **UPT + FAST/USG** (free fluid in Morison's pouch + empty uterus = surgical bleed!), and rush straight to **emergency laparoscopy / laparotomy**!
+- **Red flags & escalation:** **Cervical motion tenderness (`chandelier sign`)**, pale conjunctiva, **low BP + tachycardia (high shock index!)**, or **shifting dullness** → massive hemoperitoneum! **Resuscitate and open simultaneously** (never try to "normalize BP to 120/80" before clamping the bleeding tube!).
+- **Common bedside mistakes:** Relying on the **"classic triad"** (*amenorrhea + pain + bleeding*) — many ruptured ectopics arrive **without vaginal bleeding** (blood pools intra-peritoneally!) or mistake faint **spotting** for a "period." Also remember **culdocentesis** is largely historical where bedside TVS/FAST exists.
+- **Differential pearls:** **m/c site = Ampulla** (`~70%`); **most dangerous/earliest rupture = Isthmic** (narrow tube, ~6–8 wk) or **Interstitial/Cornual** (richest blood supply, ruptures late 12–16 wk with catastrophic bleed!). **Biggest risk factor = prior ectopic** (or tubal surgery/PID).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  E["Amenorrhea + Pain + Bleed\n(+ Empty Uterus on TVS)"] --> S{"Hemodynamically Stable?"}
+  S -- "NO (Shock / Peritonism)" --> R["STAT Resuscitation +\nLaparoscopy / Laparotomy!"]
+  S -- "YES" --> U["Serial β-hCG + TVS\n(Rule out Blob/Ring sign)"]
+```
+
+---
+
 ## 8. High-Yield Summary Box
 
 > [!abstract] High-Yield Summary
@@ -284,7 +309,7 @@ In [[OBG-51 - Fertilization and Implantation]] you learned that the embryo shoul
 
 **Related (Gynaecology):**
 - [[OBG-02 - Applied Anatomy Fallopian Tubes, Ovary and Uterus]] (parts, plicae, sphincters of the tube)
-- [[OBG-34 - Pelvic Inflammatory Disease]] (commonest risk factor)
+- [[OBG-34 - Pelvic Inflammatory Disease (PID)]] (commonest risk factor)
 - [[OBG-39 - Contraception Part 1]] · [[OBG-40 - Contraception Part 2]] (IUCD, POP, tubal ligation)
 - [[OBG-36 - Female Infertility Part 1]] · [[OBG-37 - Female Infertility Part 2]] (tubal factor, ART)
 

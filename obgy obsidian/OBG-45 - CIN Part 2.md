@@ -75,6 +75,10 @@ This chapter converts **screening results into action**. The exam asks: **"Pap r
 
 ## 3. What To Do After an Abnormal Pap Smear (p. 239)
 
+![[OBG-44-cin-pap-hpv-vaccines.svg]]
+*Bethesda reporting → **Colposcopy** → **CIN 1 vs. CIN 2–3 (`LEEP / Cold Knife Cone`)** management flow. Verified vector diagram.*
+
+
 ### 3.1 Next step
 **Pap smear (screening) -> abnormal -> per speculum examination:**
 - **Growth present -> punch biopsy.**
@@ -196,6 +200,28 @@ This chapter converts **screening results into action**. The exam asks: **"Pap r
 
 > [!tip] Memorization tip
 > **p16 = "the HPV marker".** **High p16 -> it is HSIL (high-grade); normal p16 -> it is LSIL.** (High-risk HPV's **E7 protein inactivates Rb**, which makes **p16 pile up**.) p16 is used to **settle doubtful biopsy/Pap reports**.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Pap smear is ONLY a `SCREENING` test — NEVER start cancer treatment or hysterectomy off a Pap smear alone!** **Gold standard confirmation = `Colposcopy-directed biopsy`!**
+- **First-step clinic action:** Act decisively on **Bethesda report**: **`ASC-US`** → reflex **HPV test** (if + → colposcopy); **`LSIL (≥25 yr)`** → **colposcopy** (repeat Pap if 21–24 yr); **`HSIL / ASC-H / AGC`** → **immediate colposcopy + biopsy** (*add **endometrial biopsy** in `AGC` if ≥35 yr or abnormal bleeding!*).
+- **Red flags & escalation:** On **colposcopy**, **atypical fragile corkscrew vessels, dense acetowhite epithelium, coarse mosaicism/punctation, and mustard-yellow Schiller's iodine** scream **high-grade CIN2–3 / invasive cancer** — biopsy the **worst-appearing spot** immediately!
+- **Common bedside mistakes:** Performing **cryotherapy/ablative therapy** when **glandular/ECC disease is present, lesion > 75% of ectocervix, TZ is not fully visible, or invasion is suspected** (destroys specimen without ruling out cancer!).
+- **Differential pearls:** **`CIN 1`** → observe (high spontaneous regression!); **`CIN 2–3`** → **`LEEP / LLETZ`** (office excisional, preserves margins!); **`CKC (Cold Knife Cone)`** → **AIS, microinvasion, unsatisfactory colposcopy**! **`p16` strong diffuse block-positivity** confirms high-risk HPV-driven **HSIL**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  P["Abnormal Pap (Bethesda)"] --> AS["ASC-US -> Reflex HPV"]
+  P --> LS["LSIL (>=25y) -> Colposcopy"]
+  P --> HS["HSIL / ASC-H / AGC ->\nImmediate Colposcopy + Biopsy!"]
+  HS --> C2["CIN 2-3 -> LEEP / CKC"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **CIN 1 (LSIL) cancer risk 1%; CIN 2 (HSIL) 5%; CIN 3 (HSIL) 12-40%.** **CIN is diagnosed by biopsy, not Pap.**

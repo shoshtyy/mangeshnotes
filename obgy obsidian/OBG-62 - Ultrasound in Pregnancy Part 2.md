@@ -64,6 +64,10 @@ In the 3rd-4th week after fertilisation, a flat plate of tissue **rolls up into 
 
 ## 4. Anencephaly
 
+![[OBG-62-nuchal-translucency-down.jpg]]
+*First-trimester (`11w6d`) ultrasound calipers measuring **thickened nuchal translucency (NT)** in Down syndrome. Source: [Dr. W. Moroder / Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Nuchal_edema_in_Down_Syndrome_Dr._W._Moroder.jpg).*
+
+
 *Book: p. 331*
 
 ### 4.1 Salient features (book)
@@ -147,6 +151,10 @@ In the 3rd-4th week after fertilisation, a flat plate of tissue **rolls up into 
 ---
 
 ## 6. Caudal Defects of the Neural Tube: Spina Bifida
+
+![[OBG-62-spina-bifida-usg.jpg]]
+*Sagittal fetal ultrasound at `21w5d` showing a protruding cystic **lumbar spina bifida (myelomeningocele)** sac. Source: [Dr. Wolfgang Moroder / Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Spina_bifida_lombare_sagittale.jpg).*
+
 
 *Book: pp. 332-333*
 
@@ -263,6 +271,30 @@ In the 3rd-4th week after fertilisation, a flat plate of tissue **rolls up into 
 - **A "high AFP" report is not a diagnosis.** First **confirm dates by scan**, then **look for twins**, then do a **Level 2 scan**; amniocentesis is rarely needed now.
 - **A "low AFP" report triggers aneuploidy risk calculation**, not a diagnosis.
 - **Mothers with diabetes** should have **early/preconception counselling**: NTD risk is higher but **AFP is lower** (so serum screening is less reliable; rely on the scan) ([[OBG-72 - Diabetes in Pregnancy Part 1]], [[OBG-73 - Diabetes in Pregnancy Part 2]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** The **18–22 wk TIFFA (targeted anomaly scan)** catches structural defects while termination options remain safe — look specifically at the **cranial vault, posterior fossa, spine, 4-chamber heart + outflow tracts, abdominal wall, and kidneys**.
+- **First-step clinic action:** If **open spina bifida** or **elevated MSAFP** is flagged, confirm with high-resolution targeted scan for **lemon sign** (scalloped frontal bones) and **banana sign** (effaced cisterna magna / Arnold-Chiari II), and check maternal **folate/valproate/diabetes** history.
+- **Red flags & escalation:** **Anencephaly** (frog-eye sign, absent calvarium) is uniformly lethal — counsel empathetically and recommend **high-dose folic acid (`4–5 mg/day`)** starting 1–3 months before the **next** pregnancy (cuts recurrence risk by ~70%!).
+- **Common bedside mistakes:** Confusing **omphalocele** with **gastroschisis** on rounds — **omphalocele** is **midline, membrane-covered, cord inserts ON the sac, high chromosomal/Beckwith-Wiedemann risk**; **gastroschisis** is **right-sided paraumbilical, NO sac, bowel floats free, ↑↑ MSAFP, low aneuploidy risk**.
+- **Differential pearls:** **Open NTD, gastroschisis, twins, wrong dates (underestimated)** → **`↑↑ MSAFP`**; **Down syndrome (T21), Trisomy 18, wrong dates (overestimated)** → **`↓ MSAFP`**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  S["18-22 wk TIFFA Anomaly Scan"] --> N{"Skull / Spine Defect?"}
+  N -- "Lemon + Banana sign" --> SB["Spina Bifida (↑↑ MSAFP!)"]
+  N -- "Frog-eye / No vault" --> AN["Anencephaly (Lethal)"]
+  S --> AW{"Abdominal Wall?"}
+  AW -- "Midline + Sac + Cord on sac" --> OM["Omphalocele (Assoc. T18/BWS!)"]
+  AW -- "Right of cord + NO sac" --> GA["Gastroschisis (↑↑ AFP, good!)"]
+```
 
 ---
 

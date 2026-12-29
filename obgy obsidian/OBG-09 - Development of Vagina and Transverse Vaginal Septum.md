@@ -89,6 +89,10 @@ tags: [obg, gynaecology, vagina, transverse-vaginal-septum, imperforate-hymen, c
 
 ## 3. Cryptomenorrhoea (p. 45)
 
+![[OBG-09-vaginal-septum-cryptomenorrhoea.svg]]
+*Side-by-side matrix comparing **Imperforate Hymen** (blue bulge!), **Transverse Vaginal Septum** (no bulge!), **MRKH (`46,XX`)**, **CAIS (`46,XY`)** & Gartner duct cyst. Verified vector diagram.*
+
+
 ### 3.1 Causes
 - **Transverse vaginal septum (TVS).**
 - **Imperforate hymen (haematocolpos ≫ haematometra, haematosalpinx): the most common cause.**
@@ -187,6 +191,20 @@ O/E: SUPRA-PUBIC BULGE (full bladder or haematometra?)
 - **Imperforate hymen: bulging blue hymen, cough impulse, cruciate incision. TVS: no bulge, no cough impulse, higher haematocolpos, urinary anomalies, MRI mandatory, excise the septum.**
 - **No PV examination in a virgin; use PR, USG and MRI.**
 - **Never use needle drainage; treat the cause surgically.**
+- **What you actually see / ask on rounds:** **Always gently part the labia** before ordering expensive imaging in a **teenage girl with primary amenorrhoea + cyclical pain + urinary retention** — a **tense bluish bulging imperforate hymen** solves the diagnosis in 2 seconds!
+- **First-step action:** **Imperforate hymen** → simple **cruciate incision + gentle drainage** (NEVER push/squeeze hard from above — ascending infection!); **Transverse vaginal septum** → **MRI FIRST** to measure exact thickness before excision + stent!
+- **Common bedside mistakes:** Confusing **transverse vaginal septum** (normal pink vagina below, *no blue bulge*, higher up!) with **imperforate hymen** (at the introitus!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  T["Teen + 1° Amenorrhea\n+ Cyclical Pain"] --> EX["Part Labia -> Introitus!"]
+  EX -- "Blue Tense Bulge" --> IH["Imperforate Hymen\n-> Cruciate Incision"]
+  EX -- "No Bulge (higher)" --> TS["Transverse Vag. Septum\n-> MRI -> Excise"]
+```
 
 ---
 

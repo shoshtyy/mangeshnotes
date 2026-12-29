@@ -47,6 +47,10 @@ Three liver diseases are **specific to pregnancy**: **HELLP syndrome** (a severe
 
 ## 2. HELLP Syndrome (p. 406)
 
+![[OBG-78-liver-disorders-pregnancy.svg]]
+*3-column differential of **HELLP** (`↑BP + ↓Plt + ↑LDH`) vs. **AFLP** (`↓glucose + ↑INR/WBC`, LCHAD) vs. **ICP** (`palms/soles itch + ↑bile acids`). Verified vector diagram.*
+
+
 ### 2.1 Definition
 - **H = Hemolysis (microangiopathic)**
 - **EL = Elevated liver enzymes**
@@ -244,6 +248,29 @@ Fetus swallows amniotic fluid with bile salts
 > - **Stillbirth risk is sudden and not predictable by NST/BPS** (the fetal heart is poisoned abruptly): this is why **delivery at 36-37 weeks** is advised.
 > - **Symptomatic relief:** emollients, chlorpheniramine/antihistamines (➕).
 > - **Don't confuse with PE/HELLP** (no hypertension, no thrombocytopenia in ICP).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Three 3rd-trimester liver disasters walk onto the ward looking similar — ask **two quick bedside questions first**: *"Do your palms and soles itch terribly at night?"* (**ICP**) and *"Is the blood sugar crashing?"* (**AFLP**!).
+- **First-step labor-ward action:** Draw **CBC/platelets, peripheral smear, LFT, LDH, fasting bile acids, blood glucose, PT/INR, creatinine, and fibrinogen** together! Start **UDCA** for ICP, **MgSO₄ + expedite delivery** for HELLP, and **IV 10–25% dextrose + FFP/platelets + IMMEDIATE delivery** for AFLP.
+- **Red flags & escalation:** **AFLP (`LCHAD` defect!)** mimics viral hepatitis but has **hypoglycemia, leukocytosis, DIC, coagulopathy, and acute renal failure** — delaying delivery kills both mother and baby! Likewise, **HELLP with RUQ/shoulder pain + shock** → suspect **subcapsular liver hematoma rupture** (call Surgery/OT STAT!).
+- **Common bedside mistakes:** Assuming **ICP** is "just pregnancy pruritus" — maternal prognosis is benign, **but serum bile acids `≥ 40–100 µmol/L` carry sudden unpredictable stillbirth risk**, mandating delivery around **`36–37 wk`**! Also giving **regional epidural/spinal** in HELLP without checking **platelets (`≥ 70k–80k`)**!
+- **Differential pearls:** **HELLP** = **`↑ BP + Hemolysis (schistocytes, ↑LDH) + ↑AST/ALT + ↓Plt`** (normal glucose!); **AFLP** = **`↓ Glucose + ↑WBC + ↑INR + ↑Bilirubin + normo/mild BP`**; **ICP** = **`Severe palm/sole itch (no rash!) + ↑↑ Bile acids + normal BP/Plt/glucose`**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  L["3rd-Tri Liver Dysfunction"] --> I{"Severe Palm/Sole Itch?"}
+  I -- "YES" --> ICP["ICP: ↑↑ Bile Acids\nRx: UDCA · Deliver 36-37w"]
+  I -- "NO" --> G{"Hypoglycemia + ↑INR/WBC?"}
+  G -- "YES" --> AFLP["AFLP (LCHAD)\nIV Dextrose + Deliver NOW"]
+  G -- "NO" --> HELLP["HELLP (↑BP, ↓Plt, ↑LDH)\nMgSO4 + Deliver!"]
+```
 
 ---
 

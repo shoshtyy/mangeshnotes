@@ -42,6 +42,10 @@ The previous chapters gave you the **passage** ([[OBG-94 - Maternal Pelvis]]), t
 
 ## 2. Stages of Labour
 
+![[OBG-98-labor-stages-abnormalities.svg]]
+*Normal durations of Stages 1–4 (Primi vs. Multi), protraction vs. arrest disorders, precipitate labor, and **Bandl's ring** obstructed labor red flags. Verified vector diagram.*
+
+
 ```
  TRUE LABOUR PAIN BEGINS ─ 1st STAGE ─► FULL DILATATION (10 cm) ─ 2nd STAGE ─► DELIVERY OF BABY
         ─ 3rd STAGE ─► DELIVERY OF PLACENTA ─ 4th STAGE ─► 1-2 HOURS AFTER DELIVERY OF PLACENTA
@@ -281,6 +285,25 @@ The previous chapters gave you the **passage** ([[OBG-94 - Maternal Pelvis]]), t
 > [!example] 🩺 Clinical tips & tricks
 > - **Companion of choice** and **pain relief** are now considered *core components of respectful maternity care* ➕.
 > - **Fundal pressure** can cause **uterine rupture, shoulder dystocia and maternal injury**; avoid it ➕. See [[OBG-105 - Vulval Hematoma, Perineal Tear and Episiotomy]] for episiotomy and perineal tears.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Separate **slow latent phase** (exhausting, irregular, `< 4–5 cm` — needs reassurance, hydration, analgesia, **NOT knee-jerk C-section!**) from **true active-phase arrest** (**`≥ 6 cm` + ruptured membranes + NO cervical change for `≥ 4 hr` adequate contractions or `≥ 6 hr` inadequate!**).
+- **First-step labor-ward action:** Whenever progress stalls, check the **3 Ps in order**: **1) Power** (are contractions **`3–4 in 10 min, lasting 40–45 s`?** — start oxytocin if hypotonic!), **2) Passenger** (OP, asynclitism, macrosomia?), **3) Passage** (contracted pelvis, full bladder!). Empty the bladder with a catheter first — a full bladder stops descent!
+- **Red flags & escalation:** **Rising `Bandl's ring`** (hourglass uterine contour between tense upper segment & ballooned paper-thin lower segment!), **tachycardia, fever, maternal dehydration, blood-stained/scanty urine, fetal bradycardia/IUD, and irreducible `+++` moulding** = **OBSTRUCTED LABOR!** → **Resuscitate, IV antibiotics, Foley, STAT LSCS** (**NEVER** give oxytocin or attempt violent forceps!).
+- **Common bedside mistakes:** Confusing **precipitate labor** (total Stages 1+2 **`< 3 hours`**!) as "lucky & easy" — it causes severe **cervical/perineal lacerations, intracranial hemorrhage in baby, uterine inversion, and atonic PPH!**
+- **Differential pearls:** **Protraction** = *slow* progress (usually responds to **oxytocin/ARM**); **Arrest** = *zero* change despite adequate contractions (evaluate **CPD → LSCS!**). **Normal Stage 3 max = `30 min`**; watch Stage 4 closely (first **1–2 hr postpartum** = peak **PPH** window!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  S1["Stage 1: Dilation\n(-> 10 cm)"] --> S2["Stage 2: Expulsion\n(-> Baby)"] --> S3["Stage 3: Placenta\n(-> 30 min max)"] --> S4["Stage 4: Recovery\n(1-2 hr PP)"]
+```
 
 ---
 

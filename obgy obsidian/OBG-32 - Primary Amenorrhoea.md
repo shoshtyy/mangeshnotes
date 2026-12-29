@@ -300,6 +300,10 @@ The diagram on p. 164 is the HPO axis: **Hypothalamus -(GnRH)-> Anterior pituita
 
 ## 9. Summary Algorithm (p. 169)
 
+![[OBG-32-primary-amenorrhoea-tree.svg]]
+*Classic **2×2 Primary Amenorrhoea Diagnostic Matrix** (`Breasts ±` × `Uterus ±`) — instant differential in 10 seconds! Verified vector diagram.*
+
+
 | **Hormone pattern** | **Diagnosis** |
 |---|---|
 | **LH and FSH normal** | **1. Müllerian agenesis; 2. Cryptomenorrhoea** |
@@ -311,6 +315,31 @@ The diagram on p. 164 is the HPO axis: **Hypothalamus -(GnRH)-> Anterior pituita
 
 > [!tip] Memorization tip
 > **Hormone-pattern decoder:** **Normal/Normal = plumbing (uterus or outflow).** **High LH, normal FSH = AIS.** **Both high = ovary dead (dysgenesis).** **Both low = brain (Kallmann).**
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Diagnose **primary amenorrhoea in 10 seconds** with the **2×2 physical exam**: **1) Are breasts developed (`Tanner ≥ B2`)?** + **2) Is a uterus present on USG/exam?** — that immediately drops 95% of patients into one of 4 boxes!
+- **First-step clinic action:** Always **exclude pregnancy (`β-hCG`) first**, even in teenagers! Then run **pelvic USG (uterus?)** + **FSH/LH** (if breasts absent) OR **exam introitus** (if breasts+ & uterus+ & cyclical pain → **imperforate hymen**!) OR **karyotype + testosterone** (if breasts+ & uterus− → **MRKH vs. CAIS**!).
+- **Red flags & escalation:** In **Turner syndrome (`45,X`)**, **always screen the heart (`echo` → bicuspid aortic valve, coarctation of aorta!), kidneys (`horseshoe kidney!`), thyroid, hearing, and check for hidden Y-mosaicism** (`PCR SRY` — if present, **remove streak gonads!**).
+- **Common bedside mistakes:** Starting **high-dose adult estrogen** immediately in Turner/Swyer (**fuses epiphyses early & gives tubular breasts!**) — start **ultra-low-dose transdermal E2** and **gradually escalate over 2–3 yr**, *adding progestin only after breakthrough bleeding/2 yr*!
+- **Differential pearls:** **Age definitions:** no menses by **`15 yr` (with breasts)** OR **`13 yr` (NO breasts!)**. **#1 cause overall = Gonadal Dysgenesis (`Turner 45,X`)**; **#2 = MRKH**! **Anosmia + primary amenorrhea = Kallmann syndrome** (defect in GnRH neuron migration!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  PA["Primary Amenorrhoea"] --> B{"Breasts +?"}
+  B -- "YES" --> U1{"Uterus +?"}
+  U1 -- "YES" --> OF["Imp. Hymen / Septum / PCOS"]
+  U1 -- "NO" --> MK["MRKH (XX, hair+) vs CAIS (XY, hair-)"]
+  B -- "NO" --> F{"FSH?"}
+  F -- "HIGH" --> TU["Turner (45,X) / Swyer (46,XY)"]
+  F -- "LOW" --> KA["Kallmann (Anosmia!) / Delay"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Definition:** **no menses by 13 + no breasts; by 15 + breasts; or ≥ 3 years after thelarche.** (Breast budding = Tanner stage 2.)

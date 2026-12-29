@@ -142,6 +142,10 @@ source: Marrow OBG Ed8, Vol 2, pp. 465-471
 
 ## 5. Twin-to-Twin Transfusion Syndrome (TTTS)
 
+![[OBG-89-twin-chorionicity.svg]]
+*Quick visual recap of **TTTS Donor (`oligo/stuck`) vs. Recipient (`poly/CHF`)**, Quintero Stages I–V, and twin delivery rules. Verified vector diagram.*
+
+
 ### 5.1 Etiopathogenesis
 - **Due to deep vascular anastomosis between an artery and a vein** in the shared placenta.
 - **Prevalence:**
@@ -273,6 +277,27 @@ source: Marrow OBG Ed8, Vol 2, pp. 465-471
 > - **Prepare for PPH:** the over-distended uterus contracts poorly ([[OBG-103 - Postpartum Hemorrhage]]).
 > - **Deliver in a hospital with theatre, anaesthetist, blood and two neonatal teams ready.** ➕
 > - See [[OBG-106 - Malpresentation Part 1]] and [[OBG-109 - Cesarean Section]].
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On **MCDA** biweekly ultrasound, watch for **sudden uneven belly / fluid discrepancy** — **`Donor` twin** gets hypovolemic (**oligohydramnios `SDP < 2 cm`, absent bladder, "stuck twin"!**) while **`Recipient` twin** gets overloaded (**polyhydramnios `SDP > 8 cm`, huge bladder, cardiomegaly/hydrops!**).
+- **First-step clinic action:** Stage **TTTS with Quintero Stages I–V** (`I` = fluid mismatch + visible donor bladder; `II` = absent donor bladder; `III` = abnormal Doppler; `IV` = hydrops; `V` = death of one/both twin) and refer urgently to a Fetal Medicine unit!
+- **Red flags & escalation:** **Quintero Stage II–IV presenting at `< 26 wk`** → **gold-standard treatment is Fetoscopic Laser Photocoagulation** of placental anastomoses (far superior to serial amnioreduction!). Also monitor **MCDA twins** for **`TAPS`** (MCA-PSV discordance without fluid mismatch!).
+- **Common bedside mistakes:** Attempting **vaginal twin delivery** when **Twin A is non-cephalic** (breech/transverse → **LSCS** to avoid **interlocking twins!**) or failing to prepare **double team + uterotonics** for **severe atonic PPH** (overdistended uterus!).
+- **Differential pearls:** **TTTS** occurs **ONLY in MCDA** (`A-V` anastomoses!); **TRAP sequence (acardiac twin)** has `A-A` anastomosis — pump twin dies of CHF without cord occlusion; **DCDA** can still have **selective FGR**, never TTTS!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  TT["TTTS (MCDA only!)\nDonor: Oligo/Stuck\nRecipient: Poly/CHF"] --> L{"Stage II-IV & <26 wk?"}
+  L -- "YES" --> LZ["Fetoscopic Laser\nPhotocoagulation!"]
+  L -- "NO" --> AM["Monitor / Amnioreduction"]
+```
 
 ---
 

@@ -92,6 +92,10 @@ Classified by **how deep the villi attach**:
 
 ## 4. Abnormal Cord Insertion
 
+![[OBG-55-velamentous-cord.png]]
+*Comparison of **normal cord insertion**, **velamentous insertion** (exposed vessels in membranes), and **velamentous insertion with vasa previa** overlying the internal os. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Velamentous_Cord_insertion.png).*
+
+
 *Book: pp. 290-291*
 
 **Normal:** the umbilical cord is inserted at the **centre of the fetal surface** of the placenta.
@@ -297,6 +301,27 @@ Cord prolapse (cord presenting below the baby) causes **sudden bradycardia, visi
 - **Normal third stage ≤ 30 minutes** ➕ (longer = **retained placenta**, [[OBG-104 - Other Complications of Third Stage of Labor]]).
 - After the placenta comes out, **always examine both surfaces and the membranes** (complete cotyledons, no torn vessel, three cord vessels).
 - ➕ **A "dirty Duncan" placenta** with ragged membranes is more likely to have **retained membranes**, so inspect carefully.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Sudden **painless bright-red vaginal bleeding** immediately after artificial or spontaneous rupture of membranes (**ARM/SROM**) accompanied by **acute fetal bradycardia or sinusoidal CTG** is **vasa previa** until proven otherwise — fetal exsanguination happens in minutes!
+- **First-step labor-ward action:** Do **NOT** wait for labs or attempt vaginal delivery if fetal distress follows ROM with bleeding — summon the OT team for a **STAT Category-1 Cesarean section** and alert Neonatology for immediate newborn volume/blood resuscitation!
+- **Red flags & escalation:** Any **velamentous cord insertion**, **succenturiate/bilobed placenta**, IVF pregnancy, or low-lying placenta on anomaly scan → mandate **color Doppler TVS** over the internal os to exclude vasa previa and plan elective **LSCS at 34–36 wk** before labor starts.
+- **Common bedside mistakes:** Confusing maternal blood vs. fetal blood — if time permits in minimal bleeding, the bedside **Apt test (alkali denaturation with 1% NaOH)** stays **pink** for fetal **HbF** vs. turns **yellow-brown** for adult maternal **HbA**. Never do ARM blindly if a pulsating vessel is felt in membranes!
+- **Differential pearls:** **Placenta previa** = painless bleed, mother may be shocked, fetus usually initially fine; **Vasa previa** = painless bleed *right at ROM*, mother hemodynamically **stable**, fetus **rapidly dying**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  APH["Painless Bleed at ROM\n+ Fetal Brady/Sinusoidal"] --> V["Suspect VASA PREVIA!\n(Velamentous / Succenturiate)"]
+  V --> T["Apt Test (NaOH):\nPink = Fetal HbF · Brown = Maternal"]
+  V --> R["STAT LSCS!\n(Antenatal Dx: TVS Doppler -> LSCS 34-36w)"]
+```
 
 ---
 

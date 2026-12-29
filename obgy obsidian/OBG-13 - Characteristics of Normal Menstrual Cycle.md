@@ -142,6 +142,10 @@ Day 1 = onset of menstrual bleeding
 
 ## 4. Newer Terminologies (FIGO 2018) (table reproduced)
 
+![[OBG-13-figo-menstrual-terms.svg]]
+***FIGO 2018** menstrual terminology cutoffs (`24–38 d · ≤8 d · ≤7–9 d · 80 mL`) mapped directly against old retired Latin terms. Verified vector diagram.*
+
+
 | **Feature** | **Criteria** | **Term** |
 |---|---|---|
 | **Cycle length** | **<24 days** | **Frequent menses** |
@@ -188,6 +192,28 @@ Day 1 = onset of menstrual bleeding
 > - The **modern definition of HMB** is **patient-centred**: bleeding that **interferes with the woman's physical, social, emotional or material quality of life**, whatever the measured volume. A woman does not need to prove >80 mL to deserve treatment.
 > - **Intermenstrual bleeding (IMB):** causes include **ovulation spotting (mid-cycle)**, **polyps**, **cervical ectropion or cancer**, **chlamydia/cervicitis**, **IUD or OCP breakthrough bleeding**, **endometrial pathology.** Always do a **speculum exam** and **Pap smear** if due. ➕
 > - **Regular heavy periods in a young girl since menarche** → think **bleeding disorder** (e.g. von Willebrand disease). See [[Hematology MOC]].
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Always translate vague phrases like *"my period comes twice a month"* or *"heavy with clots"* into **4 objective FIGO 2018 parameters**: **Frequency (`24–38 d`), Duration (`≤ 8 d`), Regularity (`≤ 7–9 d` variation), Volume (normal vs. HMB)**.
+- **First-step clinic action:** Use a **pictorial blood loss assessment chart (PBAC)** or practical cues (*soaking ≥ 1 pad/hr, passing clots > 2.5 cm, needing double protection, anemia*) instead of trying to guess exact mL in OPD!
+- **Red flags & escalation:** **Postmenopausal bleeding (`> 12 mo` after final period — even a single spot!)** or **intermenstrual / post-coital bleeding** → always investigate (**TVS + endometrial biopsy / speculum**) — never dismiss as "hormone imbalance"!
+- **Common bedside mistakes:** Still using **outdated terms (`DUB`, `menorrhagia`, `metrorrhagia`, `polymenorrhea`)** on exams/notes without pairing them with modern **FIGO 2018** equivalents (**`AUB-O`, `HMB`, `IMB`, `frequent bleeding`**)!
+- **Differential pearls:** **Old cutoff `21–35 d (2–7 d)`** vs. **FIGO 2018 `24–38 d (≤ 8 d)`** — average normal blood loss = **`30–35 mL`** (`> 80 mL` = objectively heavy).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  N["FIGO 2018 Normal"] --> F["Frequency: 24-38 d"]
+  N --> D["Duration: <= 8 d"]
+  N --> R["Regularity: <= 7-9 d"]
+  N --> V["Volume: Normal (<=80 mL)"]
+```
 
 ---
 

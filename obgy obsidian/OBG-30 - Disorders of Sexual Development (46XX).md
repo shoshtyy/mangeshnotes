@@ -118,6 +118,10 @@ This is the **46,XX half of DSD**: a baby with **ovaries (XX) but abnormal genit
 > Down the middle lane: **21 -> 11** (21α-hydroxylase first, then 11β-hydroxylase) = the two enzymes of **CAH**. Enzyme order in the chart: **17α -> 3β -> 21α -> 11β**.
 
 ## 4. 21α-Hydroxylase and 11β-Hydroxylase Deficiency (p. 154)
+
+![[OBG-30-dsd-46xx-cah.svg]]
+*CAH enzyme block matrix (**`21α` salt-wasting `↓BP ↑K⁺`** vs. **`11β` & `17α` `↑BP ↓K⁺`**) + 46,XX vs. 46,XY ambiguity rule. Verified vector diagram.*
+
 **Most common deficiency in CAH: 21α-hydroxylase deficiency > 11β-hydroxylase deficiency.**
 
 ### 4.1 Clinical features
@@ -224,6 +228,27 @@ Printed note: "**CAH: X-linked recessive disorder.**"
 
 > [!tip] Memorization tip
 > **Female only = "late enzymes" 21 and 11 (they pile up androgens).** **Male only = "early androgen enzymes" 17α and 17-20 lyase (they stop androgen production).** **Both = 3β-HSD and P450 OR.** (That is also why CAH is a *female* DSD in 46,XX: 21 and 11 deficiency.)
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Most common cause of ambiguous genitalia in a `46,XX` newborn = `21α-hydroxylase deficiency CAH` (`95%`)** — look for **enlarged clitoris, fused rugated labia, hyperpigmented areolae (↑ ACTH!), and NO palpable gonads**, *with a completely normal uterus & ovaries on pelvic USG*!
+- **First-step clinic action:** Check **serum `17-OHP`, electrolytes (`Na⁺, K⁺`), glucose, renin, and BP** immediately; start **IV normal saline + hydrocortisone + fludrocortisone** in salt-wasters!
+- **Red flags & escalation:** **Hypotension + hyponatremia + hyperkalemia + hypoglycemia + metabolic acidosis** in week 1–2 → **adrenal crisis** (do NOT delay IV hydrocortisone waiting for lab turnaround!).
+- **Common bedside mistakes:** Treating **`11β-hydroxylase` CAH** as salt-wasting — remember **both `11β` and `17α` hydroxylase accumulate `11-DOC` → HYPERTENSION (`↑ BP, ↓ K⁺`)**! Only **`21α-hydroxylase`** causes **low BP + high K⁺**!
+- **Differential pearls:** **Prenatal dexamethasone** (for future pregnancies when both parents are carriers) must be started **early (< 6–9 wk)** *before* external genitalia differentiate — then stopped if CVS/cfDNA shows **`46,XY` or unaffected**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  CAH["46,XX + Ambig. Genitalia"] --> E{"BP & K+?"}
+  E -- "↓ BP · ↑ K+ (95%!)" --> E21["21α-Hydroxylase\n(↑↑ 17-OHP -> Hydro + Fludro)"]
+  E -- "↑ BP · ↓ K+ (~5%)" --> E11["11β-Hydroxylase\n(↑ 11-DOC!)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **46,XX DSD:** **gonad problems** (ovotestes, Turner mosaic) **or ambiguous genitalia** (**CAH most common**, maternal androgens: tumour/luteoma/drugs, **placental aromatase deficiency**).

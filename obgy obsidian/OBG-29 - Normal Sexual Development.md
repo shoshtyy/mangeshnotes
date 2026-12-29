@@ -273,6 +273,10 @@ In **every** embryo, **two pairs** of genital ducts are present at first:
 🩺 **Clinical tip:** **a gonad you can feel in the groin or scrotum is almost certainly a testis** (ovaries do not descend that far). The ovaries/streak gonads stay in the abdomen or pelvis, so a **non-palpable** gonad in a virilised baby is far more likely a **virilised XX girl (CAH)**. Be careful, though: an undescended testis is also non-palpable, so the karyotype is still required. ➕ Electrolytes are for the salt-wasting crisis; **17-OH progesterone** is high in **21-hydroxylase deficiency**.
 
 ## 9. Homologous Glands (p. 151)
+
+![[OBG-29-sexual-development-homologues.svg]]
+*SRY / AMH / Testosterone / DHT sexual differentiation forks + complete **male vs. female homologous structures** table. Verified vector diagram.*
+
 Organs with the **same embryological origin.**
 
 | Males | Females |
@@ -297,6 +301,27 @@ Organs with the **same embryological origin.**
 > The name follows the **gonad**, not the external look: **male pseudohermaphrodite = testes (XY) with female external genitalia**; **female pseudohermaphrodite = ovaries (XX) with virilised external genitalia.** (The newer terms are "DSD 46,XY" and "DSD 46,XX": the next two chapters.)
 
 ⚠️ **Check on your page:** in the book's table the "Male" column lists "External genitalia: Female / Cause: Complete Androgen Insensitivity Syndrome" and the "Female" column lists "Ambiguous / CAH", as above.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Every ambiguous-genitalia consult starts with **3 bedside rules**: **1) Do NOT announce a sex in the delivery room** (*say "your baby is healthy, we need a few tests to confirm sex"*), **2) Palpate BOTH inguinal canals/labioscrotal folds for gonads!** (*palpable gonad = almost always a testis!*), **3) Check electrolytes & `17-OHP` urgently**!
+- **First-step clinic action:** Keep the **3-hormone embryology rule** locked in memory: **Default = Female**; **`SRY` (Yp)** makes a **Testis** → **`AMH`** dissolves Müllerian, **`Testosterone`** builds Wolffian (`SEED`), **`5α-reductase → DHT`** builds male external genitalia & prostate!
+- **Red flags & escalation:** **Any newborn with ambiguous genitalia + vomiting/dehydration/poor feeding at Day 7–14** → **STAT Na⁺, K⁺, glucose, `17-OHP`** to catch **salt-wasting `21α-hydroxylase CAH`** before fatal hyperkalemic arrest!
+- **Common bedside mistakes:** Confusing **Wolffian (`mesonephric`)** vs. **Müllerian (`paramesonephric`)** remnants in women — **Gartner duct cyst** (anterolateral vagina) is **Wolffian!**; **ovary** is from **genital ridge** (*neither* duct!).
+- **Differential pearls:** **Glans clitoris ↔ Glans penis** · **Labia minora ↔ Urethral folds** · **Labia majora ↔ Scrotum** · **Bartholin ↔ Cowper (bulbourethral)** · **Skene ↔ Prostate**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  BG["Bipotential Gonad"] --> S{"SRY Gene (Yp)?"}
+  S -- "YES" --> T["Testis: AMH (no Mull.) +\nT (Wolffian) + DHT (Ext. Male)"]
+  S -- "NO" --> O["Ovary: Mullerian persists\n+ Female External Genitalia"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Gonads are bipotential**; from the **genital ridge** at **5-6 weeks**. **SRY (distal short arm of Y; needs zinc) -> testis; no SRY -> ovary.**

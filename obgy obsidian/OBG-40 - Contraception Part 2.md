@@ -184,6 +184,10 @@ This chapter is **very high yield** because it contains **"if-then" rules** that
 > **Essure = "coil in the tube": causes scarring that blocks it (3 months to work, then HSG).** No incision, no general anaesthesia. ➕ (The device has been withdrawn in many countries because of side effects such as pain and device migration.)
 
 ## 3. Emergency Contraception (EC) (pp. 212-213)
+
+![[OBG-39-contraception-mec-ec.svg]]
+*Quick visual recap of **Emergency Contraception (`120h Cu-IUD/Ulipristal · 72h LNG`)**, **postpartum safe options** & **Pomeroy/Parkland/Irving/Uchida**. Verified vector diagram.*
+
 **AKA "interceptives".**
 
 **Indications:**
@@ -263,6 +267,27 @@ This chapter is **very high yield** because it contains **"if-then" rules** that
 > **Postpartum IUCD: "10 minutes, 48 hours, 6 weeks" (post-placental, early postpartum, interval).** **Progestin-only or non-hormonal methods can start on day 1; the oestrogen pill must wait (3 weeks if not breastfeeding, 6 weeks-6 months if breastfeeding).** **Laparoscopic ligation is not done postpartum (big uterus = perforation risk); minilap is done within 1 week.**
 
 🩺 **Clinical importance:** the **first 6 weeks postpartum carry the highest VTE risk**, which is why **combined pills are delayed**. ➕ **Lactational amenorrhoea method (LAM)** is effective only if the baby is **< 6 months, exclusively breastfed, and the mother is still amenorrhoeic**. See [[OBG-110 - Puerperium]] for the puerperium and **[[OBG-82 - Medical Termination of Pregnancy]]** for post-abortion contraception.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** For **emergency contraception (`EC`)**, ask **exact hours since unprotected sex** + **BMI/weight**! **`Cu-IUD` within `5 days (120 hr)`** is the **#1 most effective EC (`99.9%`)** — works in high BMI too! Pill rank: **`Ulipristal 30 mg` (`120 hr`) > `Levonorgestrel 1.5 mg` (`72 hr`) > Yuzpe**.
+- **First-step clinic action:** Postpartum mothers **breastfeeding**: start **`POP`, `DMPA`, implant, or `PPIUCD` (within `48 hr` of delivery!)** immediately — **NO estrogen (`COCP`) `< 6 wk` postpartum** (milk suppression + VTE spike!). If you miss the `48 hr` PPIUCD window, **wait till `≥ 4–6 wk` postpartum**!
+- **Red flags & escalation:** **Positive pregnancy test after a prior tubal ligation or while using a POP/IUD** → **RULE OUT ECTOPIC PREGNANCY immediately** (**~30–50% risk** in failed tubal sterilization!).
+- **Common bedside mistakes:** Advising **classic POP (`norethindrone`)** without stressing the **`3-hour` strict daily window** (unlike newer **desogestrel/drospirenone POPs** which allow a **12–24 hr window!**), OR inserting a standard IUD at **`Day 7–14` postpartum** (highest uterine perforation/expulsion window!).
+- **Differential pearls:** **Female sterilization methods:** **`Modified Pomeroy`** (m/c in India, **plain catgut** loop!); **`Parkland`** (tie separately, no loop); **`Irving`** (**lowest failure**, bury proximal end in myometrium!); **`Uchida`** (saline lift + bury in broad lig.).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  EC["Unprotected Sex"] --> I["BEST (99.9%): Cu-IUD (<=120h)"]
+  EC --> U["Best Pill: Ulipristal 30 mg (<=120h)"]
+  EC --> L["LNG 1.5 mg (<=72h)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **POP: thick cervical mucus** (desogestrel POP also **anovulation**); **safe in breastfeeding, smokers, thrombosis;** **DOC in lactating: POP > IUCD; ≥ 40 years: progesterone > OCPs.** **Minipill (LNG): window 3 h; desogestrel 75 mcg: window 12 h; delay -> backup 48 h.**

@@ -38,6 +38,13 @@ In [[OBG-86 - Antepartum Hemorrhage Part 1]] and [[OBG-87 - Antepartum Hemorrhag
 
 ## 2. Definition and FIGO Classification
 
+![[OBG-88-pas-grading.svg]]
+*Invasion depth map: **Normal** (intact Nitabuch layer) vs. **Accreta** vs. **Increta** vs. **Percreta** (bladder!) + risk by prior LSCS count & Cesarean-hysterectomy rule. Verified vector diagram.*
+
+![[OBG-88-accreta-spectrum.png]]
+*3D sagittal illustration of anterior **placenta previa invading a prior Cesarean scar defect** toward the urinary bladder (high PAS risk!). Source: [JLab Animation / Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Placenta_accreta_spectrum,_placenta_invading_the_uterine_wall,_3D_illustration,_JLab_Animation.png).*
+
+
 **Placenta accreta spectrum (PAS):**
 - **Villi of the placenta attach to / infiltrate the myometrium.**
 - **Previously known as: morbidly adherent placenta.**
@@ -183,6 +190,25 @@ In [[OBG-86 - Antepartum Hemorrhage Part 1]] and [[OBG-87 - Antepartum Hemorrhag
 > - **Hematuria after a C-section/delivery in a woman with previa** = suspect **percreta invading the bladder**.
 > - ➕ **Delivery of suspected PAS should be planned at a centre** with a **blood bank (massive-transfusion protocol), ICU/NICU, and an experienced multidisciplinary team** (obstetrician, anaesthetist, urologist, vascular/IR, neonatologist).
 > - ➕ **Risks of leaving the placenta in situ:** **delayed hemorrhage, infection/sepsis, DIC**; she needs close follow-up (see [[Hematology MOC]] for DIC).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Every single anterior low-lying placenta overlying a prior Cesarean scar** is **Placenta Accreta Spectrum (PAS) until proven otherwise** — **risk jumps from `~3%` (1 prior CS) → `11%` (2 CS) → `40%` (3 CS) → `67%` (≥4 CS)!**
+- **First-step clinic action:** Order expert **TVS color Doppler** (look for **loss of retroplacental clear zone**, **Swiss-cheese placental lacunae**, **hypervascular bladder-serosal interface**) ± **MRI** for posterior/percreta depth; refer early to a **tertiary PAS center** with blood bank, ICU, Urology & Interventional Radiology!
+- **Red flags & escalation:** Schedule planned **elective Cesarean-hysterectomy at `34+0 to 35+6 wk`** (after steroids!) — **vertical midline skin incision**, **fundal/classical uterine incision ABOVE the placenta**, deliver baby, clamp cord, and **LEAVE THE PLACENTA IN SITU**!
+- **Common bedside mistakes:** **NEVER try to "peel off" or manually remove a stuck accreta placenta** in the OT — tearing through Nitabuch-less invasion unleashes **`3–5 L` hemorrhage within minutes!**
+- **Differential pearls:** **Accreta** (attaches to myometrium) · **Increta** (invades *into* myometrium) · **Percreta** (breaches serosa → **urinary bladder** → watch for **hematuria**!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  RF["Prior LSCS + Previa"] --> U["TVS Doppler / MRI\n(Lacunae / Loss clear zone)"] --> P["Planned LSCS-Hysterectomy\n34-35+6 wk\n(Leave placenta IN SITU!)"]
+```
 
 ---
 

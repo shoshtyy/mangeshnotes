@@ -149,6 +149,10 @@ Gynaecology is built on **anatomy**: blood supply, nerve supply, lymph drainage,
 
 ## 8. Uterine Artery (pp. 4-5)
 
+![[OBG-01-uterine-artery-lymphatics.svg]]
+*Uterine artery crossing **superior** to the ureter ("water under the bridge", `1.5–2 cm` lateral to cervix), normal AV-AF angles, lymphatic drainage, and epithelial linings/m/c cancers. Verified vector diagram.*
+
+
 - **Branch of the anterior division of the internal iliac artery** (the **posterior division supplies lower limb muscles**).
 
 **Structures supplied:**
@@ -182,6 +186,27 @@ Gynaecology is built on **anatomy**: blood supply, nerve supply, lymph drainage,
 > **"Water (ureter) under the bridge (uterine artery)": the bridge is the artery, and the water is the ureter flowing beneath it, 2 cm from the cervix.** Clamp the artery **hugging the uterus** to avoid clamping the ureter. **Uterine artery ligation in PPH: the ureter is at risk at the same site.**
 
 🩺 **Clinical importance:** this one fact explains why **ureteric injury is the commonest urological complication of hysterectomy**, and why **radical hysterectomy** requires **dissecting the ureter out of the tunnel** ([[OBG-04 - Types of Hysterectomy]], [[OBG-46 - Cancer Cervix]]). ➕ **Uterine artery embolisation** is a uterus-sparing treatment for **fibroids** and **PPH** because the **ovarian and vaginal arteries keep the pelvic organs alive** ([[OBG-26 - Fibroid]]).
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On every pelvic exam or OT scrub-in, mentally visualize the **uterine artery crossing the ureter `1.5–2 cm` lateral to the cervix** (*"water under the bridge"*) and confirm normal **anteverted–anteflexed (`AV-AF`)** position on bimanual exam — fixed retroversion hints at **endometriosis, PID, or malignancy**!
+- **First-step OT / clinic action:** During hysterectomy or radical pelvic surgery, **open the broad ligament retroperitoneally and visually trace the ureter** before clamping the infundibulopelvic (IP) or uterine vessels — blind clamping in a pool of blood causes classic ureteric injury!
+- **Red flags & escalation:** Post-op **flank pain, rising creatinine, fever, or watery vaginal leak** 3–10 days after pelvic surgery → suspect **ureteric injury / fistula** and order **CT urogram** immediately (don't blame "UTI" blindly!).
+- **Common bedside mistakes:** Forgetting that the **round ligament** carries a rare lymphatic channel from the **uterine fundus straight to the superficial inguinal nodes** (explains isolated groin metastases in fundal endometrial cancer!), and assuming the **ovary** drains to pelvic iliac nodes (**NO — para-aortic nodes at left renal vein level!**).
+- **Differential pearls:** **Upper 2/3 vagina + cervix** → **internal/external iliac & obturator nodes**; **lower 1/3 vagina + vulva** → **superficial inguinal nodes** (Cloquet node gateway!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  II["Internal Iliac (Ant. Div.)"] --> UA["Uterine Artery"]
+  UA -->|"Crosses SUPERIOR\n(1.5-2 cm lat. to cx)"| U["URETER\n(Water under Bridge!)"]
+  UA --> B["Supplies Uterus, Cervix,\nUpper Vagina + Tube/Ovary branch"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Barr body = X - 1** (female 1, male 0). **Male internal = SEED.** **Homologues: major-scrotum, minor-penile urethra, clitoris-penis, Bartholin-Cowper, Skene-prostate.** **Best sex test: karyotype.**

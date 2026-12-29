@@ -124,6 +124,10 @@ Androgens in females
 
 ## 3. Investigations: Serum Testosterone (flowchart reproduced)
 
+![[OBG-18-hirsutism-virilization.svg]]
+*Hirsutism (`mFG score`) vs. Virilization, **`T > 150–200` (ovary) vs. `DHEA-S > 700–800` (adrenal) vs. `17-OHP > 200` (NC-CAH)**, and management ladder. Verified vector diagram.*
+
+
 | **Serum testosterone** | **Meaning** |
 |---|---|
 | **<70 ng** | **Normal androgen levels** → **idiopathic hirsutism** |
@@ -204,6 +208,29 @@ Androgens in females
 > - **Flutamide** is **hepatotoxic**; **spironolactone** can cause **hyperkalaemia, menstrual irregularity, breast tenderness, postural hypotension**; **cyproterone** can cause **liver injury and depression** (and is often used in the OCP form). ➕
 > - **Metformin** helps only if there is **insulin resistance/PCOS**; it has only a **mild effect on hair.**
 > - **Treat the cause:** surgery for an androgen-secreting tumour; **glucocorticoids** for CAH; weight loss for PCOS. ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Score **terminal (dark, coarse) hair** across the **9 androgen-sensitive zones** (**modified Ferriman-Gallwey `mFG` score**: `≥ 8` white / `≥ 4–6` Asian) — differentiate true **hirsutism** from drug-induced **hypertrichosis** (*fine vellus hair everywhere: minoxidil, phenytoin, cyclosporine!*).
+- **First-step clinic action:** Check **early-morning follicular `17-OHP`, total testosterone, DHEA-S, TSH, and prolactin**. Remember **`total T > 150–200 ng/dL` → TVS/MRI ovary (Sertoli-Leydig!)**; **`DHEA-S > 700–800 µg/dL` → CT/MRI adrenal (adrenocortical carcinoma!)**.
+- **Red flags & escalation:** **Rapidly progressing virilization over months** (**clitoromegaly, deepening voice, frontal balding, muscle bulk**) = **androgen-secreting tumor until proven otherwise** — urgent imaging!
+- **Common bedside mistakes:** Judging **anti-androgen hair response at 4 weeks** (hair cycle takes **`≥ 6 months`** to show visible thinning — counsel patience upfront and pair with **laser/electrolysis**!), OR prescribing **spironolactone/finasteride/flutamide WITHOUT reliable contraception** (**feminizes a male fetus!**).
+- **Differential pearls:** **Mild ↑ T + long-standing slow course since teens** → **PCOS (m/c!)**; **Early-AM `17-OHP > 200 ng/dL`** → **non-classical CAH** (confirm with ACTH-stim `17-OHP > 1,000`!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  H["Hirsutism / Virilization"] --> T{"Check T & DHEA-S & 17-OHP"}
+  T -- "T > 150-200" --> OV["Ovarian Tumor (TVS/MRI)"]
+  T -- "DHEA-S > 700-800" --> AD["Adrenal Tumor (CT/MRI)"]
+  T -- "17-OHP > 200" --> CA["NC-CAH (ACTH stim!)"]
+  T -- "Mild / Normal" --> PC["PCOS -> COCP ± Spiro (+contra!)"]
+```
 
 ---
 

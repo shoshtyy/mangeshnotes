@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Antepartum Hemorrhage (APH) — Never Mix These 3 Up!</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Placenta Previa vs. Abruptio Placenta vs. Vasa Previa — Classic Bedside Triad (OBG-86 &amp; OBG-87)</text>
+
+  <!-- 3 Columns -->
+  <!-- Previa -->
+  <rect x="35" y="102" width="365" height="440" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="102" width="365" height="48" rx="14" fill="#2563EB"/>
+  <rect x="35" y="134" width="365" height="16" fill="#2563EB"/>
+  <text x="217" y="134" text-anchor="middle" fill="#FFFFFF" font-size="18.5" font-weight="700">PLACENTA PREVIA</text>
+  <text x="55" y="182" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#1D4ED8">Bleeding:</tspan> <tspan font-weight="700">PAINLESS</tspan>, bright red</text>
+  <text x="55" y="212" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#1D4ED8">Onset:</tspan> Sudden, unprovoked, recurrent</text>
+  <text x="55" y="242" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#1D4ED8">Uterus:</tspan> <tspan font-weight="700">SOFT, non-tender, relaxed</tspan></text>
+  <text x="55" y="272" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#1D4ED8">Fetal heart:</tspan> Usually <tspan font-weight="700">NORMAL</tspan></text>
+  <text x="55" y="302" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#1D4ED8">Head:</tspan> High floating / malpresentation</text>
+  <text x="55" y="332" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#1D4ED8">Shock:</tspan> Matches visible blood loss</text>
+  <text x="55" y="362" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#1D4ED8">Top Risk:</tspan> <tspan font-weight="700">Prior LSCS</tspan> · D&amp;C · Twins</text>
+  <rect x="52" y="390" width="330" height="132" rx="10" fill="#EFF6FF"/>
+  <text x="217" y="418" text-anchor="middle" fill="#1E40AF" font-size="14" font-weight="700">GOLD STD Dx: TVS Ultrasound!</text>
+  <text x="217" y="444" text-anchor="middle" fill="#DC2626" font-size="14" font-weight="700">🚫 NO DIGITAL PV EXAM EVER!</text>
+  <text x="217" y="470" text-anchor="middle" fill="#1E3A8A" font-size="13">Mild &lt;37w: Macafee &amp; Johnson expect.</text>
+  <text x="217" y="492" text-anchor="middle" fill="#1E3A8A" font-size="13">Delivery: Elective LSCS (36–37+6 wk)</text>
+  <text x="217" y="512" text-anchor="middle" fill="#1E3A8A" font-size="12">(Low-lying &gt;2 cm from os → trial VD OK)</text>
+
+  <!-- Abruption -->
+  <rect x="417" y="102" width="365" height="440" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="417" y="102" width="365" height="48" rx="14" fill="#DC2626"/>
+  <rect x="417" y="134" width="365" height="16" fill="#DC2626"/>
+  <text x="600" y="134" text-anchor="middle" fill="#FFFFFF" font-size="18.5" font-weight="700">ABRUPTIO PLACENTA</text>
+  <text x="437" y="182" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#B91C1C">Bleeding:</tspan> <tspan font-weight="700">PAINFUL</tspan>, dark / concealed</text>
+  <text x="437" y="212" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#B91C1C">Onset:</tspan> Sudden continuous abdo pain</text>
+  <text x="437" y="242" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#B91C1C">Uterus:</tspan> <tspan font-weight="700">WOODY HARD, tender, tense</tspan></text>
+  <text x="437" y="272" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#B91C1C">Fetal heart:</tspan> <tspan font-weight="700">Distressed / ABSENT (IUD)</tspan></text>
+  <text x="437" y="302" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#B91C1C">Fundal height:</tspan> ↑↑ rising (concealed!)</text>
+  <text x="437" y="332" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#B91C1C">Shock:</tspan> <tspan font-weight="700">WORSE than visible loss!</tspan></text>
+  <text x="437" y="362" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#B91C1C">Top Risk:</tspan> <tspan font-weight="700">HTN / PE (#1!)</tspan> · Trauma · Cocaine</text>
+  <rect x="434" y="390" width="330" height="132" rx="10" fill="#FEF2F2"/>
+  <text x="600" y="418" text-anchor="middle" fill="#991B1B" font-size="14" font-weight="700">Dx is CLINICAL (USG misses ~50%!)</text>
+  <text x="600" y="444" text-anchor="middle" fill="#7F1D1D" font-size="13">Complications: <tspan font-weight="700">DIC</tspan> · AKI · Couvelaire</text>
+  <text x="600" y="470" text-anchor="middle" fill="#7F1D1D" font-size="13">Fetus alive + distress → <tspan font-weight="700">STAT LSCS!</tspan></text>
+  <text x="600" y="492" text-anchor="middle" fill="#7F1D1D" font-size="13">Fetus dead (IUD) → <tspan font-weight="700">ARM + Vaginal deliv.</tspan></text>
+  <text x="600" y="512" text-anchor="middle" fill="#7F1D1D" font-size="12">(Check DIC labs + Blood + Anti-D if Rh−!)</text>
+
+  <!-- Vasa Previa -->
+  <rect x="800" y="102" width="365" height="440" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="800" y="102" width="365" height="48" rx="14" fill="#7C3AED"/>
+  <rect x="800" y="134" width="365" height="16" fill="#7C3AED"/>
+  <text x="982" y="134" text-anchor="middle" fill="#FFFFFF" font-size="18.5" font-weight="700">VASA PREVIA 🚨</text>
+  <text x="820" y="182" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#6D28D9">Bleeding:</tspan> <tspan font-weight="700">PAINLESS</tspan> at <tspan font-weight="700">ROM!</tspan></text>
+  <text x="820" y="212" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#6D28D9">Source:</tspan> <tspan font-weight="700">FETAL blood vessels!</tspan></text>
+  <text x="820" y="242" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#6D28D9">Uterus:</tspan> Soft, non-tender</text>
+  <text x="820" y="272" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#6D28D9">Fetal heart:</tspan> <tspan font-weight="700">SUDDEN BRADY / SINUSOIDAL</tspan></text>
+  <text x="820" y="302" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#6D28D9">Mom vitals:</tspan> <tspan font-weight="700">COMPLETELY NORMAL!</tspan></text>
+  <text x="820" y="332" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#6D28D9">Top Risk:</tspan> Velamentous cord · Bilobed /</text>
+  <text x="820" y="356" fill="#1E293B" font-size="14.5">  Succenturiate placenta · IVF</text>
+  <rect x="817" y="390" width="330" height="132" rx="10" fill="#F5F3FF"/>
+  <text x="982" y="418" text-anchor="middle" fill="#5B21B6" font-size="14" font-weight="700">Lab Test: APT TEST (Alkali Denat.)</text>
+  <text x="982" y="444" text-anchor="middle" fill="#4C1D95" font-size="13">Pink = FETAL HbF (resistant to NaOH!)</text>
+  <text x="982" y="466" text-anchor="middle" fill="#4C1D95" font-size="13">Brown/yellow = Maternal HbA</text>
+  <text x="982" y="492" text-anchor="middle" fill="#6D28D9" font-size="13.5" font-weight="700">Dx antenatally: TVS Color Doppler</text>
+  <text x="982" y="512" text-anchor="middle" fill="#6D28D9" font-size="12.5" font-weight="700">Rx: Elective LSCS 34–36 wk (STAT if bleed!)</text>
+
+  <!-- Bottom Golden Rule -->
+  <rect x="35" y="566" width="1130" height="80" rx="12" fill="#0F172A"/>
+  <text x="600" y="598" text-anchor="middle" fill="#FDE047" font-size="16.5" font-weight="700">🚨 FIRST RULE OF EVERY APH (&gt; 20–28 wk):  DO AN ULTRASOUND FIRST — NEVER PUT A FINGER IN THE VAGINA!</text>
+  <text x="600" y="627" text-anchor="middle" fill="#E2E8F0" font-size="14">Always establish 2 wide-bore IVs · Group &amp; Crossmatch · CBC/Coag · Continuous CTG · Anti-D within 72 hr if Rh-negative!</text>
+</svg>

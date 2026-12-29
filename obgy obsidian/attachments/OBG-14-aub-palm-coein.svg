@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Abnormal Uterine Bleeding (AUB) — PALM-COEIN &amp; Treatment</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Structural vs. Non-Structural Causes · Workup Cutoffs · Medical &amp; Surgical Ladder (OBG-14)</text>  <rect x="35" y="100" width="550" height="295" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#DC2626"/>
+  <rect x="35" y="126" width="550" height="14" fill="#DC2626"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">PALM — STRUCTURAL (Seen on Imaging / Histology!)</text>
+  <text x="58" y="170" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#DC2626" font-size="18">P</tspan>  <tspan font-weight="700">Polyp</tspan> (endometrial/cervical) → <tspan font-weight="700">Hysteroscopy</tspan></text>
+  <text x="58" y="210" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#DC2626" font-size="18">A</tspan>  <tspan font-weight="700">Adenomyosis</tspan> (globular boggy tender uterus)</text>
+  <text x="58" y="250" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#DC2626" font-size="18">L</tspan>  <tspan font-weight="700">Leiomyoma</tspan> (submucosal = worst bleed! FIGO 0–8)</text>
+  <text x="58" y="290" fill="#1E293B" font-size="15"><tspan font-weight="700" fill="#DC2626" font-size="18">M</tspan>  <tspan font-weight="700">Malignancy &amp; Hyperplasia</tspan> (rule out ≥40–45 yr!)</text>
+  <rect x="55" y="318" width="510" height="58" rx="10" fill="#FEF2F2"/>
+  <text x="310" y="343" text-anchor="middle" fill="#991B1B" font-size="13.5" font-weight="700">WHO NEEDS ENDOMETRIAL BIOPSY (Pipelle)?</text>
+  <text x="310" y="363" text-anchor="middle" fill="#7F1D1D" font-size="12.5">ALL ≥ 45 yr · &lt;45 yr if obese / PCOS / unopposed E2 / failed Rx</text>
+  <rect x="615" y="100" width="550" height="295" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="615" y="126" width="550" height="14" fill="#2563EB"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">COEIN — NON-STRUCTURAL (Normal USG!)</text>
+  <text x="638" y="168" fill="#1E293B" font-size="14.5"><tspan font-weight="700" fill="#2563EB" font-size="18">C</tspan>  <tspan font-weight="700">Coagulopathy</tspan> (vWD m/c in teen HMB!)</text>
+  <text x="638" y="206" fill="#1E293B" font-size="14.5"><tspan font-weight="700" fill="#2563EB" font-size="18">O</tspan>  <tspan font-weight="700">Ovulatory dysfunction</tspan> (PCOS · Thyroid · PRL · Perimen.)</text>
+  <text x="638" y="244" fill="#1E293B" font-size="14.5"><tspan font-weight="700" fill="#2563EB" font-size="18">E</tspan>  <tspan font-weight="700">Endometrial</tspan> (primary local — ↑PGE2/↓PGF2α)</text>
+  <text x="638" y="282" fill="#1E293B" font-size="14.5"><tspan font-weight="700" fill="#2563EB" font-size="18">I</tspan>   <tspan font-weight="700">Iatrogenic</tspan> (Cu-IUD · Anticoagulants · Tamoxifen)</text>
+  <text x="638" y="320" fill="#1E293B" font-size="14.5"><tspan font-weight="700" fill="#2563EB" font-size="18">N</tspan>  <tspan font-weight="700">Not otherwise classified</tspan> (AVM · Isthmocele!)</text>
+  <rect x="635" y="336" width="510" height="40" rx="10" fill="#EFF6FF"/>
+  <text x="890" y="361" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="700">ALWAYS RULE OUT PREGNANCY (β-hCG!) FIRST in reproductive age!</text>
+  <rect x="35" y="415" width="1130" height="150" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="415" width="1130" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="441" width="1130" height="14" fill="#0D9488"/>
+  <text x="600.0" y="442" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">MANAGEMENT LADDER — CHRONIC HMB (Fertility vs. Completed Family!)</text>
+  <text x="60" y="482" fill="#0F766E" font-size="14" font-weight="700">1. FIRST-LINE MEDICAL (Most Effective!):</text>
+  <text x="415" y="482" fill="#1E293B" font-size="13.5"><tspan font-weight="700">LNG-IUS (Mirena!)</tspan> — cuts loss ~90%! (Not if wants preg. now)</text>
+  <text x="60" y="510" fill="#0F766E" font-size="14" font-weight="700">2. NON-HORMONAL / FERTILITY-SAFE:</text>
+  <text x="415" y="510" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Tranexamic acid</tspan> (~50% ↓) · <tspan font-weight="700">NSAIDs</tspan> (Mefenamic acid ~30% ↓) · COCPs · Progestins</text>
+  <text x="60" y="538" fill="#0F766E" font-size="14" font-weight="700">3. ACUTE HEAVY / SURGICAL:</text>
+  <text x="415" y="538" fill="#1E293B" font-size="13.5">Acute: <tspan font-weight="700">IV Conj. Estrogen 25 mg</tspan> / High-dose COCP / Balloon · Chronic fail: Ablation / Hysterectomy</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">INITIAL WORKUP ORDER: 1. Urine β-hCG → 2. CBC + TSH (+ Coags if teen!) → 3. TVS (± SIS) → 4. Endometrial Biopsy!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">m/c cause of PMB (postmenopausal bleeding) = Atrophic endometrium (rule out Endometrial Ca FIRST — ET &gt; 4 mm → biopsy!)</text>
+</svg>

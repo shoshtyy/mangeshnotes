@@ -45,6 +45,10 @@ In [[OBG-52 - Teratogenic Exposure of Fetus]] you learnt *how* harmful exposures
 
 ## 2. Antibiotics (p. 368)
 
+![[OBG-69-drugs-pregnancy.svg]]
+*Safe vs. avoid quick-reference grid for antibiotics, anticoagulants (LMWH/UFH/Warfarin), and anti-epileptics (Levetiracetam/Lamotrigine vs. Valproate). Verified vector diagram.*
+
+
 ### 2.1 The book's classification
 
 > [!abstract] Antibiotics in pregnancy (book)
@@ -207,6 +211,27 @@ In [[OBG-52 - Teratogenic Exposure of Fetus]] you learnt *how* harmful exposures
 > - **Eclampsia is *not* epilepsy**: the drug of choice for **eclamptic seizures is MgSO₄**, not an AED (see [[OBG-77 - Pregnancy Induced Hypertension Part 3]]).
 > - ➕ Pregnancy changes AED levels (↑ clearance, ↓ protein binding): **lamotrigine levels fall markedly**; monitor levels/seizure frequency.
 > - ➕ **Breast-feeding is generally safe** with most AEDs.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Always double-check **4 high-stakes drug classes** before signing any obstetric prescription chart: **antibiotics, anticoagulants, antihypertensives, and anti-epileptics** — one careless substitution (e.g., ACEi or doxycycline) causes avoidable fetal harm.
+- **First-step clinic action:** Default to pregnancy-proven safe choices: **beta-lactams/cephalosporins/azithromycin/nitrofurantoin** (avoid nitrofurantoin near term if G6PD deficiency!), **LMWH** for VTE prophylaxis/treatment, **labetalol/nifedipine/methyldopa** for HTN, and **levetiracetam/lamotrigine** for epilepsy.
+- **Red flags & escalation:** Pregnant patient with **mechanical heart valve** on warfarin — do NOT switch recklessly without Hematology + Cardiology co-management (`≤ 5 mg/day` warfarin vs. adjusted-dose LMWH with **anti-Xa monitoring**!). Any woman on **anti-epileptics** needs **high-dose folic acid (`4–5 mg/day`)** and a detailed anomaly scan + fetal echo.
+- **Common bedside mistakes:** Forgetting to **switch LMWH to UFH near delivery (`36–37 wk`)** (or holding **prophylactic LMWH 12 hr / therapeutic LMWH 24 hr** before neuraxial epidural/spinal anesthesia → spinal epidural hematoma!), or prescribing **TMP-SMX** in T1 (folate antagonist → NTD) or late T3 (**kernicterus**).
+- **Differential pearls:** **DOACs** (rivaroxaban, apixaban, dabigatran) **cross the placenta — AVOID throughout pregnancy**; **heparins (UFH/LMWH)** do **NOT** cross the placenta (safe for fetus!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D["Key Switches in Pregnancy"] --> AB["Safe Abx: Beta-lactams / Macrolides\nAvoid: Tetra / FQ / AG / TMP-SMX(T1,3)"]
+  D --> AC["Clot: LMWH (DOC) · UFH near term\nAvoid Warfarin 6-12w & DOACs"]
+  D --> AE["Seizure: Levetiracetam / Lamotrigine\nAvoid Valproate!"]
+```
 
 ---
 

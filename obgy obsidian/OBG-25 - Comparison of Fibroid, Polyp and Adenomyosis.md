@@ -46,6 +46,10 @@ This chapter is **one big comparison table**, so the best way to learn it is **r
 
 ## 1. The Comparison Table (printed pp. 122-125)
 
+![[OBG-25-fibroid-polyp-adenomyosis.svg]]
+*3-way clinical comparison of **Fibroid vs. Adenomyosis vs. Endometrial Polyp**, FIGO `0–8` fibroid locations & degenerations. Verified vector diagram.*
+
+
 ### 1.1 Introduction and incidence (p. 122)
 
 | | **Fibroid** | **Polyp** | **Adenomyosis** |
@@ -203,6 +207,27 @@ AUB → UPT (urine pregnancy test) + TVS (transvaginal sonography)
 | **IOC** | TVS (submucous: hysteroscopy) | Hysteroscopy | TVS/MRI (TZ ≥12 mm) |
 | **Gold standard** | - | - | HPE |
 | **Treatment** | Observe / drugs / myomectomy / hysterectomy | Hysteroscopic polypectomy | TAH (Mirena if refuses) |
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Put the **bimanual hand right on the uterus** and distinguish all 3 in 5 seconds: **firm, irregular, knobbly, painless** = **Fibroid**; **globular, boggy, symmetrically enlarged, TENDER (`≤ 12 wk`)** = **Adenomyosis**; **normal uterus + intermenstrual/post-coital spotting** = **Polyp**!
+- **First-step clinic action:** Order **TVS** first; add **Saline Infusion Sonography (SIS)** to clearly outline **intracavitary polyps vs. submucosal fibroids (`FIGO 0–2`)**, and **Pelvic MRI** when you need the **junctional zone (`> 12 mm` = Adenomyosis!)** or pre-myomectomy mapping!
+- **Red flags & escalation:** **Endometrial polyp in a postmenopausal woman or Tamoxifen user** carries **~3–5% malignancy risk** — **always remove by hysteroscopic polypectomy** and send for **histopathology** (never blind avulsion, which misses the stalk!).
+- **Common bedside mistakes:** Treating **heavy bleeding from a polyp or submucosal fibroid** indefinitely with **oral progestins/TXA** without ever looking inside the cavity with **SIS or hysteroscopy**!
+- **Differential pearls:** **Fibroid** → nulliparous `30–40 yr`; **Adenomyosis** → multiparous `40–50 yr` (`HMB + severe dysmenorrhea`); **Polyp** → **IMB / PMB** (often painless!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  U["Uterine Mass / AUB"] --> F["Fibroid: Irregular, firm,\npainless (Nullip. 30-40y)"]
+  U --> A["Adenomyosis: Globular, boggy,\ntender (Multip. 40-50y)"]
+  U --> P["Polyp: Normal uterus +\nIMB/PMB (Hyst. polypectomy)"]
+```
 
 ---
 

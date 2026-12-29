@@ -85,6 +85,10 @@ source: Marrow OBG Ed8 Vol 2, pp. 335-341
 
 ## 4. First-Trimester Screening
 
+![[OBG-63-nt-midsagittal.png]]
+*FMF 11–13 wk **midsagittal NT view** showing detectable early CNS & facial anomalies (open spina bifida, Dandy-Walker, cleft lip/palate, holoprosencephaly). Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Potentially_Detectable_Anomalies_(Midsagittal_View_for_measurement_of_Nuchal_Translucency).png).*
+
+
 *Book: pp. 336-338*
 
 **Period of gestation: 11-13 weeks + 6 days; CRL: 45 mm to 84 mm** (the scan window in [[OBG-61 - Ultrasound in Pregnancy Part 1]]).
@@ -172,6 +176,10 @@ source: Marrow OBG Ed8 Vol 2, pp. 335-341
 ---
 
 ## 5. Second-Trimester Screening
+
+![[OBG-63-aneuploidy-screening.svg]]
+*Combined & Quad test arrow matrix (**Down T21 `"HI!"`** vs. **Edwards T18** vs. **Patau T13** vs. **Open NTD**) + CVS/Amnio/PUBS timing. Verified vector diagram.*
+
 
 *Book: p. 338*
 
@@ -353,6 +361,28 @@ source: Marrow OBG Ed8 Vol 2, pp. 335-341
 **➕ Beyond the book:** Cordocentesis also allows **intrauterine transfusion**, **rapid karyotype**, and testing for **fetal infection or thrombocytopenia (NAIT)**.
 
 **Note (book): the most common heart defect in Down syndrome is the endocardial cushion defect > VSD > ASD.**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Every patient gets confused between a **screening test** (gives a probability!) and a **diagnostic test** (gives a definitive karyotype!) — explain clearly upfront that even **NIPT (`cfDNA`, >99% sensitive for T21)** is still a **screening test**.
+- **First-step clinic action:** Offer **1st-trimester combined screen (`11–13+6 wk`: NT + free β-hCG + PAPP-A)** as the preferred universal screen; if she presents late (`15–20 wk`), offer the **Quadruple test** (`MSAFP + uE3 + hCG + Inhibin A`). Always verify **CRL (`45–84 mm`)** for valid NT measurement!
+- **Red flags & escalation:** **Thickened NT (`≥ 3.0–3.5 mm`)**, absent nasal bone, or screen-positive risk (`> 1:250`) → refer urgently to **Fetal Medicine** for **CVS (`10–13 wk`)** or **Amniocentesis (`15–20 wk`)** (+ **fetal echo** even if karyotype is normal, as thick NT predicts CHDs!).
+- **Common bedside mistakes:** **NEVER terminate a pregnancy solely on an abnormal NT, Quad screen, or positive NIPT** — always confirm invasively (`CVS / Amnio`)! Also avoid **early amniocentesis (`< 15 wk`)** (clubfoot/limb defects) and **CVS `< 10 wk`** (oromandibular/limb reduction defects!).
+- **Differential pearls:** Down syndrome (`T21`) **Quad mnemonic `"HI!"`**: **H**CG **↑**, **I**nhibin A **↑**, while AFP **↓**, uE3 **↓**; **Edwards (`T18`)** pulls **everything ↓** (AFP, uE3, hCG, Inhibin A all low/normal).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  A["11-13+6 wk Combined Screen\n(NT + PAPP-A + β-hCG)"] --> R{"Risk?"}
+  R -- "Low" --> Q["Routine Care"]
+  R -- "High" --> N["NIPT (>99% sens.) OR\nConfirm: CVS (10-13w) / Amnio (15-20w)"]
+  N --> P["Never terminate on screen/NIPT alone!"]
+```
 
 ---
 

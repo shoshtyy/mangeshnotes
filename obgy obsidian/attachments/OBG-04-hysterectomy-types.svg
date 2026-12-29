@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Types of Hysterectomy — Querleu-Morrow &amp; Clamp Order</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Simple vs. Modified Radical vs. Radical · Routes · Most Common Complication (OBG-04)</text>  <rect x="35" y="100" width="1130" height="275" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="1130" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="1130" height="14" fill="#2563EB"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">COMPARISON OF HYSTERECTOMY TYPES (What Is Removed?)</text>
+  <text x="58" y="168" fill="#1E40AF" font-size="13.5" font-weight="700">TYPE (Piver / Q-M)</text>
+  <text x="315" y="168" fill="#1E40AF" font-size="13.5" font-weight="700">UTERINE ARTERY CUT</text>
+  <text x="530" y="168" fill="#1E40AF" font-size="13.5" font-weight="700">PARAMETRIUM &amp; VAGINA</text>
+  <text x="860" y="168" fill="#1E40AF" font-size="13.5" font-weight="700">TYPICAL INDICATION</text>
+  <line x1="55" y1="178" x2="1145" y2="178" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="210" fill="#1E293B" font-size="13.5" font-weight="700">Type I (A) — Extrafascial</text>
+  <text x="315" y="210" fill="#1E293B" font-size="13">Medial to ureter</text>
+  <text x="530" y="210" fill="#1E293B" font-size="13">NO parametrium · NO cuff</text>
+  <text x="860" y="210" fill="#0F766E" font-size="13" font-weight="700">Benign / Ca Cervix IA1 (no LVSI)</text>
+  <rect x="50" y="226" width="1100" height="44" rx="6" fill="#EFF6FF"/>
+  <text x="58" y="253" fill="#1E293B" font-size="13.5" font-weight="700">Type II (B) — Modified Radical</text>
+  <text x="315" y="253" fill="#1E293B" font-size="13">AT ureter (ureter unroofed)</text>
+  <text x="530" y="253" fill="#1E293B" font-size="13">Medial 1/2 parametrium · 1–2 cm cuff</text>
+  <text x="860" y="253" fill="#D97706" font-size="13" font-weight="700">Ca Cervix IA1 (+LVSI) / IA2</text>
+  <text x="58" y="295" fill="#1E293B" font-size="13.5" font-weight="700">Type III (C) — Radical (Wertheim)</text>
+  <text x="315" y="295" fill="#DC2626" font-size="13" font-weight="700">AT origin (internal iliac!)</text>
+  <text x="530" y="295" fill="#1E293B" font-size="13">FULL parametrium (pelvic wall) · 2–3 cm</text>
+  <text x="860" y="295" fill="#DC2626" font-size="13" font-weight="700">Ca Cervix IB1–IB2, IIA1!</text>
+  <rect x="50" y="310" width="1100" height="44" rx="6" fill="#FEF2F2"/>
+  <text x="58" y="337" fill="#1E293B" font-size="13.5" font-weight="700">Subtotal / Supracervical</text>
+  <text x="315" y="337" fill="#1E293B" font-size="13">Corpus only (cervix left!)</text>
+  <text x="530" y="337" fill="#1E293B" font-size="13">Fastest in severe PPH / dense adhesions</text>
+  <text x="860" y="337" fill="#7F1D1D" font-size="13" font-weight="700">Keep doing Pap smears!</text>
+  <rect x="35" y="395" width="555" height="175" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="395" width="555" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="421" width="555" height="14" fill="#0D9488"/>
+  <text x="312.5" y="422" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">ORDER OF CLAMPING — ABDOMINAL (Top → Bottom)</text>
+  <text x="58" y="462" fill="#1E293B" font-size="14">1. <tspan font-weight="700">Round ligament</tspan> (opens broad ligament)</text>
+  <text x="58" y="488" fill="#1E293B" font-size="14">2. <tspan font-weight="700">IP ligament</tspan> (BSO) OR <tspan font-weight="700">Ovarian + Tube</tspan> (keep ovary!)</text>
+  <text x="58" y="514" fill="#1E293B" font-size="14">3. <tspan font-weight="700">Uterine artery</tspan> (after bladder pushed down!)</text>
+  <text x="58" y="540" fill="#1E293B" font-size="14">4. <tspan font-weight="700">Mackenrodt (cardinal) + Uterosacral</tspan> → Vault</text>
+  <rect x="610" y="395" width="555" height="175" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="610" y="395" width="555" height="40" rx="14" fill="#DC2626"/>
+  <rect x="610" y="421" width="555" height="14" fill="#DC2626"/>
+  <text x="887.5" y="422" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">ROUTES &amp; ORDER — VAGINAL (Bottom → Top!)</text>
+  <text x="633" y="462" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#16A34A">Best route overall:</tspan> <tspan font-weight="700">VAGINAL (VH)</tspan> (least morbidity!)</text>
+  <text x="633" y="488" fill="#1E293B" font-size="14">• Clamp order (REVERSE!): <tspan font-weight="700">Uterosacral → Cardinal →</tspan></text>
+  <text x="652" y="512" fill="#1E293B" font-size="14"><tspan font-weight="700">Uterine → Ovarian + Round</tspan></text>
+  <text x="633" y="540" fill="#991B1B" font-size="13.5" font-weight="700">• m/c post-Radical complication: BLADDER ATONY (hypogastric n.!)</text>
+  <rect x="35" y="588" width="1130" height="66" rx="12" fill="#0F172A"/>
+  <text x="600" y="618" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">ALWAYS OPEN THE BROAD LIGAMENT &amp; PUSH THE BLADDER DOWN BEFORE CLAMPING THE UTERINE ARTERY (Saves Bladder + Ureter!)</text>
+  <text x="600" y="643" text-anchor="middle" fill="#E2E8F0" font-size="13">Radical hysterectomy Type III C1 = Nerve-sparing (preserves bladder function) vs. C2 = Non-nerve-sparing</text>
+</svg>

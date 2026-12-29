@@ -39,6 +39,10 @@ The cervix and vagina carry **some of the highest-yield anatomy in gynaecology**
 
 ## 1. Cervix (pp. 12-14)
 
+![[OBG-03-cervix-tz-cruk.png]]
+*Cervical **transformation zone (TZ)** — junction of columnar endocervix and squamous ectocervix where almost all CIN and squamous carcinoma originate. Source: [Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Diagram_showing_the_transformation_zone_on_the_cervix_CRUK_375.svg).*
+
+
 ### 1.1 Composition
 - **Major component: collagen (connective tissue).**
 - **10-15%: smooth muscle fibres.**
@@ -185,6 +189,26 @@ The cervix and vagina carry **some of the highest-yield anatomy in gynaecology**
 > **"Superficial = Super-oestrogen (pink, pyknotic); Intermediate = Intermediate hormone = progesterone (blue, small nucleus); Parabasal = no hormone (blue, big nucleus, hazy)."** **Menopause or hypo-oestrogenic states show parabasal cells**; **late proliferative/pre-ovulatory phase shows superficial cells**; **luteal phase shows intermediate cells** (used in tests for ovulation: [[OBG-36 - Female Infertility Part 1]]).
 
 🩺 **Clinical importance:** the **sampling site (lateral wall, upper third)** is **not** the one used for the **Pap smear** (which samples the **transformation zone**: [[OBG-44 - CIN Part 1]]).
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On **per-speculum (`P/S`) exam**, always locate the **squamocolumnar junction (SCJ) / transformation zone (TZ)** — this is where **almost all cervical dysplasia (CIN) and squamous cancer begin**! Younger women have an **evertedTZ ("ectropion")** that bleeds lightly post-coitally and looks beefy red (benign — don't panic-cauterize before doing a Pap/HPV check!).
+- **First-step clinic action:** Always evaluate **vaginal pH** using narrow-range pH paper on the **lateral vaginal wall** (avoid cervical mucus, which is alkaline, and avoid pooling blood!). Normal reproductive-age pH = **`3.8–4.5`** (maintained by *Lactobacillus* turning estrogen-driven glycogen into lactic acid).
+- **Red flags & escalation:** **Post-coital bleeding, friable exophytic cervical lesion, or irregular blood-tinged watery discharge** → perform **biopsy directly** — **DO NOT rely on a reassuring Pap smear alone** to exclude invasive cancer on a visible lesion!
+- **Common bedside mistakes:** Expecting a Pap smear to show **intermediate/superficial cells** in a **postmenopausal** woman — estrogen loss shifts the epithelium to **parabasal cells** and raises **vaginal pH > 5.0** (causing atrophic vaginitis and recurrent UTIs!).
+- **Differential pearls:** **Postmenopausal / prepubertal pH ≈ 6–7** (thin epithelium, zero glycogen → prone to non-specific/gonococcal infection in kids!); **Reproductive pH = 3.8–4.5**; **Pregnancy** = most acidic (`~3.5–4.0`) yet highest **Candida** risk!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  E["Estrogen"] --> G["Glycogen in\nSquam. Epithelium"] --> L["Lactobacillus"] --> LA["Lactic Acid\npH 3.8-4.5 (Repro!)"]
+  TZ["SCJ / Transformation Zone"] --> C["Site of CIN & SCC"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Cervix:** mostly **collagen** (10-15% smooth muscle); effacement = collagen breakdown + water. **Endocervix = columnar, red, supravaginal; exocervix = squamous, pink, portio vaginalis.** **Ectropion = red epithelium outside the os; physiological; common in pregnancy; post-coital bleeding; no biopsy.**

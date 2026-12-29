@@ -41,6 +41,10 @@ Contraception is a **guaranteed several-marks topic** in every NEET-PG/INI-CET p
 
 ## 1. Mechanism of Action: Master Table (p. 203)
 
+![[OBG-39-contraception-mec-ec.svg]]
+*Contraception overview: MOAs, **Emergency Contraception ranking (`Cu-IUD > Ulipristal > LNG`)**, **WHO MEC-4 absolute CIs** & tubal ligation methods. Verified vector diagram.*
+
+
 | **Contraceptive** | **Main mechanism** | **Other mechanism(s)** |
 |---|---|---|
 | **1. OCPs (E + P)** | **Anovulation (↓FSH >>> ↓LH)** | **Thicker cervical mucus; thinning of the endometrium; ↓tubal motility** |
@@ -285,6 +289,27 @@ Mnemonic in the book: **"Banks have various schemes to provide home loans during
 
 > [!tip] Memorization tip
 > **Implanon = 1 rod, etonogestrel (the active metabolite of desogestrel), 3 years, non-dominant arm, failure 0.1% (the most effective reversible method).** **Nexplanon = Implanon but radiopaque (shows on X-ray).** **Irregular bleeding is the commonest reason to remove it.**
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Match contraception to **safety FIRST (`WHO MEC 1–4`)** — ask **6 rapid screening questions** before prescribing **COCPs**: *Migraine WITH aura? Smoker `≥ 35 yr`? Prior VTE/DVT/PE? Breast cancer? Severe HTN (`≥160/100`)? Breastfeeding `< 6 wk`?* — ANY "YES" = **`MEC-4` (DO NOT GIVE COCPs!)**.
+- **First-step clinic action:** Counsel **LARC (`Long-Acting Reversible Contraception`) first** for highest real-world success (**`Nexplanon` implant `0.05%` · `LNG-IUS` `0.2%` · `Cu-T 380A` `0.6–0.8%`**, lasts **`10 years`!**). Remind COCP starters about **non-contraceptive bonuses** (*↓ ovarian, endometrial & colorectal cancer + ↓ acne/PID/anemia!*).
+- **Red flags & escalation:** **Missing strings on an IUD check** → **DO NOT assume it fell out!** Order **pregnancy test + TVS** (then X-ray abdomen if uterus empty → rule out **uterine perforation / ectopic migration**!).
+- **Common bedside mistakes:** Confusing **Cu-IUD** (can *worsen* heavy periods/cramps!) with **LNG-IUS `Mirena`** (**shrinks heavy bleeding by ~90%** — ideal for HMB/adenomyosis/endometrial protection!). Also **avoid enzyme-inducing AEDs (phenytoin, carbamazepine) + rifampicin** with COCPs (**use IUD or DMPA!**).
+- **Differential pearls:** **Most effective reversible method = Etonogestrel Implant (`Nexplanon`)**; **WHO MEC 1–2 = SAFE**; **MEC 3 = Avoid unless no alternative**; **MEC 4 = ABSOLUTELY CONTRAINDICATED**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  C["Contraception Check"] --> M["WHO MEC 1-2: SAFE"]
+  C --> M4["MEC 4 (NO COCP!): Migraine w/ aura ·\n≥35y Smoker · VTE · Breast Ca · BF <6w"]
+  M --> L["Best LARC: Nexplanon (0.05%)\n-> LNG-IUS -> Cu-T 380A"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Mechanisms:** **OCP: anovulation (↓FSH >>> ↓LH);** **POP: thick cervical mucus;** **implant/DMPA/desogestrel POP: anovulation;** **Cu-IUCD: prevents fertilisation (inflammatory reaction);** **Mirena: prevents implantation;** **Centchroman: endometrium out of phase.**

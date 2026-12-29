@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Pregnancy Basics — EDD Rules, GTPAL &amp; IUD Signs</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Naegele's Rule · Dating Hierarchy · Obstetric Score · Fundal Height (OBG-57 &amp; OBG-58)</text>
+
+  <!-- Card 1: EDD -->
+  <rect x="35" y="102" width="365" height="260" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="102" width="365" height="44" rx="14" fill="#2563EB"/>
+  <rect x="35" y="130" width="365" height="16" fill="#2563EB"/>
+  <text x="217" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">NAEGELE'S RULE (EDD)</text>
+  <rect x="55" y="164" width="325" height="46" rx="8" fill="#EFF6FF"/>
+  <text x="217" y="193" text-anchor="middle" fill="#1E40AF" font-size="16" font-weight="700">EDD = LMP + 9 mo + 7 days</text>
+  <text x="55" y="236" fill="#1E293B" font-size="13.5">• Total duration: <tspan font-weight="700">280 days (40 wk)</tspan> from LMP</text>
+  <text x="55" y="261" fill="#1E293B" font-size="13.5">  (= 266 days / 38 wk from fertilization!)</text>
+  <text x="55" y="288" fill="#1E293B" font-size="13.5">• Cycle ≠ 28 days: Add/subtract (Cycle − 28)</text>
+  <text x="55" y="315" fill="#1D4ED8" font-size="13.5" font-weight="700">• BEST dating test: 1st-tri USG CRL</text>
+  <text x="55" y="338" fill="#475569" font-size="12.5">  (accuracy ± 5–7 days; trumps LMP if diff &gt; 5–7d!)</text>
+
+  <!-- Card 2: GTPAL -->
+  <rect x="417" y="102" width="365" height="260" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="417" y="102" width="365" height="44" rx="14" fill="#0D9488"/>
+  <rect x="417" y="130" width="365" height="16" fill="#0D9488"/>
+  <text x="600" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">OBSTETRIC SCORE — GTPAL</text>
+  <text x="437" y="176" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">G — Gravida:</tspan> Total pregnancies (incl. current)</text>
+  <text x="437" y="204" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">T — Term:</tspan> Born ≥ 37 wk 0 d (twins = 1 event!)</text>
+  <text x="437" y="232" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">P — Preterm:</tspan> 20 (India: 28) – 36+6 wk</text>
+  <text x="437" y="260" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">A — Abortion:</tspan> Loss &lt; viability (incl. ectopic/mole)</text>
+  <text x="437" y="288" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">L — Living:</tspan> Count babies (twins = 2!)</text>
+  <rect x="437" y="306" width="325" height="40" rx="8" fill="#F0FDFA"/>
+  <text x="600" y="331" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="700">Trap: Current twin pregnancy = +1 Gravida (NOT +2)</text>
+
+  <!-- Card 3: Fundal Height -->
+  <rect x="800" y="102" width="365" height="260" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="800" y="102" width="365" height="44" rx="14" fill="#7C3AED"/>
+  <rect x="800" y="130" width="365" height="16" fill="#7C3AED"/>
+  <text x="982" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">FUNDAL HEIGHT LANDMARKS</text>
+  <text x="820" y="176" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">12 weeks:</tspan> Just palpable at pubic symphysis</text>
+  <text x="820" y="204" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">16 weeks:</tspan> Midway (symphysis → umbilicus)</text>
+  <text x="820" y="232" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">20–24 wk:</tspan> At the UMBILICUS (24 = upper edge)</text>
+  <text x="820" y="260" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">28 weeks:</tspan> 1/3 above umbilicus to xiphisternum</text>
+  <text x="820" y="288" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#6D28D9">36 weeks:</tspan> Highest level — XIPHISTERNUM</text>
+  <rect x="820" y="306" width="325" height="40" rx="8" fill="#F5F3FF"/>
+  <text x="982" y="331" text-anchor="middle" fill="#5B21B6" font-size="12.5" font-weight="700">40 wk: Drops to 32 wk level (Lightening / engagement!)</text>
+
+  <!-- Bottom Row: Signs of Pregnancy & IUD -->
+  <rect x="35" y="388" width="555" height="258" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="35" y="388" width="555" height="44" rx="14" fill="#D97706"/>
+  <rect x="35" y="416" width="555" height="16" fill="#D97706"/>
+  <text x="312" y="417" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">CLASSIC 1st-TRIMESTER CLINICAL SIGNS</text>
+  <text x="58" y="462" fill="#1E293B" font-size="14">• <tspan font-weight="700">Chadwick / Jacquemier (8 wk):</tspan> Bluish violet vagina/cervix</text>
+  <text x="58" y="490" fill="#1E293B" font-size="14">• <tspan font-weight="700">Goodell (6 wk):</tspan> Softening of cervix (lip-like vs nose-like)</text>
+  <text x="58" y="518" fill="#1E293B" font-size="14">• <tspan font-weight="700">Hegar (6–10 wk):</tspan> Softened isthmus (fingers meet!)</text>
+  <text x="58" y="546" fill="#1E293B" font-size="14">• <tspan font-weight="700">Osiander (8 wk):</tspan> Pulsation felt in lateral vaginal fornix</text>
+  <text x="58" y="574" fill="#1E293B" font-size="14">• <tspan font-weight="700">Piskacek (6–8 wk):</tspan> Asymmetric uterine enlargement (lateral)</text>
+  <text x="58" y="602" fill="#1E293B" font-size="14">• <tspan font-weight="700">Palmer (4–8 wk):</tspan> Regular rhythmic contractions (bimanual)</text>
+  <text x="58" y="628" fill="#92400E" font-size="13.5" font-weight="700">Positive (Certain) signs ONLY: FHS · Fetal parts · USG/X-ray!</text>
+
+  <rect x="615" y="388" width="550" height="258" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="388" width="550" height="44" rx="14" fill="#DC2626"/>
+  <rect x="615" y="416" width="550" height="16" fill="#DC2626"/>
+  <text x="890" y="417" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">INTRAUTERINE FETAL DEATH (IUD) SIGNS</text>
+  <text x="638" y="462" fill="#1E293B" font-size="14">• <tspan font-weight="700">Gold standard Dx:</tspan> USG — absent cardiac activity!</text>
+  <text x="638" y="490" fill="#1E293B" font-size="14">• <tspan font-weight="700">Spalding sign:</tspan> Overlapping skull bones (7–10 days)</text>
+  <text x="638" y="518" fill="#1E293B" font-size="14">• <tspan font-weight="700">Robert sign (EARLIEST X-ray, 12 hr):</tspan> Gas in heart/great vessels</text>
+  <text x="638" y="546" fill="#1E293B" font-size="14">• <tspan font-weight="700">Ball sign:</tspan> Hyperflexion of fetal spine</text>
+  <text x="638" y="574" fill="#1E293B" font-size="14">• <tspan font-weight="700">Deuel's halo:</tspan> Translucent rim around skull (fluid edema)</text>
+  <rect x="635" y="592" width="510" height="40" rx="8" fill="#FEF2F2"/>
+  <text x="890" y="617" text-anchor="middle" fill="#991B1B" font-size="13.5" font-weight="700">⚠️ Risk if retained &gt; 4 wk: DIC (consumptive coagulopathy)!</text>
+</svg>

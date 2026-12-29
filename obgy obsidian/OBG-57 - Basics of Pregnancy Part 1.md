@@ -83,6 +83,10 @@ Before pregnancy we **assume**:
 
 ## 3. Calculation of the Estimated Day (Date) of Delivery (EDD)
 
+![[OBG-57-pregnancy-dating-edd.svg]]
+*Naegele's rule, GTPAL scoring, fundal height landmarks, 1st-trimester clinical signs, and X-ray/USG signs of IUD (Spalding, Robert, Ball). Verified vector diagram.*
+
+
 *Book: p. 303*
 
 ### 3.1 Natural conception, regular 28-day cycle (or nothing mentioned): Naegele's formula
@@ -272,6 +276,27 @@ Before pregnancy we **assume**:
 - **Medical induction** with **mifepristone 200 mg followed by misoprostol** (the dose and route depend on gestational age and uterine scar) is commonly used; follow the local protocol ([[OBG-101 - Induction of Labor]]). **A previous caesarean scar needs special caution** (risk of uterine rupture with prostaglandins).
 - **Investigations after IUD:** **fetal examination/autopsy, placental histology, karyotype**, **Kleihauer-Betke test for fetomaternal haemorrhage**, maternal glucose/HbA1c, infection screen (syphilis, TORCH), antiphospholipid antibodies/thrombophilia screen. Many cases still remain "unexplained".
 - **Lactation suppression** (cabergoline) and **bereavement counselling**; **advise preconception care and a plan for the next pregnancy**.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** First question in every ANC booking visit: *"When was the first day of your last menstrual period, were your cycles regular every 28 days, and were you on OCPs or breastfeeding?"* — never blindly plug an irregular cycle into **Naegele's rule**.
+- **First-step clinic action:** Reconcile LMP against the **earliest ultrasound (first-trimester CRL)**. If CRL disagrees with LMP by **`> 5–7 days`**, **redate immediately** using the CRL — never change the EDD later in the 3rd trimester based on a late scan!
+- **Red flags & escalation:** Absent fetal movements + undetectable FHR on handheld Doppler in the 2nd/3rd trimester → confirm **intrauterine fetal death (IUD)** immediately on real-time **USG (absent fetal cardiac activity = gold standard)** and evaluate for maternal **hypertension, abruption, GDM, sepsis, or DIC** (check CBC, coags, fibrinogen if retained > 2–4 wk).
+- **Common bedside mistakes:** Relying on **Spalding's sign** (overlapping skull bones — takes 7–10 days and also seen slightly in labor moulding!), **Robert's sign** (gas in fetal aorta/heart), or **Ball's sign** (hyperflexed spine) when **real-time ultrasound** gives instant definitive diagnosis; also misapplying **Naegele's rule** in 35-day cycles (must **add 7 extra days**!).
+- **Differential pearls:** **`LMP + 9 mo + 7 days`** works only for **28-day regular cycles**; for **IVF pregnancies**, date strictly from **embryo transfer date** (never alter it).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D["Pregnancy Dating"] --> L["Regular 28d LMP?\nEDD = LMP + 9m + 7d"]
+  D --> U["BEST: 1st-Tri CRL\n(Trumps LMP if >5-7d diff)"]
+  U --> S["IUD Suspect -> USG\n(No cardiac activity = Gold Std)"]
+```
 
 ---
 

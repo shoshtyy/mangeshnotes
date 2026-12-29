@@ -274,6 +274,10 @@ A polar body is a **tiny, almost cytoplasm-free cell** thrown off during each un
 
 ## 6. Spermatogenesis vs Oogenesis: the Master Comparison
 
+![[OBG-50-gametogenesis-arrests.svg]]
+*Comparison of spermatogenesis vs. oogenesis showing chromosome/DNA content (`n / N`) and the two meiotic arrest points (`Prophase I / Diplotene` & `Metaphase II`). Verified vector diagram.*
+
+
 | Feature | **Spermatogenesis** | **Oogenesis** |
 |---|---|---|
 | **Starts** | **Puberty** | **Intrauterine life** |
@@ -333,6 +337,27 @@ All reappear in [[OBG-38 - Male Infertility]].
 ### 7.5 Teratogens and gametes
 
 Radiation, chemotherapy and some drugs can damage dividing germ cells. Because spermatogenesis takes ~3 months, men are often advised to avoid conception for about 3 months after certain exposures. Fetal exposures are covered in [[OBG-52 - Teratogenic Exposure of Fetus]].
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** In an older primigravida (`≥ 35 yr`) or subfertile couple, remember oocytes have been parked in **Prophase I (diplotene)** since fetal life — nondisjunction rises sharply with maternal age, whereas *de novo* point-mutation syndromes (e.g., achondroplasia, Marfan) correlate with **advanced paternal age** (continuous mitotic spermatogonial divisions).
+- **First-step clinic action:** Take a three-generation family history, ask maternal **and** paternal ages, screen for prior recurrent miscarriage or chromosomal anomalies, and arrange timely **first-trimester combined screening** (`11–13+6 wk`) or genetic counselling rather than relying on age alone.
+- **Red flags & escalation:** History of two or more consecutive pregnancy losses, prior child with aneuploidy, or balanced translocation carrier in either parent → refer early to **Fetal Medicine / Clinical Genetics** for karyotyping and discussion of invasive testing (CVS/amniocentesis) or PGT.
+- **Common bedside mistakes:** Confusing **when** meiosis resumes — LH surge restarts Meiosis I (releasing the **secondary oocyte arrested at Metaphase II**), while **fertilization** completes Meiosis II; also forgetting that polar bodies carry haploid DNA (`23, 1N`) so they are used for pre-conception **polar body biopsy**.
+- **Differential pearls:** **Maternal age** → numeric chromosomal aneuploidies (Trisomy 21/18/13); **Paternal age** → autosomal dominant *de novo* single-gene mutations (*FGFR3*, *FBN1*).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  PGC["PGC (Epiblast)"] --> S{"SRY gene (Yp)?"}
+  S -- "YES" --> SP["Spermatogonium (46,2N)\nPuberty onward -> No arrest"] --> SPZ["4 Spermatozoa (23,1N)"]
+  S -- "NO" --> OG["Oogonium (46,2N)\nFetal life only"] --> O1["1° Oocyte: Arrest Prophase I\n(till LH surge)"] --> O2["2° Oocyte: Arrest Metaphase II\n(till Fertilization)"] --> OV["1 Ovum (23,1N) + Polar bodies"]
+```
 
 ---
 

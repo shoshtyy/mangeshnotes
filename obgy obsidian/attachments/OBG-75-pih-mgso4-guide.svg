@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Hypertension in Pregnancy — Classification &amp; MgSO₄ Regimens</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Chronic vs. Gestational vs. Pre-Eclampsia vs. Eclampsia · Pritchard vs. Zuspan (OBG-75 to OBG-77)</text>
+
+  <!-- 4 Classification Cards -->
+  <rect x="30" y="102" width="272" height="190" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <rect x="30" y="102" width="272" height="38" rx="12" fill="#475569"/>
+  <rect x="30" y="126" width="272" height="14" fill="#475569"/>
+  <text x="166" y="127" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="700">CHRONIC HTN</text>
+  <text x="48" y="168" fill="#1E293B" font-size="13.5">• BP ≥ 140/90 <tspan font-weight="700">&lt; 20 weeks</tspan></text>
+  <text x="48" y="192" fill="#1E293B" font-size="13.5">  (or pre-pregnancy)</text>
+  <text x="48" y="220" fill="#1E293B" font-size="13.5">• Persists <tspan font-weight="700">&gt; 12 wk</tspan> postpartum</text>
+  <text x="48" y="248" fill="#1E293B" font-size="13.5">• No proteinuria (baseline)</text>
+  <text x="48" y="274" fill="#475569" font-size="12.5" font-weight="700">Prophylaxis: Aspirin 75–150 mg</text>
+
+  <rect x="318" y="102" width="272" height="190" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+  <rect x="318" y="102" width="272" height="38" rx="12" fill="#0D9488"/>
+  <rect x="318" y="126" width="272" height="14" fill="#0D9488"/>
+  <text x="454" y="127" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="700">GESTATIONAL HTN</text>
+  <text x="336" y="168" fill="#1E293B" font-size="13.5">• BP ≥ 140/90 <tspan font-weight="700">≥ 20 weeks</tspan></text>
+  <text x="336" y="194" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">NO</tspan> proteinuria</text>
+  <text x="336" y="220" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">NO</tspan> severe features</text>
+  <text x="336" y="246" fill="#1E293B" font-size="13.5">• Resolves ≤ 12 wk PP</text>
+  <text x="336" y="274" fill="#0F766E" font-size="12.5" font-weight="700">Deliver: 37+0 wk (ACOG)</text>
+
+  <rect x="606" y="102" width="282" height="190" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="606" y="102" width="282" height="38" rx="12" fill="#D97706"/>
+  <rect x="606" y="126" width="282" height="14" fill="#D97706"/>
+  <text x="747" y="127" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="700">PRE-ECLAMPSIA (PE)</text>
+  <text x="624" y="166" fill="#1E293B" font-size="13">• ≥ 20 wk · BP ≥ 140/90 +</text>
+  <text x="624" y="188" fill="#1E293B" font-size="13">  <tspan font-weight="700">Proteinuria</tspan> (≥300mg/24h · UPCR ≥0.3)</text>
+  <text x="624" y="212" fill="#1E293B" font-size="13">• OR <tspan font-weight="700">Severe feature</tspan> (even w/o prot!):</text>
+  <text x="624" y="232" fill="#B45309" font-size="12">  BP ≥160/110 · Plt &lt;1L · Cr &gt;1.1 · AST 2×</text>
+  <text x="624" y="250" fill="#B45309" font-size="12">  Pulm edema · Headache / visual!</text>
+  <text x="624" y="274" fill="#92400E" font-size="12.5" font-weight="700">Mild: 37w · Severe: 34w (STAT if unstable)</text>
+
+  <rect x="904" y="102" width="266" height="190" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="904" y="102" width="266" height="38" rx="12" fill="#DC2626"/>
+  <rect x="904" y="126" width="266" height="14" fill="#DC2626"/>
+  <text x="1037" y="127" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="700">ECLAMPSIA 🚨</text>
+  <text x="922" y="168" fill="#7F1D1D" font-size="13.5">• PE + <tspan font-weight="700">GTCS seizures</tspan></text>
+  <text x="922" y="192" fill="#7F1D1D" font-size="13.5">  (no other CNS cause)</text>
+  <text x="922" y="220" fill="#7F1D1D" font-size="13.5">• <tspan font-weight="700">ABC + MgSO₄ FIRST!</tspan></text>
+  <text x="922" y="246" fill="#7F1D1D" font-size="13.5">• Stabilize → DELIVER</text>
+  <text x="922" y="274" fill="#991B1B" font-size="12.5" font-weight="700">ONLY cure = Delivery of placenta!</text>
+
+  <!-- MgSO4 Regimens Card -->
+  <rect x="30" y="314" width="705" height="228" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="30" y="314" width="705" height="42" rx="14" fill="#7C3AED"/>
+  <rect x="30" y="340" width="705" height="16" fill="#7C3AED"/>
+  <text x="382" y="342" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">MAGNESIUM SULPHATE (MgSO₄) — DOC for Eclampsia!</text>
+  <text x="52" y="388" fill="#5B21B6" font-size="14.5" font-weight="700">• PRITCHARD (IV + IM — Common in India!):</text>
+  <text x="66" y="411" fill="#1E293B" font-size="13.5">Load: <tspan font-weight="700">4 g IV</tspan> (20% over 5–15m) + <tspan font-weight="700">10 g IM</tspan> (5 g each buttock, 50%)</text>
+  <text x="66" y="432" fill="#1E293B" font-size="13.5">Maint: <tspan font-weight="700">5 g IM q4h</tspan> (alternate buttocks) × 24h post-delivery/last fit</text>
+  <line x1="52" y1="448" x2="715" y2="448" stroke="#E2E8F0"/>
+  <text x="52" y="476" fill="#5B21B6" font-size="14.5" font-weight="700">• ZUSPAN (IV only — Infusion pump):</text>
+  <text x="66" y="499" fill="#1E293B" font-size="13.5">Load: <tspan font-weight="700">4 g IV</tspan> slow   →   Maint: <tspan font-weight="700">1–2 g/hr IV infusion</tspan></text>
+  <text x="52" y="527" fill="#6D28D9" font-size="13" font-weight="700">Recurrent fit: Add 2 g IV over 3–5 min!   ·   Therapeutic level: 4.8–8.4 mg/dL (4–7 mEq/L)</text>
+
+  <!-- Antihypertensives Card -->
+  <rect x="755" y="314" width="415" height="228" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="755" y="314" width="415" height="42" rx="14" fill="#0D9488"/>
+  <rect x="755" y="340" width="415" height="16" fill="#0D9488"/>
+  <text x="962" y="342" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">SAFE ANTIHYPERTENSIVES</text>
+  <text x="777" y="388" fill="#0F766E" font-size="14.5" font-weight="700">Acute Severe (≥160/110):</text>
+  <text x="790" y="412" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">IV Labetalol</tspan> (20→40→80 mg)</text>
+  <text x="790" y="434" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">Oral Nifedipine</tspan> (10→20 mg)</text>
+  <text x="790" y="456" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">IV Hydralazine</tspan> (5–10 mg)</text>
+  <line x1="777" y1="472" x2="1148" y2="472" stroke="#E2E8F0"/>
+  <text x="777" y="497" fill="#0F766E" font-size="14" font-weight="700">Oral Maintenance:</text>
+  <text x="777" y="521" fill="#1E293B" font-size="13">Labetalol · Nifedipine · Methyldopa (<tspan font-weight="700" fill="#DC2626">NO ACEi!</tspan>)</text>
+
+  <!-- Bottom MgSO4 Toxicity Strip -->
+  <rect x="30" y="564" width="1140" height="82" rx="12" fill="#0F172A"/>
+  <text x="600" y="595" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">MgSO₄ BEDSIDE CHECK (before every dose!):  1. Knee jerk (+)  ·  2. Resp rate ≥ 12/min (16)  ·  3. Urine ≥ 30 mL/hr</text>
+  <text x="600" y="625" text-anchor="middle" fill="#FCA5A5" font-size="14" font-weight="700">Toxicity order (mg/dL): Loss of patellar reflex (9–12) → Resp arrest (12–15) → Cardiac (&gt;25)  |  ANTIDOTE: 1 g IV Calcium Gluconate (10% 10 mL)</text>
+</svg>

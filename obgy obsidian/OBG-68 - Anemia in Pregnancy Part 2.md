@@ -204,6 +204,10 @@ source_pages: "Marrow OBG Ed8, Vol 2, pp. 365-367"
 
 ## 6. Management Protocol (p. 367)
 
+![[OBG-67-anemia-pregnancy.svg]]
+*Quick visual recap of **Oral Iron vs. IV Iron (Sucrose / FCM) vs. PRBC Transfusion** by hemoglobin & gestational age. Verified vector diagram.*
+
+
 > [!abstract] Management of anemia in pregnancy (book flowchart, converted to a table)
 > | Grade | Gestational age / Hb | Treatment |
 > |---|---|---|
@@ -261,6 +265,28 @@ Management of anemia in pregnancy
 > 🩺 **Clinical tips & tricks**
 > - **Pre-conceptional folic acid** prevents **neural tube defects**; **folate deficiency in pregnancy** is linked to **abruption**, **megaloblastic anemia**, and **NTD** (see [[OBG-67 - Anemia in Pregnancy Part 1]] and [[OBG-52 - Teratogenic Exposure of Fetus]]).
 > - Folate for **sickle cell anemia: 5 mg/day**; for **a previous baby with NTD**: higher dose (➕ commonly 4-5 mg/day).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Non-compliance with **oral iron** is overwhelmingly due to **constipation, nausea, black stools, or epigastric burning** — warn patients about dark stools upfront and suggest taking **alternate-day** or after-meal Vitamin-C-paired dosing if GI upset occurs.
+- **First-step clinic action:** Choose modality by **gestational age, Hb, and tolerance**: `< 30–34 wk` + mild/moderate + tolerates PO → **oral iron (`100–120 mg` elemental Fe/day)**; GI intolerance / poor adherence / late presentation (`30–36 wk`) → **IV Iron Sucrose or Ferric Carboxymaltose (FCM)** (never in **1st trimester**!).
+- **Red flags & escalation:** **Reticulocyte count fails to rise by Day 7–10** or **Hb fails to rise by `1 g/dL` in 2–4 wk** on oral iron → stop blaming "poor absorption" blindly; check **compliance, hookworm, malabsorption, folate/B12 deficiency, chronic infection, or hemoglobinopathy**!
+- **Common bedside mistakes:** Calculating total **Ganzoni formula** deficit without adding the **`+500 mg` maternal iron store**, or giving **whole blood rapidly** in severe chronic anemia (precipitates fatal **transfusion-associated cardiac overload / TACO** — give **slow PRBCs** at `1–2 mL/kg/hr` + **IV Lasix `20 mg`**!).
+- **Differential pearls:** **Oral vs. IV iron** raises Hb at roughly the **same speed (~1 g/dL per 2 wk)** — IV iron's advantage is **guaranteed delivery & faster store replenishment**, NOT instant overnight Hb correction (only **PRBC** fixes Hb immediately!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  A["IDA Confirmed (Ferritin <30)"] --> B{"GA & Tolerance?"}
+  B -- "<30-34w, tolerates PO" --> O["Oral Iron 120 mg elem./d\n(Recheck Hb 4 wk)"]
+  B -- "Intolerant / >30-34w / Non-adherent" --> IV["IV Iron Sucrose / FCM\n(Avoid in 1st Tri!)"]
+  B -- "Hb <7 near term OR CHF" --> BT["Slow PRBC + Lasix Cover"]
+```
 
 ---
 

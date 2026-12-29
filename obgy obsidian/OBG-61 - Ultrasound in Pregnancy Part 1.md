@@ -178,6 +178,10 @@ A **missed abortion** (early pregnancy failure) = the embryo/fetus has died (or 
 
 ## 7. Estimation of Gestational Age
 
+![[OBG-61-crl-ultrasound.jpg]]
+*First-trimester **Crown-Rump Length (CRL)** ultrasound (`6.51 cm = 12w6d`) — most accurate dating method in pregnancy (`±5–7 days`). Source: [Dr. Wolfgang Moroder / Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:CRL_Crown_rump_length_12_weeks_ecografia_Dr._Wolfgang_Moroder.jpg).*
+
+
 *Book: pp. 327-328*
 
 ### 7.1 Principle and the best parameter per trimester (book)
@@ -327,6 +331,27 @@ A **missed abortion** (early pregnancy failure) = the embryo/fetus has died (or 
 > **Memorization tip:** **"A-R-A-N-M-L-A-D-P"** (don't memorise the letters; just recall **the pairs**): *Arrhythmia; Rubella→PDA; Aneuploidy (Down)→AVSD; NT ≥ 3 mm; Monochorionic twins→TTTS; Lithium→Ebstein; Anti-Ro/La→heart block; Diabetes→VSD; PKU→CVS.*
 
 **➕ Beyond the book:** Other indications: **family history of congenital heart disease**, **teratogen exposure** (retinoids, antiepileptics: [[OBG-52 - Teratogenic Exposure of Fetus]]), **abnormal four-chamber view on the anomaly scan**, **hydrops fetalis**, **IVF pregnancies** (some centres), **pregestational diabetes** and **maternal congenital heart disease** ([[OBG-70 - Heart Diseases in Pregnancy]], [[Cardiology MOC]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On early-pregnancy casualty scans, patients often have an "empty uterus" with a positive urine test — correlate **TVS findings with exact serum β-hCG** using the discriminatory zone (`1,500–2,000 mIU/mL` for TVS; `~6,000–6,500` for TAS).
+- **First-step clinic action:** Look in strict chronological order on TVS: **Gestational sac (`4.5–5 wk`)** → **Yolk sac (`5.5 wk` — first true IUP proof!)** → **Fetal pole + cardiac activity (`6 wk`, CRL 1–2 mm)**. Always confirm **intradecidual / double decidual sac sign** before calling an intrauterine sac (avoid mistaking an ectopic **pseudosac**!).
+- **Red flags & escalation:** **Positive β-hCG above discriminatory zone + empty uterus + free fluid in POD** → treat as **ectopic pregnancy until proven otherwise**. Never administer methotrexate or perform D&C on a single borderline scan!
+- **Common bedside mistakes:** Diagnosing **missed miscarriage too early** — strictly require **`CRL ≥ 7 mm` with NO cardiac activity** OR **`MSD ≥ 25 mm` with NO embryo** (plus repeat scan in 7–14 days if indeterminate) so you never accidentally terminate a viable early pregnancy!
+- **Differential pearls:** Best dating biometry by trimester: **1st Tri = `CRL`** (`±5–7 d`, gold standard!) → **2nd Tri = `BPD / HC / FL`** (`±10–14 d`) → **3rd Tri = `AC / FL`** (`±21 d`, least accurate; **AC** is best for **FGR/macrosomia**!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  GS["4.5-5w: Gest. Sac\n(MSD)"] --> YS["5.5w: Yolk Sac\n(1st inside GS!)"] --> FP["6w: Fetal Pole + FCA\n(CRL 1-2 mm)"]
+  FP --> F{"Failed IUP Criteria"}
+  F --> F1["CRL >= 7 mm, NO FCA\nOR MSD >= 25 mm, NO embryo"]
+```
 
 ---
 

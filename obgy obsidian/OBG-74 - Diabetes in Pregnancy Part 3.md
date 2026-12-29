@@ -214,6 +214,10 @@ MACROSOMIA     ↑ Fat deposition around the fetal SHOULDER
 
 ## 6. Shoulder Dystocia (pp. 388-389)
 
+![[OBG-74-shoulder-dystocia.jpg]]
+*Classic **shoulder dystocia** (impacted anterior shoulder behind pubic symphysis) relieved by **McRoberts maneuver** (hyperflexion of maternal hips) + **suprapubic pressure**. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Shoulder_Dystocia_Maneuvers_McRoberts,_HELPERR_%26_More_-_Natomy.jpg).*
+
+
 > **Obstetric emergency.**
 
 ### 6.1 Features (book)
@@ -266,6 +270,25 @@ MACROSOMIA     ↑ Fat deposition around the fetal SHOULDER
 
 > [!tip] Memorization tip
 > **"Erb's = C5-C6 = 'Waiter's/Policeman's tip' hand"**: arm **hangs by the side, internally rotated, adducted, pronated**. **Fetal: Erb's palsy; Maternal: PPH; McRoberts nerve: lateral cutaneous nerve of thigh.**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Watch the **head deliver and immediately snap tightly back against the perineum ("turtle sign")**, followed by failure of the anterior shoulder to deliver with gentle downward traction — **shoulder dystocia is a ticking clock (`~5 min` before fetal pH drops dangerously!)**.
+- **First-step labor-ward action:** Shout **"SHOULDER DYSTOCIA — CALL FOR HELP!"**, note the exact time, **STOP maternal pushing temporarily**, **empty bladder/cut episiotomy only if needed for internal hand access**, and immediately execute **McRoberts maneuver** (two assistants hyperflex maternal thighs sharply onto abdomen) + **suprapubic pressure** (**Rubin I**, aimed obliquely toward fetal chest — **NEVER fundal pressure!**).
+- **Red flags & escalation:** If McRoberts + suprapubic fail within 30–60 sec each, progress cleanly through **`HELPERR`**: internal rotational maneuvers (**Rubin II / Woods corkscrew**), **deliver posterior arm**, **Gaskin all-fours**, **clavicle fracture / symphysiotomy**, and as absolute last resort **Zavanelli maneuver → STAT LSCS**!
+- **Common bedside mistakes:** **PULLING hard laterally on the fetal head** (avulses **C5–C6 brachial plexus → Erb-Duchenne palsy, "waiter's tip"**!) or **pushing on the uterine fundus** (wedges shoulder harder behind symphysis AND risks **uterine rupture**!).
+- **Differential pearls:** **Diabetes + macrosomia** delays **surfactant maturity** (`PG` absent even at 37–38 wk → neonatal **RDS**!), causes **asymmetric septal hypertrophy (HOCM)**, **polycythemia**, **hypoglycemia** (Pedersen hypothesis), and **hypocalcemia** — always alert Neonatology before delivery!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  SD["Turtle Sign!\n(Shoulder Dystocia)"] --> H1["Call HELP + No fundal push!"] --> M1["McRoberts +\nSuprapubic Pressure"] --> M2["Rubin / Woods /\nPost. arm / All-fours"] --> M3["Last: Zavanelli\n(LSCS)"]
+```
 
 ---
 

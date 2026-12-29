@@ -89,6 +89,10 @@ Whether a teratogen does harm depends on **when** the baby is exposed. The book 
 
 ## 4. Teratogenic Drugs
 
+![[OBG-52-teratogens-timing.svg]]
+*Critical teratogenic exposure windows (`All-or-None Wk 0–2` vs. `Organogenesis Wk 3–8`), classic drug → anomaly pairs, and ACOG `< 5 rad` radiation cutoff. Verified vector diagram.*
+
+
 *Book: pp. 275-276*
 
 ### 4.1 "Category X" drugs: absolutely contraindicated in pregnancy (book p. 275)
@@ -266,6 +270,28 @@ TORCH = **T**oxoplasma, **O**thers (syphilis, **varicella, parvovirus B19, Zika,
 - **Any pregnant woman with SLE, Sjögren or an unexplained fetal bradycardia → check anti-Ro/La.**
 - **A fetal heart rate persistently ~60-80/min** at 18-24 weeks suggests **complete heart block**.
 - Fever in T1: **treat promptly**.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Expect panicked mothers who had a chest X-ray, dental film, or took a tablet before realizing they were pregnant — the first question on rounds is **exact gestational age at exposure** (post-conception vs. LMP) and **exact drug/dose/radiation rads**.
+- **First-step clinic action:** Convert LMP to **post-conception weeks** (subtract 2 wk), reassure immediately if total fetal radiation dose is **`< 5 rad` (`50 mGy`)** (a routine CXR is `< 0.01 rad`!), and switch high-risk chronic meds (e.g., warfarin, valproate, ACEi/ARBs, isotretinoin) immediately with specialist input.
+- **Red flags & escalation:** Exposure during **weeks 3–8 post-conception (organogenesis)** to **valproate** (NTDs), **warfarin** (weeks 6–12 embryopathy), **isotretinoin**, **thalidomide**, **methotrexate**, or primary **rubella/CMV/varicella** → urgent **Fetal Medicine referral**, targeted anomaly scan (`18–22 wk`), and fetal echo (`20–24 wk`).
+- **Common bedside mistakes:** Advising termination after a **single diagnostic X-ray or CT head/chest** (almost never exceeds 5 rad!), or stopping an epileptic mother's seizure drug abruptly — uncontrolled GTCS causes fetal hypoxia and is far more dangerous than continuing levetiracetam/lamotrigine.
+- **Differential pearls:** **`Wk 0–2` = All-or-None** (either complete loss or intact repair); **`Wk 3–8` = structural malformations**; **`≥ Wk 9` = functional/growth defects** (e.g., ACEi → Potter/oligohydramnios, tetracycline → teeth/bone).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  E["Teratogen Exposure"] --> T{"Timing Post-Conception"}
+  T -- "Wk 0-2" --> A1["All-or-None\n(Loss OR Normal)"]
+  T -- "Wk 3-8" --> A2["Organogenesis!\n(MAX structural defects)"]
+  T -- "Wk 9-38" --> A3["Fetal Period\n(FGR / Functional / CNS)"]
+```
 
 ---
 

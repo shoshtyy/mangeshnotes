@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Post-Ovulation Calendar — Fertilization to Implantation</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Day-by-Day Cleavage, Transport, Implantation &amp; PGT Biopsy Windows (OBG-51)</text>
+
+  <!-- Timeline Line -->
+  <line x1="70" y1="185" x2="1130" y2="185" stroke="#0D9488" stroke-width="5"/>
+
+  <!-- 6 Milestones -->
+  <circle cx="115" cy="185" r="24" fill="#2563EB"/>
+  <text x="115" y="191" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">D 0</text>
+  <rect x="40" y="226" width="165" height="175" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="122" y="253" text-anchor="middle" fill="#1D4ED8" font-size="14" font-weight="700">FERTILIZATION</text>
+  <text x="122" y="278" text-anchor="middle" fill="#334155" font-size="12.5">Ampulla of tube</text>
+  <text x="122" y="298" text-anchor="middle" fill="#334155" font-size="12.5">(m/c site!)</text>
+  <text x="122" y="324" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="600">Cortical reaction</text>
+  <text x="122" y="342" text-anchor="middle" fill="#475569" font-size="12">blocks polyspermy</text>
+  <text x="122" y="370" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">Meiosis II done!</text>
+
+  <circle cx="305" cy="185" r="24" fill="#0D9488"/>
+  <text x="305" y="191" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">D 1–2</text>
+  <rect x="220" y="226" width="170" height="175" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+  <text x="305" y="253" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="700">ZYGOTE → 2–4 CELL</text>
+  <text x="305" y="278" text-anchor="middle" fill="#334155" font-size="12.5">30 hr: 2-cell stage</text>
+  <text x="305" y="298" text-anchor="middle" fill="#334155" font-size="12.5">40 hr: 4-cell stage</text>
+  <text x="305" y="326" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="600">Mitotic cleavage</text>
+  <text x="305" y="344" text-anchor="middle" fill="#475569" font-size="12">(total size unchanged</text>
+  <text x="305" y="362" text-anchor="middle" fill="#475569" font-size="12">inside Zona Pellucida)</text>
+
+  <circle cx="495" cy="185" r="24" fill="#0284C7"/>
+  <text x="495" y="191" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">D 3</text>
+  <rect x="405" y="226" width="180" height="175" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+  <text x="495" y="253" text-anchor="middle" fill="#0369A1" font-size="14" font-weight="700">MORULA (16-cell)</text>
+  <text x="495" y="278" text-anchor="middle" fill="#334155" font-size="12.5">Mulberry shape</text>
+  <text x="495" y="302" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="700">Enters uterine cavity</text>
+  <text x="495" y="322" text-anchor="middle" fill="#475569" font-size="12">(Day 3–4!)</text>
+  <text x="495" y="352" text-anchor="middle" fill="#0369A1" font-size="12" font-weight="700">Day 3: Cleavage-stage</text>
+  <text x="495" y="370" text-anchor="middle" fill="#0369A1" font-size="12" font-weight="700">embryo biopsy (older PGT)</text>
+
+  <circle cx="695" cy="185" r="24" fill="#7C3AED"/>
+  <text x="695" y="191" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">D 4–5</text>
+  <rect x="600" y="226" width="190" height="175" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="695" y="253" text-anchor="middle" fill="#6D28D9" font-size="14" font-weight="700">BLASTOCYST (Fluid!)</text>
+  <text x="695" y="278" text-anchor="middle" fill="#334155" font-size="12.5">Zona hatching (D5)</text>
+  <text x="695" y="304" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="600">Inner cell mass → Baby</text>
+  <text x="695" y="324" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="600">Trophoblast → Placenta</text>
+  <text x="695" y="354" text-anchor="middle" fill="#6D28D9" font-size="12" font-weight="700">Preferred PGT biopsy:</text>
+  <text x="695" y="372" text-anchor="middle" fill="#6D28D9" font-size="12" font-weight="700">Trophectoderm (D5–6!)</text>
+
+  <circle cx="895" cy="185" r="24" fill="#D97706"/>
+  <text x="895" y="191" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">D 6–7</text>
+  <rect x="805" y="226" width="180" height="175" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+  <text x="895" y="253" text-anchor="middle" fill="#B45309" font-size="14" font-weight="700">IMPLANTATION</text>
+  <text x="895" y="278" text-anchor="middle" fill="#334155" font-size="12.5">Posterior upper wall</text>
+  <text x="895" y="298" text-anchor="middle" fill="#334155" font-size="12.5">(m/c site!)</text>
+  <text x="895" y="324" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="600">Apposition → Adhesion</text>
+  <text x="895" y="344" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="600">→ Invasion (interstitial)</text>
+  <text x="895" y="370" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">Pinopodes = Window open</text>
+
+  <circle cx="1085" cy="185" r="24" fill="#DC2626"/>
+  <text x="1085" y="191" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">D 8–12</text>
+  <rect x="1000" y="226" width="165" height="175" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <text x="1082" y="253" text-anchor="middle" fill="#B91C1C" font-size="14" font-weight="700">TROPHOBLAST + hCG</text>
+  <text x="1082" y="278" text-anchor="middle" fill="#334155" font-size="12.5">D8: Cyto + Syncytio</text>
+  <text x="1082" y="298" text-anchor="middle" fill="#334155" font-size="12.5">+ Amnion cavity</text>
+  <text x="1082" y="324" text-anchor="middle" fill="#1E293B" font-size="12.5" font-weight="600">D8–9: β-hCG starts!</text>
+  <text x="1082" y="344" text-anchor="middle" fill="#475569" font-size="12">Serum + ~Day 8–10</text>
+  <text x="1082" y="370" text-anchor="middle" fill="#B91C1C" font-size="12" font-weight="700">D11–12: Implant done</text>
+
+  <!-- Bottom 2 Comparison Cards -->
+  <rect x="40" y="428" width="545" height="126" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="62" y="458" fill="#1E40AF" font-size="15.5" font-weight="700">TWINNING TIMELINE (Monozygotic Split — Quick Recall!)</text>
+  <text x="62" y="486" fill="#1E3A8A" font-size="14">• <tspan font-weight="700">Days 0–3:</tspan> DCDA (Dichorionic Diamniotic — 30%)</text>
+  <text x="62" y="510" fill="#1E3A8A" font-size="14">• <tspan font-weight="700">Days 4–8:</tspan> MCDA (Monochorionic Diamniotic — 70%, m/c!)</text>
+  <text x="62" y="534" fill="#1E3A8A" font-size="14">• <tspan font-weight="700">Days 9–12:</tspan> MCMA (1%)   ·   <tspan font-weight="700">≥ Day 13:</tspan> Conjoined twins!</text>
+
+  <rect x="615" y="428" width="550" height="126" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+  <text x="637" y="458" fill="#0F766E" font-size="15.5" font-weight="700">PRE-FERTILIZATION SPERM STEPS (In Female Tract)</text>
+  <text x="637" y="486" fill="#115E59" font-size="14">• <tspan font-weight="700">Capacitation:</tspan> In female tract (7 hr) — removes cholesterol coat</text>
+  <text x="637" y="510" fill="#115E59" font-size="14">• <tspan font-weight="700">Acrosome reaction:</tspan> Zona pellucida (ZP3) → releases hyaluronidase</text>
+  <text x="637" y="534" fill="#115E59" font-size="14">• <tspan font-weight="700">Fertilization window:</tspan> Ovum viable 12–24 hr · Sperm 48–72 hr</text>
+
+  <!-- Bottom Highlight -->
+  <rect x="40" y="576" width="1125" height="68" rx="12" fill="#0F172A"/>
+  <text x="602" y="605" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">DECIDUA LAYERS:  Basalis (under embryo → maternal placenta)  ·  Capsularis (over embryo)  ·  Parietalis (rest of uterus)</text>
+  <text x="602" y="630" text-anchor="middle" fill="#E2E8F0" font-size="13.5">Implantation window = Days 20–24 of a 28-day cycle (6–10 days post-LH surge) · Mediated by Progesterone + Pinopodes + Integrins</text>
+</svg>

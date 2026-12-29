@@ -99,6 +99,10 @@ Hyperglycemia (feto-toxic)
 
 ## 3. Classification of Diabetes in Pregnancy (p. 377)
 
+![[OBG-72-gdm-dipsi-iadpsg.svg]]
+*Side-by-side **DIPSI (non-fasting 2-hr ≥140)** vs. **IADPSG (`92–180–153`)**, glycemic targets, insulin vs. metformin, Pedersen hypothesis & fetal/neonatal complications. Verified vector diagram.*
+
+
 ### 3.1 Pre-gestational vs gestational diabetes
 
 > [!abstract] Comparison (book)
@@ -313,6 +317,26 @@ Hyperglycemia (feto-toxic)
 > - ➕ **After delivery**, insulin requirement **falls sharply** (placenta, the source of hPL, is gone), so **hypoglycemia** is a risk. **GDM mothers** stop insulin and are tested at **6 weeks postpartum** (see [[OBG-110 - Puerperium]]).
 > - **Low-dose aspirin** is started to lower the risk of **pre-eclampsia** (see [[OBG-75 - Pregnancy Induced Hypertension Part 1]]).
 > - **Shoulder dystocia** preparedness in a macrosomic baby is vital (see [[OBG-93 - Post Term Pregnancy and Macrosomia]] and [[OBG-109 - Cesarean Section]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Distinguish **overt pregestational DM** (high sugar during organogenesis → **birth defects like VSD, caudal regression syndrome**) from **GDM** (develops at `24–28 wk` → **big baby / macrosomia, shoulder dystocia, neonatal hypoglycemia**, **NO** malformations!).
+- **First-step clinic action:** Offer **early screening at the 1st ANC visit** (HbA1c `≥ 6.5%`, FPG `≥ 126`, or 75 g DIPSI `≥ 140`) to catch hidden pre-GDM, and repeat universal screening at **`24–28 wk`**. Always counsel small frequent meals and strict **preconception HbA1c `< 6.5%`** + **`5 mg` folic acid** for diabetic women!
+- **Red flags & escalation:** A pregnant diabetic presenting with nausea, vomiting, and abdominal pain even with **"only mild" sugar (`180–220 mg/dL`)** → check **urine/serum ketones & ABG immediately** to rule out **euglycemic DKA** (precipitates sudden fetal death!).
+- **Common bedside mistakes:** Forgetting the **TIFFA anomaly scan (`18–22 wk`) + Fetal Echocardiography (`20–24 wk`)** in **pregestational DM** (cardiac VSD is m/c anomaly; caudal regression is most specific!), or confusing **White A1 (diet)** vs. **White A2 (insulin/drug)**.
+- **Differential pearls:** **Indian exam shortcut (`DIPSI`)** = non-fasting 75 g 2-hr **`≥ 140 mg/dL`**; **International (`IADPSG`)** = fasting 75 g **`92 / 180 / 153 mg/dL`** (any **1** abnormal value diagnoses GDM!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  G["Hyperglycemia in Pregnancy"] --> O["Overt DM (HbA1c ≥6.5 / FPG ≥126)\n(VSD m/c · Caudal regr. specific)"]
+  G --> GDM["GDM (DIPSI ≥140 / IADPSG 92-180-153)\nMNT 2 wk -> Insulin (DOC)"]
+```
 
 ---
 

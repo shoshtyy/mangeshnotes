@@ -205,6 +205,10 @@ In [[OBG-53 - Placenta]] and [[OBG-59 - Umbilical Cord and Doppler in Pregnancy]
 
 ## 7. Fetomaternal Hemorrhage (FMH) and Other Indications of Anti-D
 
+![[OBG-79-kleihauer-betke.jpg]]
+*Annotated **Kleihauer-Betke acid elution stain** quantifying fetomaternal hemorrhage: bright pink fetal RBCs (`green checks`) vs. pale ghost maternal cells / debris (`red X`). Source: [Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:KB_stain,_annotated.jpg).*
+
+
 ### 7.1 FMH basics
 - **Normal FMH: < 4 mL** → **300 µg (1500 IU) anti-D is sufficient** (neutralizes up to 30 mL FMH / 15 mL fetal RBC).
 - **For every 1 mL of extra fetal blood (over 30 mL): give 10 µg of additional anti-D.**
@@ -387,6 +391,28 @@ In [[OBG-53 - Placenta]] and [[OBG-59 - Umbilical Cord and Doppler in Pregnancy]
 > [!example] 🩺 Clinical tips & tricks
 > - **Hydrops in the exam = ask "immune or non-immune?"** If mother is Rh -ve with positive ICT → immune. If mother is Rh +ve / ICT -ve → work-up for **non-immune** causes (fetal echo, karyotype, TORCH/parvovirus serology).
 > - Mirror syndrome is an **obstetric emergency** (maternal pulmonary oedema/pre-eclampsia-like illness) - resolves after the fetal/placental cause is treated or the pregnancy ends.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Check **husband's blood group** for every **Rh-negative** pregnant mother (`Rh -ve` mom + `Rh +ve` dad → fetus at risk!). Draw **Indirect Coombs Test (ICT)** at booking and again at **`28 wk`**.
+- **First-step clinic action:** If **ICT is negative (unsensitized)**, give **`300 µg` (`1,500 IU`) Anti-D** at **`28 wk`**, repeat **`300 µg` within `72 hr` of delivery** if newborn is Rh-positive (or after ANY sensitizing event: miscarriage, ectopic, mole, amniocentesis, version, APH, abdominal trauma!). Dose for **`< 12 wk` loss = `50 µg`** (covers `2.5 mL` fetal RBCs; `300 µg` covers `30 mL` whole fetal blood / `15 mL` RBCs!).
+- **Red flags & escalation:** **ICT positive (sensitized)** → check serial titers; once **`≥ critical titer (1:16 or 1:32)`**, **STOP repeating titers** and switch to **serial MCA-PSV Doppler**! **`MCA-PSV > 1.5 MoM`** predicts moderate-severe fetal anemia → **cordocentesis + intrauterine transfusion (IUT)** at a Fetal Medicine center!
+- **Common bedside mistakes:** Giving **Anti-D to an already sensitized (ICT-positive) mother** (useless once antibodies have formed!), OR forgetting to do a **Kleihauer-Betke acid elution test** after major trauma/abruption/manual removal of placenta to calculate **extra Anti-D vials**!
+- **Differential pearls:** **First Rh-incompatible baby is usually spared** (initial `IgM` doesn't cross placenta); subsequent babies suffer **`IgG`-mediated hemolysis → hydrops fetalis (ascites, scalp edema, pericardial effusion, "Buddha position")**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  R["Rh-Negative Mother"] --> ICT{"ICT Result?"}
+  ICT -- "Negative (Unsensitized)" --> U["Anti-D 300 µg at 28 wk\n+ within 72h of birth (if Rh+ baby)"]
+  ICT -- "Positive (Sensitized)" --> S{"Titer >= Critical (1:16)?"}
+  S -- "Yes" --> M["Serial MCA-PSV Doppler\n(>1.5 MoM -> Cordocentesis + IUT!)"]
+```
 
 ---
 

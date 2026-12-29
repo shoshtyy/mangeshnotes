@@ -217,6 +217,10 @@ Ovary → Estrogen, Progesterone → Uterus
 
 ## 5. Precocious Puberty
 
+![[OBG-15-puberty-precocious.svg]]
+*Normal female puberty sequence (`Thelarche → Pubarche → PHV → Menarche`) + **Central (GnRH-dependent)** vs. **Peripheral (GnRH-independent)** precocious puberty. Verified vector diagram.*
+
+
 **Definition: breast development <8 years** (the book's header on p. 80; males: 2° sexual characters <9 years).
 
 **Causes:** **Idiopathic > underlying cause.**
@@ -361,6 +365,27 @@ Ovary → Estrogen, Progesterone → Uterus
 > - **Add iron** to every regimen. ➕
 > - **Transfusion** is for **unstable vitals or very low Hb** (OBG-14: Hb <7 g/dL).
 > - **Tranexamic acid doesn't regularise cycles;** it only reduces blood loss.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On Pediatric/Adolescent Gyn rounds, **check breast (`Tanner B1–B5`), pubic hair (`P1–P5`), growth velocity curve, and skin (café-au-lait spots!)** together — remember **normal puberty starts with THELARCHE (`B2`) → PUBARCHE → PHV → MENARCHE**!
+- **First-step clinic action:** For **precocious puberty (`< 8 yr` in girls)**, order **left hand/wrist X-ray (bone age!) + basal/stimulated LH, FSH, E2 + pelvic USG**. High/pubertal LH response → **Central (do MRI brain!)**; suppressed LH + high E2/T → **Peripheral (check ovary/adrenal/thyroid!)**.
+- **Red flags & escalation:** **Heterosexual precocity** (acne, clitoromegaly, deepening voice in a young girl) → urgent **17-OHP, testosterone, DHEA-S** to rule out **CAH or virilizing adrenal/ovarian tumor**! Remember **boys with precocious puberty** have a **much higher CNS tumor rate** — always MRI!
+- **Common bedside mistakes:** Using a **GnRH agonist** in **peripheral precocious puberty** (useless — LH is already suppressed!) OR missing **Van Wyk-Grumbach syndrome** (severe untreated **hypothyroidism** causing precocious puberty + **DELAYED bone age** + ovarian cysts — fixed completely by **levothyroxine**!).
+- **Differential pearls:** **Benign premature thelarche** (`< 2 yr`, isolated breast bud, **normal growth velocity & bone age** → reassure + follow!) vs. **Central PP** (**accelerated growth + advanced bone age + `↑ LH`** → **Leuprolide**!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  PP["Precocious Puberty (<8y girl)"] --> LH{"GnRH-stim LH?"}
+  LH -- "High (Central)" --> MRI["MRI Brain +\nLeuprolide (GnRH agonist!)"]
+  LH -- "Low (Peripheral)" --> PER["Check E2/T/17-OHP/TSH\n(CAH · McCune · Van Wyk!)"]
+```
 
 ---
 

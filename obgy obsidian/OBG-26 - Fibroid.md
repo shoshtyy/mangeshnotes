@@ -86,6 +86,10 @@ Hot exam points: **m/c site: intramural**, **submucous fibroid is the commonest 
 
 ## 2. Classification
 
+![[OBG-25-fibroid-polyp-adenomyosis.svg]]
+*Quick visual recap of **FIGO `0–8` fibroid classification**, surgical route choices & **4 classic degenerations** (Hyaline, Red, Calcific, Sarcomatous). Verified vector diagram.*
+
+
 ### 2.1 Anatomical classification (printed pp. 126-127)
 
 **a. Uterine:**
@@ -373,6 +377,29 @@ USG
 > - **Why vasopressin?** It constricts the uterine blood vessels; **inject carefully (not into a vessel)** to avoid sudden hypertension/arrhythmia.
 > - **Tourniquet** around the lower uterine segment and **misoprostol/tranexamic acid** are alternative blood-sparing measures. 
 > - After myomectomy for deep intramural fibroids, **a trial of labour is usually avoided** (uterine rupture risk); a caesarean is planned. ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Check **where** the fibroid sits (`FIGO 0–8`) before deciding symptoms or surgery — **small `2 cm` submucosal (`FIGO 0–2`)** bleeds torrents and causes infertility, while a **huge `10 cm` subserosal (`FIGO 6–7`)** may cause zero bleeding and only urinary frequency/hydronephrosis!
+- **First-step clinic action:** Match treatment strictly to **symptoms + fertility goal**: asymptomatic fibroid → **just observe!** (do NOT operate for "size alone" unless rapidly growing/hydronephrosis!); **FIGO 0–2** → **hysteroscopic myomectomy**; **symptomatic intramural/subserosal wanting kids** → **myomectomy** (keep **Bonney's clamp / vasopressin** ready!); **completed family** → **hysterectomy** (or UAE / LNG-IUS).
+- **Red flags & escalation:** **Rapidly enlarging fibroid in a postmenopausal woman** → suspect **leiomyosarcoma** (**avoid power morcellation!** — spreads occult sarcoma intraperitoneally!). In **pregnancy (2nd tri)**, **acute focal pain + fever + ↑ WBC** = **Red (carneous) degeneration** → **treat CONSERVATIVELY (NSAIDs/analgesics/fluids — DO NOT operate in pregnancy!)**.
+- **Common bedside mistakes:** Giving **GnRH agonist pre-op** for too long (`> 3–6 mo`, bone loss + **blurs the myoma capsule plane**, making enucleation harder!), OR performing **UAE (uterine artery embolization)** in a woman actively desiring pregnancy (**risks ovarian failure & placental issues**).
+- **Differential pearls:** **m/c benign tumor of uterus**; **m/c degeneration overall = Hyaline**; **m/c in pregnancy = Red/Carneous**; **m/c postmenopause = Calcific ("womb stone")**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  F["Symptomatic Fibroid"] --> L{"Location / Goal?"}
+  L -- "FIGO 0-2 (Submucosal)" --> H["Hysteroscopic Myomectomy"]
+  L -- "Wants Fertility" --> M["Abd./Lap. Myomectomy"]
+  L -- "Family Complete" --> HY["Hysterectomy / UAE / LNG-IUS"]
+  L -- "Pregnancy Red Degen." --> C["Conservative (NSAIDs!)"]
+```
 
 ---
 

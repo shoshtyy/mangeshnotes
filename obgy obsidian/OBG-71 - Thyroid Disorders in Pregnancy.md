@@ -94,6 +94,10 @@ Thyroid hormone drives the **baby's brain development**, and the baby cannot mak
 
 ## 3. Hypothyroidism (p. 375)
 
+![[OBG-71-thyroid-pregnancy.svg]]
+*Pregnancy thyroid physiology (`↑ TBG`, `↓ TSH` T1), trimester TSH targets, levothyroxine `+25–30%`, and **PTU (T1) → Methimazole (T2–3)** switch. Verified vector diagram.*
+
+
 ### 3.1 Basics
 - **Most common cause: Hashimoto's thyroiditis** (autoimmune).
 - **Maternal T3/T4: can cross the placenta.**
@@ -161,6 +165,26 @@ Thyroid hormone drives the **baby's brain development**, and the baby cannot mak
 > - **Beta-blockers** are fine short-term for symptoms, but **prolonged use** may cause **fetal growth restriction**; use the lowest dose.
 > - **Warn about agranulocytosis**: anti-thyroid drugs can cause **severe neutropenia**; any **sore throat or fever** → urgent **WBC count** and stop the drug (➕ standard).
 > - **Uncontrolled hyperthyroidism** → **miscarriage, preterm labour, pre-eclampsia, heart failure, stillbirth, thyroid storm**.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Normal early pregnancy **β-hCG mimics TSH** (shared α-subunit!), transiently **lowering TSH** and causing **mild nausea/palpitations** (gestational transient thyrotoxicosis) — do NOT label every low 1st-trimester TSH as Graves' disease without checking **FT4, FT3, and TRAb**!
+- **First-step clinic action:** In **known hypothyroidism**, **increase levothyroxine dose by `25–30%` immediately upon positive pregnancy test** (roughly 2 extra tablets per week!), check TSH **every 4 wk** until mid-gestation (target **`< 2.5 mIU/L` in T1**, `< 3.0` in T2–3 per traditional exam cutoffs), and reduce back to pre-pregnancy dose immediately postpartum.
+- **Red flags & escalation:** **Untreated Graves' disease** with fever, severe tachycardia (`> 140`), agitation, or vomiting → **thyroid storm** (obstetric emergency: PTU, beta-blocker, Lugol's iodine after PTU, hydrocortisone, ICU!). Check **TRAb** in Graves' mothers because maternal IgG crosses the placenta → **neonatal thyrotoxicosis**.
+- **Common bedside mistakes:** Prescribing **radioactive iodine (`¹³¹I`)** (destroys fetal thyroid after 10–12 wk — strictly contraindicated!) or leaving **Methimazole** in **1st trimester** (**aplasia cutis, choanal/esophageal atresia**) vs. leaving **PTU** unnecessarily in T2–3 (risk of **maternal hepatotoxicity**!).
+- **Differential pearls:** **`T1 = PTU` · `T2–3 = Methimazole`!** Remember **TBG rises** in pregnancy (elevated *total* T3/T4 is normal!) — always rely on **TSH + free T4**, never total T4 alone!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  TH["Abnormal TSH in Pregnancy"] --> HYPO["↑ TSH, ↓ FT4 (Hypo)\nLevothyroxine (+25-30% dose!)\nCheck TSH q4w"]
+  TH --> HYPER["↓ TSH, ↑ FT4 (Hyper)\nT1: PTU · T2-3: Methimazole\n(NO Radioactive ¹³¹I!)"]
+```
 
 ---
 

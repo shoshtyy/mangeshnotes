@@ -66,6 +66,10 @@ You have now finished the "Obstetric Complications" section; the book moves on t
 
 ## 3. Pelvic Inlet
 
+![[OBG-94-pelvis-caldwell-moloy.svg]]
+*4 Caldwell-Moloy inlet shapes (**Gynecoid · Android · Anthropoid · Platypelloid**), the 3 AP conjugates, and 5 exam significances of the ischial spines. Verified vector diagram.*
+
+
 - **Lies at the level of the pelvic brim.**
 
 | Diameter | Definition | Measurement |
@@ -199,6 +203,25 @@ You have now finished the "Obstetric Complications" section; the book moves on t
 > - **Always locate the ischial spines first on a vaginal examination in labour**: they tell you station, flexion/rotation and whether the head is deep enough for an instrumental delivery.
 > - **Pudendal block:** the **needle is directed to the ischial spine**, then passed **through the sacrospinous ligament** to reach the **pudendal nerve** (details in [[OBG-108 - Instrumental Delivery]]; I will confirm where the book teaches the block itself). Anatomy of the pudendal nerve: [[OBG-05 - Applied Anatomy External Genitalia]].
 > - **Station "0" and "engaged" are not exactly the same**, but they are linked in the book: *the head is engaged when the biparietal diameter has passed the inlet, and the leading part is at about the level of the ischial spines.* ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** You **cannot** measure the **true** or **obstetric conjugate** directly with your fingers — on PV exam, reach for the **sacral promontory** with the middle finger to measure the **diagonal conjugate (`~12.5 cm`)**, then **subtract `1.5–2 cm`** to estimate the **obstetric conjugate (`~10.5–11 cm`, the SHORTEST AP inlet diameter!)**.
+- **First-step labor-ward action:** Check all **4 clinical pelvimetry landmarks** on PV: **1) Sacral promontory** (should be *unreachable* in normal pelvis!), **2) Sacral curve** (smooth concave), **3) Sidewalls** (parallel, not converging), **4) Ischial spines & subpubic angle** (`> 90°`, fits 2–3 fingers!).
+- **Red flags & escalation:** **Promontory easily tipped (`DC < 11.5 cm` → `OC < 9.5–10 cm`), prominent converging spines (`interspinous < 9–10 cm`), narrow subpubic angle (`< 90°`, android!)**, or **non-engaging head at 38–40 wk in a primi** → evaluate closely for **CPD / contracted pelvis** before allowing prolonged labor!
+- **Common bedside mistakes:** Confusing the **3 AP conjugates** in viva: **Anatomical (True)** = `11 cm` (upper border symphysis), **Obstetric** = **`10.5 cm`** (**most important & shortest!** — posterior surface symphysis), **Diagonal** = `12.5 cm` (**only one clinically measurable!**).
+- **Differential pearls:** **Ischial spines (`Station 0`!)** sit at the **narrowest plane (mid-pelvis / least pelvic dimensions)** — they mark: **`1) Station 0`, `2) Level of pudendal nerve block`, `3) Internal rotation`, `4) Plane of mid-pelvis`, `5) Levator ani attachment`!**
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  C["Inlet AP Conjugates"] --> DC["Diagonal (12.5 cm)\n(PV measurable!)"] --> OC["Obstetric (10.5 cm)\n(SHORTEST! DC - 1.5-2)"] --> TC["True / Anatomical\n(11.0 cm)"]
+```
 
 ---
 

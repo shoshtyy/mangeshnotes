@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Obstetric Doppler Waveforms — UA &amp; MCA Spotter</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Progressive Placental Resistance (Normal → AEDF → REDF) + Brain-Sparing Effect (OBG-59)</text>
+
+  <!-- 4 Waveform Cards -->
+  <!-- Normal -->
+  <rect x="35" y="102" width="268" height="285" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="35" y="102" width="268" height="42" rx="14" fill="#16A34A"/>
+  <rect x="35" y="128" width="268" height="16" fill="#16A34A"/>
+  <text x="169" y="129" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">1. NORMAL UA DOPPLER</text>
+  <rect x="52" y="158" width="234" height="115" rx="8" fill="#0F172A"/>
+  <line x1="60" y1="242" x2="278" y2="242" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 65 215 L 88 172 L 118 205 L 138 172 L 168 205 L 188 172 L 218 205 L 238 172 L 268 205" fill="none" stroke="#4ADE80" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="169" y="298" text-anchor="middle" fill="#166534" font-size="13.5" font-weight="700">Good forward diastolic flow</text>
+  <text x="169" y="320" text-anchor="middle" fill="#334155" font-size="12.5">S/D &lt; 3 · Normal PI / RI</text>
+  <text x="169" y="344" text-anchor="middle" fill="#334155" font-size="12.5">Low placental resistance</text>
+  <text x="169" y="370" text-anchor="middle" fill="#166534" font-size="12.5" font-weight="700">→ Reassuring / Routine follow</text>
+
+  <!-- High Resistance -->
+  <rect x="321" y="102" width="268" height="285" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="321" y="102" width="268" height="42" rx="14" fill="#D97706"/>
+  <rect x="321" y="128" width="268" height="16" fill="#D97706"/>
+  <text x="455" y="129" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">2. INCREASED RESISTANCE</text>
+  <rect x="338" y="158" width="234" height="115" rx="8" fill="#0F172A"/>
+  <line x1="346" y1="242" x2="564" y2="242" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 351 232 L 374 172 L 404 230 L 424 172 L 454 230 L 474 172 L 504 230 L 524 172 L 554 230" fill="none" stroke="#FBBF24" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="455" y="298" text-anchor="middle" fill="#B45309" font-size="13.5" font-weight="700">Low diastolic flow (↑ S/D &gt; 3)</text>
+  <text x="455" y="320" text-anchor="middle" fill="#334155" font-size="12.5">↑ PI / RI (&gt; 95th centile)</text>
+  <text x="455" y="344" text-anchor="middle" fill="#334155" font-size="12.5">~30–50% villi obliterated</text>
+  <text x="455" y="370" text-anchor="middle" fill="#B45309" font-size="12.5" font-weight="700">→ Weekly/2×wk Doppler · 37 wk</text>
+
+  <!-- AEDF -->
+  <rect x="607" y="102" width="268" height="285" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <rect x="607" y="102" width="268" height="42" rx="14" fill="#EA580C"/>
+  <rect x="607" y="128" width="268" height="16" fill="#EA580C"/>
+  <text x="741" y="129" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">3. ABSENT EDF (AEDF)</text>
+  <rect x="624" y="158" width="234" height="115" rx="8" fill="#0F172A"/>
+  <line x1="632" y1="242" x2="850" y2="242" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 637 242 L 660 174 L 678 242 L 710 242 L 733 174 L 751 242 L 783 242 L 806 174 L 824 242 L 845 242" fill="none" stroke="#FB923C" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="741" y="298" text-anchor="middle" fill="#C2410C" font-size="13.5" font-weight="700">Flat baseline in diastole!</text>
+  <text x="741" y="320" text-anchor="middle" fill="#334155" font-size="12.5">~60–70% placenta damaged</text>
+  <text x="741" y="344" text-anchor="middle" fill="#334155" font-size="12.5">High hypoxia risk</text>
+  <text x="741" y="370" text-anchor="middle" fill="#C2410C" font-size="12.5" font-weight="700">→ Admit · Steroids · Deliver 33–34 wk</text>
+
+  <!-- REDF -->
+  <rect x="893" y="102" width="272" height="285" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+  <rect x="893" y="102" width="272" height="42" rx="14" fill="#DC2626"/>
+  <rect x="893" y="128" width="272" height="16" fill="#DC2626"/>
+  <text x="1029" y="129" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">4. REVERSED EDF (REDF) 🚨</text>
+  <rect x="910" y="158" width="238" height="115" rx="8" fill="#0F172A"/>
+  <line x1="918" y1="226" x2="1140" y2="226" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 922 226 L 945 170 L 964 226 L 982 256 L 1000 226 L 1022 170 L 1041 226 L 1059 256 L 1077 226 L 1099 170 L 1118 226 L 1134 256" fill="none" stroke="#F87171" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="1029" y="298" text-anchor="middle" fill="#991B1B" font-size="13.5" font-weight="700">BELOW baseline = BACKFLOW!</text>
+  <text x="1029" y="320" text-anchor="middle" fill="#334155" font-size="12.5">Impending intrauterine death</text>
+  <text x="1029" y="344" text-anchor="middle" fill="#334155" font-size="12.5">Check Ductus Venosus (a-wave!)</text>
+  <text x="1029" y="370" text-anchor="middle" fill="#991B1B" font-size="12.5" font-weight="700">→ Deliver 30–32 wk (LSCS!)</text>
+
+  <!-- Bottom 2 Special Doppler Cards -->
+  <rect x="35" y="412" width="555" height="232" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="58" y="446" fill="#1E40AF" font-size="17" font-weight="700">MIDDLE CEREBRAL ARTERY (MCA) DOPPLER — 2 Uses!</text>
+  <text x="58" y="480" fill="#1E293B" font-size="14.5"><tspan font-weight="700" fill="#1D4ED8">1. Brain-Sparing Effect (FGR / Hypoxia):</tspan></text>
+  <text x="72" y="504" fill="#334155" font-size="13.5">Cerebral vasodilation → ↑ diastolic flow → <tspan font-weight="700">↓ MCA PI</tspan></text>
+  <text x="72" y="527" fill="#334155" font-size="13.5"><tspan font-weight="700">CPR (Cerebroplacental Ratio)</tspan> = MCA PI / UA PI → &lt; 1.0 = abnormal!</text>
+  <line x1="58" y1="544" x2="565" y2="544" stroke="#BFDBFE"/>
+  <text x="58" y="572" fill="#1E293B" font-size="14.5"><tspan font-weight="700" fill="#1D4ED8">2. Fetal Anemia (Rh Isoimmunization / Parvo B19):</tspan></text>
+  <text x="72" y="596" fill="#334155" font-size="13.5">Thin blood flows faster → <tspan font-weight="700">MCA-PSV &gt; 1.5 MoM</tspan> = Mod–Severe Anemia!</text>
+  <text x="72" y="619" fill="#1E40AF" font-size="13" font-weight="700">→ Next step: Cordocentesis + Intrauterine Transfusion (IUT)!</text>
+
+  <rect x="615" y="412" width="550" height="232" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="638" y="446" fill="#0F766E" font-size="17" font-weight="700">DUCTUS VENOSUS · UTERINE ARTERY · SUA</text>
+  <text x="638" y="480" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#0F766E">Uterine Artery (11–14 / 20–24 wk):</tspan> Bilateral notch</text>
+  <text x="652" y="502" fill="#334155" font-size="13.5">= impaired spiral artery remodeling → predicts Pre-eclampsia &amp; FGR!</text>
+  <text x="638" y="534" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#0F766E">Ductus Venosus (LAST marker before death!):</tspan></text>
+  <text x="652" y="556" fill="#334155" font-size="13.5">Absent / reversed <tspan font-weight="700">a-wave</tspan> = fetal acidemia / right heart strain → Deliver NOW!</text>
+  <text x="638" y="588" fill="#1E293B" font-size="14.5">• <tspan font-weight="700" fill="#0F766E">Single Umbilical Artery (SUA — 1%):</tspan> Missing 1 artery</text>
+  <text x="652" y="610" fill="#334155" font-size="13.5">(Normal = 2 arteries, 1 vein — "AVA") → Screen Renal/Cardiac/T18!</text>
+</svg>

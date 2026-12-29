@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Antepartum Fetal Monitoring — DFMC, NST &amp; Manning BPP</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Reactive NST Criteria · 5 Components of BPP (10 pts) · Score Action Ladder (OBG-64)</text>
+
+  <!-- Card 1: DFMC -->
+  <rect x="35" y="102" width="355" height="235" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="102" width="355" height="44" rx="14" fill="#0D9488"/>
+  <rect x="35" y="130" width="355" height="16" fill="#0D9488"/>
+  <text x="212" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">1. FETAL MOVEMENT (DFMC)</text>
+  <text x="55" y="176" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">Cardiff Count-to-10:</tspan></text>
+  <text x="55" y="200" fill="#334155" font-size="13.5">≥ 10 movements in 12 hours = Reassuring</text>
+  <text x="55" y="229" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">Sadovsky:</tspan> ≥ 3 kicks/hr (or ≥ 4/hr post-meal)</text>
+  <text x="55" y="258" fill="#1E293B" font-size="14"><tspan font-weight="700" fill="#0F766E">Alarm:</tspan> &lt; 10 in 12 hr → Do NST!</text>
+  <rect x="52" y="274" width="320" height="46" rx="8" fill="#F0FDFA"/>
+  <text x="212" y="302" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="700">Best time: Left lateral, after a meal!</text>
+
+  <!-- Card 2: NST -->
+  <rect x="415" y="102" width="750" height="235" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="415" y="102" width="750" height="44" rx="14" fill="#2563EB"/>
+  <rect x="415" y="130" width="750" height="16" fill="#2563EB"/>
+  <text x="790" y="131" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">2. NON-STRESS TEST (NST) — Start ≥ 32 wk (20 min Trace)</text>
+  <text x="440" y="176" fill="#166534" font-size="15" font-weight="700">✅ REACTIVE (Normal — High NPV &gt; 99%!):</text>
+  <text x="455" y="202" fill="#1E293B" font-size="14">• <tspan font-weight="700">≥ 32 wk:</tspan> ≥ 2 accelerations of <tspan font-weight="700">≥ 15 bpm × ≥ 15 sec</tspan> in 20 min</text>
+  <text x="455" y="226" fill="#1E293B" font-size="14">• <tspan font-weight="700">&lt; 32 wk:</tspan> ≥ 2 accelerations of <tspan font-weight="700">≥ 10 bpm × ≥ 10 sec</tspan> in 20 min</text>
+  <text x="455" y="250" fill="#1E293B" font-size="14">• Normal baseline <tspan font-weight="700">110–160 bpm</tspan> · Good variability (6–25 bpm)</text>
+  <line x1="440" y1="266" x2="1140" y2="266" stroke="#E2E8F0"/>
+  <text x="440" y="294" fill="#B91C1C" font-size="14.5" font-weight="700">⚠️ NON-REACTIVE at 20 min → Vibroacoustic stim (VAS) OR extend to 40 min!</text>
+  <text x="455" y="318" fill="#475569" font-size="13">(Fetal sleep cycles last 20–40 min! Still non-reactive → Do BPP / CST!)</text>
+
+  <!-- BPP 5 Components -->
+  <rect x="35" y="362" width="1130" height="175" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="362" width="1130" height="42" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="388" width="1130" height="16" fill="#7C3AED"/>
+  <text x="600" y="390" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">3. MANNING BIOPHYSICAL PROFILE (BPP) — 5 Items × 2 pts = 10 Points (30 min USG + NST)</text>
+
+  <rect x="55" y="420" width="206" height="98" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="158" y="446" text-anchor="middle" fill="#5B21B6" font-size="14" font-weight="700">1. NST (2 pts)</text>
+  <text x="158" y="472" text-anchor="middle" fill="#334155" font-size="12.5">Reactive trace</text>
+  <text x="158" y="494" text-anchor="middle" fill="#7C3AED" font-size="11.5" font-weight="700">Acute · Lost 1st!</text>
+
+  <rect x="275" y="420" width="206" height="98" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="378" y="446" text-anchor="middle" fill="#5B21B6" font-size="14" font-weight="700">2. Breathing (2 pts)</text>
+  <text x="378" y="472" text-anchor="middle" fill="#334155" font-size="12.5">≥ 1 episode ≥ 30 sec</text>
+  <text x="378" y="494" text-anchor="middle" fill="#7C3AED" font-size="11.5" font-weight="700">Acute · Lost 2nd</text>
+
+  <rect x="495" y="420" width="206" height="98" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="598" y="446" text-anchor="middle" fill="#5B21B6" font-size="14" font-weight="700">3. Movement (2 pts)</text>
+  <text x="598" y="472" text-anchor="middle" fill="#334155" font-size="12.5">≥ 3 body / limb moves</text>
+  <text x="598" y="494" text-anchor="middle" fill="#7C3AED" font-size="11.5" font-weight="700">Acute · Lost 3rd</text>
+
+  <rect x="715" y="420" width="206" height="98" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="818" y="446" text-anchor="middle" fill="#5B21B6" font-size="14" font-weight="700">4. Tone (2 pts)</text>
+  <text x="818" y="472" text-anchor="middle" fill="#334155" font-size="12.5">≥ 1 flex-extension</text>
+  <text x="818" y="494" text-anchor="middle" fill="#DC2626" font-size="11.5" font-weight="700">Acute · Lost LAST!</text>
+
+  <rect x="935" y="420" width="210" height="98" rx="10" fill="#EFF6FF" stroke="#60A5FA" stroke-width="2"/>
+  <text x="1040" y="446" text-anchor="middle" fill="#1E40AF" font-size="14" font-weight="700">5. Fluid / SDP (2 pts)</text>
+  <text x="1040" y="472" text-anchor="middle" fill="#334155" font-size="12.5">Pocket ≥ 2 × 2 cm</text>
+  <text x="1040" y="494" text-anchor="middle" fill="#1D4ED8" font-size="11.5" font-weight="700">CHRONIC hypoxia marker!</text>
+
+  <!-- Bottom Action Ladder -->
+  <rect x="35" y="560" width="265" height="86" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="167" y="590" text-anchor="middle" fill="#166534" font-size="16" font-weight="700">BPP 8–10 (Normal fluid)</text>
+  <text x="167" y="618" text-anchor="middle" fill="#166534" font-size="13.5">Reassuring → Repeat weekly</text>
+
+  <rect x="320" y="560" width="265" height="86" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="452" y="590" text-anchor="middle" fill="#92400E" font-size="16" font-weight="700">BPP 6 (Equivocal)</text>
+  <text x="452" y="618" text-anchor="middle" fill="#78350F" font-size="13.5">≥36w: Deliver · &lt;36w: Repeat 24h</text>
+
+  <rect x="605" y="560" width="265" height="86" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="737" y="590" text-anchor="middle" fill="#9A3412" font-size="16" font-weight="700">BPP 4 (Abnormal)</text>
+  <text x="737" y="618" text-anchor="middle" fill="#7C2D12" font-size="13.5">Deliver! (&lt;32w repeat same day)</text>
+
+  <rect x="890" y="560" width="275" height="86" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1027" y="590" text-anchor="middle" fill="#991B1B" font-size="16" font-weight="700">BPP 0–2 (Distress!)</text>
+  <text x="1027" y="618" text-anchor="middle" fill="#7F1D1D" font-size="13.5">DELIVER IMMEDIATELY (LSCS)</text>
+</svg>

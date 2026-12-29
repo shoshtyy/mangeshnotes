@@ -63,6 +63,10 @@ The **umbilical cord** is the baby's **lifeline**: a rope-like structure that jo
 
 ## 3. Umbilical Artery (UA) Doppler
 
+![[OBG-59-umbilical-doppler.svg]]
+*Umbilical artery Doppler waveform progression (`Normal → ↑ Resistance → AEDF → REDF`), MCA brain-sparing & anemia (`PSV > 1.5 MoM`), and ductus venosus `a-wave`. Verified vector diagram.*
+
+
 *Book: pp. 311-313*
 
 ### 3.1 First, what is Doppler? (from scratch)
@@ -185,6 +189,10 @@ The **ratio S/D** (and the indices RI and PI ➕) tell us how **resistant** the 
 
 ## 6. Single Umbilical Artery (SUA)
 
+![[OBG-59-single-umbilical-artery.jpg]]
+*H&E cross-section showing a **single umbilical artery (2-vessel cord: 1 artery + 1 vein)** instead of normal 3-vessel `"AVA"`. Screen for renal, cardiac & chromosomal anomalies! Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Single_umbilical_artery,_HE..jpg).*
+
+
 *Book: p. 314*
 
 ### 6.1 Features (book)
@@ -241,6 +249,26 @@ Details in [[OBG-64 - Antepartum Fetal Monitoring]].
 > **Memorization tip:** **"Placenta = Late; Cord = Variable; Anaemia = Sinusoidal."** (Details in [[OBG-65 - Intrapartum Fetal Monitoring]].)
 
 🩺 **Clinical tip:** **Sinusoidal pattern** (a smooth, wave-like baseline with no variability) is an **ominous sign of severe fetal anaemia or hypoxia** (Rh disease, fetomaternal haemorrhage, **vasa previa** bleeding: see [[OBG-55 - Placental Anomalies]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On Fetal Medicine rounds, Doppler dictates **timing of delivery** — read the report in exact order: **Umbilical Artery (UA)** (placental resistance) → **Middle Cerebral Artery (MCA)** (brain-sparing & fetal anemia) → **Ductus Venosus (DV)** (cardiac decompensation!).
+- **First-step clinic action:** In suspected **early-onset FGR**, plot UA PI/S-D ratio serially; in **Rh-sensitized** or parvovirus pregnancies, measure **MCA-PSV** (angle `< 30°`, **normal `< 1.5 MoM`**) non-invasively to avoid unnecessary amniocentesis.
+- **Red flags & escalation:** **Absent end-diastolic flow (AEDF)** → admit, give antenatal corticosteroids, continuous/daily surveillance, plan delivery around **`33–34 wk`**; **Reversed end-diastolic flow (REDF)** → delivery **`30–32 wk`**; **absent/reversed DV `a-wave`** → **imminent fetal acidemia/death — deliver NOW** (after steroid/MgSO₄ window if viable!).
+- **Common bedside mistakes:** Forgetting that **late-onset FGR (>32 wk)** can have a **normal UA Doppler** — rely on **CPR (`MCA PI / UA PI < 1.0–1.1`)** and falling MCA PI (**brain-sparing**) instead of declaring the baby "safe" from UA alone!
+- **Differential pearls:** **MCA low PI (high diastolic flow)** = **hypoxia / brain-sparing**; **MCA high PSV (`> 1.5 MoM`)** = **fetal anemia** (low viscosity = fast flow!). Remember **single umbilical artery (`2-vessel cord`)** mandates a careful anomaly scan (renal + cardiac).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D1["Normal UA\nS/D < 3"] --> D2["High Resistance\n↑ PI / S/D > 3"] --> D3["AEDF (flat)\nDeliver 33-34w"] --> D4["REDF (backflow!)\nDeliver 30-32w"]
+  D4 --> DV["Ductus Venosus\nAbsent/Rev a-wave -> NOW!"]
+```
 
 ---
 

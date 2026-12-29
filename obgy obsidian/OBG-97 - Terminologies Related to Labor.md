@@ -109,6 +109,10 @@ source: Marrow OBG Ed8, Vol 2, pp. 493-498
 
 ## 5. Position
 
+![[OBG-97-labor-terminology.svg]]
+*Fetal position circle (**`LOA` m/c · `ROP` m/c malposition**), 5 core definitions, **Crichton fifths engagement rule (`≤2/5`)**, and Leopold's 4 grips. Verified vector diagram.*
+
+
 **Definition: relationship of the denominator to the maternal pelvis.**
 
 **Most common positions:**
@@ -221,6 +225,25 @@ source: Marrow OBG Ed8, Vol 2, pp. 493-498
 > [!example] 🩺 Clinical tips & tricks
 > - **Fewer fingers above the brim = deeper head.** Always record this in the labour notes; it feeds into the partogram's "descent" column ([[OBG-99 - Partogram]]).
 > - **Engagement (0 station)** is linked to the ischial spines ([[OBG-94 - Maternal Pelvis]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Present every labor-ward patient in a crisp **5-part formula**: *"38 wk primi, **longitudinal lie**, **cephalic presentation**, **LOA position**, **flexed attitude**, **`2/5` palpable (engaged!)**."* — that single line tells the consultant everything about delivery feasibility.
+- **First-step labor-ward action:** Perform **all 4 Leopold's maneuvers systematically** (stand on mother's **right**, empty bladder, flexed knees, warm hands!): **1) Fundal grip** (which pole — soft broad breech vs. hard round ballottable head?), **2) Lateral grip** (smooth curve = fetal back vs. knobby = limbs!), **3) Pawlik's 3rd grip** (ballottable/floating vs. engaged?), **4) Pelvic 4th grip** (face mother's feet → **convergence = unengaged, divergence = engaged!**).
+- **Red flags & escalation:** **Oblique/transverse lie** (empty lower pole, head in flank!) at term or **ruptured membranes** → **cord prolapse / hand prolapse / uterine rupture risk!** Do **NOT** allow labor — confirm on USG and plan **ECV (`36–37 wk`, if eligible) or elective LSCS**!
+- **Common bedside mistakes:** Assessing **engagement by PV station alone** when massive **caput succedaneum** is misleadingly sitting at `+1` while **`4/5` of the head is still high above the pelvic brim!** Always trust **abdominal fifths (`Crichton rule: ≤ 2/5 palpable = ENGAGED!`)** first!
+- **Differential pearls:** **m/c position overall = `LOA`**; **m/c malposition = `ROP` (right occipito-posterior)** because sigmoid colon sits on the left and dextrorotation steers the fetal back right!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  L["5 Steps to Describe Fetus"] --> S1["Lie (Longitudinal)"] --> S2["Presentation (Cephalic)"] --> S3["Position (LOA m/c)"] --> S4["Attitude (Flexion)"] --> S5["Station / Fifths (<=2/5 = Engaged!)"]
+```
 
 ---
 

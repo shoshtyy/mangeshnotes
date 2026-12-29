@@ -104,6 +104,10 @@ source: Marrow OBG Ed8, Vol 2, pp. 424-426
 
 ## 3. Types of Abortion (the Comparison Table)
 
+![[OBG-80-abortions-comparison.svg]]
+*All 6 abortion types compared by **cervical os**, uterine size vs. POG, USG findings, and treatment, plus RPL & MTP 2021 summary. Verified vector diagram.*
+
+
 **Abbreviations:** POC = products of conception; POG = period of gestation.
 
 | Type | Clinical features (c/o) | Height of uterus (P/A) | Internal os | USG | Management |
@@ -186,6 +190,27 @@ Threatened ──(os opens)──► Inevitable ──(part expelled)──► I
 > - A woman with **fever + foul discharge after an abortion/unsafe procedure = septic abortion until proven otherwise**; ask about instruments, herbs and who performed it.
 > - **Abortion + shock** = think **septic** first (commonest), then **incomplete** (blood loss), also **ruptured ectopic** if not yet excluded.
 > - ➕ **Never give a uterotonic or perform curettage without antibiotic cover** in suspected septic abortion.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On casualty night shift, classify **every bleeding early pregnancy** with **two instant checks**: **1) Cervical os (open vs. closed)** and **2) TVS (viable / RPOC / empty)**.
+- **First-step ER action:** Stabilize ABCs + check Rh status (`Anti-D` if Rh−!). For **septic abortion** (fever, foul discharge, cervical motion tenderness, tachycardia), **start broad-spectrum IV antibiotics FIRST + IV fluids**, *then* gently evacuate **retained products** — never curette a septic, unstable uterus cold!
+- **Red flags & escalation:** **Septic shock, rigid tender abdomen, shoulder-tip pain, or gas on X-ray** after an unsafe/illegal termination → suspect **uterine perforation / bowel injury / clostridial sepsis** → urgent surgical exploration!
+- **Common bedside mistakes:** Performing **blind D&C** on **threatened abortion** (closed os + live fetus — reassure, rest, no need for surgical evacuation!) or calling **inevitable abortion** "incomplete" (bulging sac/products *at/in* an open os, nothing passed yet vs. partial passage with RPOC inside).
+- **Differential pearls:** **APLA syndrome** (for recurrent abortion!) = **≥ 1 clinical** (thrombosis OR **≥ 3 losses `< 10 wk`** OR ≥ 1 loss `≥ 10 wk` OR severe PE/FGR `< 34 wk`) + **≥ 1 lab** (LA / aCL / anti-β₂GP1 **positive twice, ≥ 12 wk apart**!). **Treat in pregnancy with `Low-dose Aspirin + LMWH`!**
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  B["1st-Tri Bleed"] --> OS{"Cervical Os?"}
+  OS -- "CLOSED" --> C["Live = Threatened · Empty = Complete\nDead/No FCA = Missed"]
+  OS -- "OPEN" --> O["RPOC = Incomplete · Bulging = Inevitable\nFever/Foul = Septic (Abx FIRST!)"]
+```
 
 ---
 

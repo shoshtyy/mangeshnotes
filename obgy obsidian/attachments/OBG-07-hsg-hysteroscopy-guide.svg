@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Gynaecological Investigations — HSG, Hysteroscopy &amp; Laparoscopy</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Optimal Cycle Timing · Distension Media &amp; Toxicity · Classic Radiograph Spotters (OBG-07)</text>  <rect x="35" y="100" width="550" height="260" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="550" height="14" fill="#2563EB"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">TIMING IN MENSTRUAL CYCLE (Exam Favorite!)</text>
+  <text x="58" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">HSG (Day 6–10):</tspan> Post-menstrual, <tspan font-weight="700">PRE-ovulatory!</tspan></text>
+  <text x="72" y="191" fill="#475569" font-size="12.5">(Avoids disrupting early pregnancy + thin endometrium!)</text>
+  <text x="58" y="219" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Hysteroscopy (Day 6–10):</tspan> Proliferative (thin lining)</text>
+  <text x="58" y="247" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Endometrial Biopsy (infertility):</tspan> <tspan font-weight="700">Day 21–24</tspan> (luteal!)</text>
+  <text x="58" y="275" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Pap Smear:</tspan> Mid-cycle (avoid menses/infection/coitus 48h)</text>
+  <text x="58" y="303" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Progesterone (ovulation):</tspan> <tspan font-weight="700">Day 21</tspan> (≥3 ng/mL)</text>
+  <text x="58" y="331" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Basal FSH / E2 / AFC:</tspan> <tspan font-weight="700">Day 2–3</tspan> (early follicular)</text>
+  <rect x="615" y="100" width="550" height="260" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#DC2626"/>
+  <rect x="615" y="126" width="550" height="14" fill="#DC2626"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">HYSTEROSCOPY DISTENSION MEDIA &amp; SAFETY</text>
+  <text x="638" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Diagnostic (Office):</tspan> <tspan font-weight="700">Normal Saline (0.9%)</tspan> or CO₂</text>
+  <text x="638" y="198" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#2563EB">Bipolar cautery:</tspan> <tspan font-weight="700">Normal Saline</tspan> (SAFEST! Max deficit <tspan font-weight="700">2,500 mL</tspan>)</text>
+  <text x="638" y="228" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">Monopolar cautery:</tspan> <tspan font-weight="700">1.5% Glycine / Sorbitol</tspan></text>
+  <text x="652" y="250" fill="#7F1D1D" font-size="12.5">(Non-electrolyte! Max fluid deficit = <tspan font-weight="700">1,000 mL</tspan>!)</text>
+  <rect x="635" y="268" width="510" height="74" rx="10" fill="#FEF2F2"/>
+  <text x="890" y="294" text-anchor="middle" fill="#991B1B" font-size="13.5" font-weight="700">⚠ GLYCINE TOXICITY (TURP-like Syndrome!):</text>
+  <text x="890" y="316" text-anchor="middle" fill="#7F1D1D" font-size="12.5">Hyponatremia · Cerebral edema · Ammonia · Seizures · Blindness!</text>
+  <text x="890" y="334" text-anchor="middle" fill="#7F1D1D" font-size="12">ALWAYS STOP surgery when deficit crosses threshold!</text>
+  <rect x="35" y="382" width="1130" height="180" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="382" width="1130" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="408" width="1130" height="14" fill="#0D9488"/>
+  <text x="600.0" y="409" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">CLASSIC HSG SPOTTER FINDINGS (Remember These Images!)</text>
+  <text x="60" y="448" fill="#0F766E" font-size="14" font-weight="700">• Normal HSG:</text><text x="235" y="448" fill="#1E293B" font-size="13.5">Inverted triangular cavity + thin smooth tubes + B/L intraperitoneal spill</text>
+  <text x="60" y="476" fill="#0F766E" font-size="14" font-weight="700">• Genital TB:</text><text x="235" y="476" fill="#1E293B" font-size="13.5">Beaded / Lead-pipe tubes · Tobacco-pouch · Golf-club · Dwarf / shriveled uterus</text>
+  <text x="60" y="504" fill="#0F766E" font-size="14" font-weight="700">• Asherman:</text><text x="235" y="504" fill="#1E293B" font-size="13.5">Irregular jagged filling defects (synechiae) · Honeycomb / moth-eaten cavity</text>
+  <text x="60" y="532" fill="#0F766E" font-size="14" font-weight="700">• Müllerian:</text><text x="235" y="532" fill="#1E293B" font-size="13.5">T-shaped (DES!) · Septate (&lt;90° acute!) vs. Bicornuate (&gt;105° obtuse! — confirm MRI!)</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">GOLD STANDARD: Tubal patency = Laparoscopy + Chromopertubation | Intrauterine pathology = Hysteroscopy!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Absolute CIs to HSG: Active PID · Pregnancy · Severe contrast allergy · Active uterine bleeding</text>
+</svg>

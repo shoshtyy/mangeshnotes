@@ -42,6 +42,10 @@ The last three chapters were about pregnancies that end **too early** ([[OBG-91 
 
 ## 2. Post-Term Pregnancy: Overview
 
+![[OBG-93-postterm-macrosomia.svg]]
+*Late-term vs. Post-term (`≥42 wk`), Clifford dysmaturity, **macrosomia elective LSCS cutoffs (`≥4.5 kg DM` / `≥5.0 kg non-DM`)**, and Johnson's formula. Verified vector diagram.*
+
+
 - **Total duration of pregnancy: 9 months + 7 days / 40 weeks / 280 days.**
 - **Post-term pregnancy: ≥ 42 weeks (≥ 294 days).**
   - **First step if h/o post-term pregnancy: review the menstrual history** (most "post-term" pregnancies are wrongly dated).
@@ -170,6 +174,27 @@ The last three chapters were about pregnancies that end **too early** ([[OBG-91 
 > - **Macrosomia is overestimated by clinical methods and under-estimated by ultrasound at term**; neither is perfect, so decide by *history, pelvis and labour progress*, not weight alone.
 > - **A diabetic mother with a big baby is the "perfect storm" for shoulder dystocia**: the baby's **shoulders and abdomen are bigger than the head**, so a head that comes easily may be followed by stuck shoulders. See [[OBG-95 - Contracted Pelvis, CPD and Types of Pelvis]]. *(I will confirm where the book teaches shoulder dystocia's management when we reach the labour chapters.)*
 > - **Optimising maternal glucose** is the best prevention ([[OBG-73 - Diabetes in Pregnancy Part 2]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **FIRST step in ANY "post-term (`≥ 42 wk`)" referral — RE-CHECK THE DATES!** Most "post-dates" cases are simply **wrong LMP / irregular cycles** — pull out the **1st-trimester CRL scan** before rushing to induce!
+- **First-step clinic action:** Starting at **`41+0 wk`**, offer **membrane sweeping + twice-weekly NST & AFI/SDP** (or **elective induction at `41 wk`** per modern practice — reduces stillbirth & meconium aspiration!). Check **Bishop score** first (`< 6` → cervical ripening; `≥ 6` → ARM + oxytocin!).
+- **Red flags & escalation:** **Suspected fetal macrosomia** (`EFW ≥ 4.0–4.5 kg` — **watch for polyhydramnios + GDM + slow descent in 2nd stage!**) → **elective LSCS** is recommended at **`≥ 4.5 kg` in diabetic** and **`≥ 5.0 kg` in non-diabetic** mothers to prevent **shoulder dystocia**!
+- **Common bedside mistakes:** Confusing **late-term (`41+0–41+6`)** vs. **post-term (`≥ 42+0`)**, OR attempting **mid-cavity forceps/vacuum** on a huge baby with stalled labor (major **shoulder dystocia + brachial plexus + OASIS** risk — **do LSCS instead!**).
+- **Differential pearls:** **Clifford dysmaturity** (post-term baby): **long thin peeling skin, long nails, alert "old-man" face, zero vernix/lanugo, meconium-stained cord/nails** — driven by **aging calcified placenta + oligohydramnios**. **Johnson's formula:** `EFW (g) = (SFH − n) × 155` (`n = 12` unengaged, `n = 11` engaged!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  PT["GA >= 41-42 wk"] --> S["2x/wk NST + AFI/SDP"] --> B{"Bishop Score?"}
+  B -- ">=6" --> O["ARM + Oxytocin"]
+  B -- "<6" --> R["Cervical Ripening -> Induce"]
+```
 
 ---
 

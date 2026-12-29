@@ -184,6 +184,10 @@ High-yield exam points: **levator ani = the most important support**, **cardinal
 
 ## 4. Classification
 
+![[OBG-27-popq-supports-surgery.svg]]
+*DeLancey **Levels I–III** pelvic supports, **POP-Q staging (`hymen = 0 cm`)**, and age/desire-based prolapse surgery chart. Verified vector diagram.*
+
+
 ### 4.1 Classification systems (table reproduced; printed p. 138)
 
 | **Classification system** | **POP-Q** | **Shaw** | **Baden-Walker** |
@@ -272,6 +276,27 @@ Vaginal prolapse
 > [!note] ➕ Beyond the book
 > - **Supravaginal elongation of cervix:** the **supravaginal part** is long while the vaginal part is normal (the cervix lengthens above the vaginal vault because of **cardinal ligament weakness**); the **vaginal part is elongated** in congenital elongation. Both cause apparent descent with a normal uterine body. They are treated with surgery such as the **Fothergill (Manchester) repair** (amputation of the elongated cervix and shortening of the cardinal ligaments); see OBG-28.
 > - **Paravaginal defects** (detachment of the arcus tendineus fascia) cause **cystocele**; **transverse defects** and **perineal body damage** cause **rectocele.**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **ALWAYS examine prolapse with a half-filled/empty bladder AND ask the patient to cough/strain (Valsalva)** — inspecting only at rest misses a Stage II–III descent! Remember **POP-Q uses the hymen = `0 cm`** (*negative = inside, positive = protruding outside*).
+- **First-step clinic action:** Map **which DeLancey level failed** using **Sims speculum**: **anterior wall bulge = Cystocele** (Level II anterior — watch **SUI**!), **posterior wall bulge = Rectocele** (Level II posterior — incomplete bowel emptying!), **high posterior = Enterocele** (pouch of Douglas!), **apical cervix/vault = Level I (Cardinal + Uterosacral!)**.
+- **Red flags & escalation:** **Chronic non-healing decubitus ulcer** on a procidentia mass → **take a punch biopsy** to exclude occult **squamous cell carcinoma of the cervix** before booking prolapse surgery! Remember a true decubitus ulcer is from **venous congestion + friction** (*NOT infection!*).
+- **Common bedside mistakes:** Skipping a **hidden ("occult") SUI test** (reduce the prolapse with a pessary/speculum and ask her to cough — severe cystocele **kinks the urethra**, masking SUI until after repair!).
+- **Differential pearls:** **Cervical elongation** mimics prolapse (**cervix protrudes while vault/fundus stays high**!) — check fundus position on bimanual exam!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D["DeLancey Levels"] --> L1["Level I: Cardinal + Uterosacral\n(Uterine / Vault!)"]
+  D --> L2["Level II: Endopelvic Fascia\n(Cystocele / Rectocele!)"]
+  D --> L3["Level III: Perineal Body\n(Gaping Introitus!)"]
+```
 
 ---
 

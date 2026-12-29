@@ -341,6 +341,10 @@ OBSTRUCTED LABOUR (Bandl's ring +)
 
 ## 8. Quick Comparison: Denominators and Engaging Diameters
 
+![[OBG-106-malpresentations-breech.svg]]
+*Breech types (`Frank · Complete · Footling`), assisted breech maneuvers (`Pinard · Lovset · Burns-Marshall · MSV · Piper`), and denominator chart. Verified vector diagram.*
+
+
 | Presentation | Denominator | Engaging diameter (as in the book) |
 |---|---|---|
 | **Vertex, well-flexed (OA)** | Occiput | **Sub-occipito-bregmatic 9.5 cm** |
@@ -359,6 +363,21 @@ OBSTRUCTED LABOUR (Bandl's ring +)
 - **Transverse lie: look for previa; never P/V before USG;** high risk of cord prolapse.
 - **ECV:** ≥ 36-37 weeks, terbutaline 0.25 mg SC 30 min earlier, anti-D if Rh-negative, CTG monitoring, **never with ruptured membranes or oligohydramnios.**
 - **Do not pull a prolapsed hand;** deliver by C-section.
+- **What you actually see / ask on rounds:** **Occipito-posterior (`OP`)** labor clues: mother screams with **agonizing backache**, slow/erratic contractions, early urge to push before full dilation, and **flat/saucer-shaped abdomen below umbilicus** (fetal limbs felt anteriorly!).
+- **First-step labor-ward action:** **Most OP (`~90%`) rotate spontaneously to OA** — encourage **upright/all-fours positioning, adequate analgesia, and patience**. For **transverse lie (`≥ 36 wk`)** with intact membranes → offer **ECV** (only with OT backup & **Anti-D if Rh−**!); **Face Mento-Anterior** can deliver vaginally — **Face Mento-Posterior & Brow = LSCS!**
+- **Red flags & escalation:** **Neglected transverse lie / hand prolapse** (`arm sticking out, dry contracted uterus, dead/distressed fetus`) → **STAT resuscitation + IV antibiotics + LSCS** (**NEVER** attempt internal version or pull the hand back!).
+- **Common bedside mistakes:** Doing **ECV** when contraindicated (**placenta previa, prior classical CS, PPROM, oligohydramnios, severe PE/abruption, twins, fetal distress**), OR **forcing a vaginal delivery in persistent Brow (`14 cm MV`)**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  MP["Malposition / Malpresentation"] --> OP["OP: Most rotate OA\n(Face-to-pubis if pers.)"]
+  MP --> TR["Transverse Lie: ECV (36-37w)\nor LSCS (NEVER vaginal!)"]
+  MP --> FB["Face MA: VD OK · Face MP / Brow:\nLSCS!"]
+```
 
 ---
 

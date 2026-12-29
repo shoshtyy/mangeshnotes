@@ -195,6 +195,10 @@ CL degenerates ──▶ ↓ Progesterone ──▶ endometrial support lost ─
 
 ## 4. Timeline of the Menstrual Cycle (p. 50)
 
+![[OBG-10-menstrual-cycle.png]]
+*Integrated **menstrual cycle chart** aligning basal body temperature (BBT), FSH/LH/Estrogen/Progesterone curves, ovarian follicle-to-corpus-luteum cycle, and uterine endometrial phases. Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:MenstrualCycle2_en.svg).*
+
+
 | Day | Event |
 |---|---|
 | **D1** | **First day of menstruation:** FSH rises; follicles recruited; **estrogen** begins to rise |
@@ -322,6 +326,18 @@ Androgens ──(Aromatase)──▶ ESTROGEN
 - **AMH = ovarian reserve (any day of the cycle);** granulosa cell tumour markers: inhibin B, AMH.
 - **Anovulatory cycle: irregular, heavy, painless.**
 - **Pregnancy CL is rescued by hCG; it works until the placenta takes over (about 10 weeks).**
+- **What you actually see / ask on rounds:** Map **every fertility/gynec blood test to the exact cycle day**: **`D2–3`** (`FSH/E2/AFC`) · **`D12–14`** (`LH surge`) · **`D21` (`7 d pre-menses`)** (`Progesterone ≥ 3 ng/mL` = ovulated!) — **never rely on the follicular phase length being "always 14 days"** (**the `LUTEAL` phase is fixed at ~14 days; follicular varies!**).
+- **Red flags & escalation:** **Heavy irregular bleeding with zero cramps** in a teen or perimenopausal woman → suspect **anovulatory cycle** (prolonged unopposed E2 → fragile overgrown endometrium!).
+- **Common bedside mistakes:** Thinking **estrogen alone** drives the **LH surge** — it requires **sustained HIGH E2 (`> 200 pg/mL × 48 hr`)** switching from negative → **positive feedback**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  F["FSH (Follicular)"] --> G["Granulosa -> E2"] --> H["Sustained High E2\n(>200 pg/mL x 48h)"] --> LH["LH Surge!\n(Ovulation 34-36h)"] --> P["Corpus Luteum -> Prog.\n(Fixed 14d luteal!)"]
+```
 
 ---
 

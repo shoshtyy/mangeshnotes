@@ -196,6 +196,10 @@ source_pages: "Marrow OBG Ed8, Vol 2, pp. 370-374"
 
 ## 4. Management of Heart Disease (p. 372)
 
+![[OBG-70-heart-disease-pregnancy.svg]]
+*3 peak times of cardiac failure, Mitral Stenosis, mWHO Class IV contraindications, delivery rules (NO Methergine!), and PPCM. Verified vector diagram.*
+
+
 ### 4.1 Intrapartum management: vaginal delivery (book)
 
 **Plan:** **spontaneous labour**; **induction if needed**:
@@ -365,6 +369,27 @@ In **mitral stenosis**, the valve between the **left atrium (LA)** and **left ve
 > - **Tachycardia (fever, anxiety, anemia, AF) is the enemy** in MS: correct it quickly (anemia/infection; see [[OBG-67 - Anemia in Pregnancy Part 1]]).
 > - **Atrial fibrillation** in MS → **LMWH/warfarin** (see [[OBG-69 - Drugs in Pregnancy]]); AF with rapid rate → **β-blocker/digoxin**.
 > - **Rheumatic fever prophylaxis (benzathine penicillin)** continues in pregnancy (➕).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Mitral stenosis (MS)** is the classic Indian obstetric cardiac patient — look for **tachycardia, orthopnea, pink frothy sputum, loud S1, and mid-diastolic murmur**. Tachycardia shortens diastolic filling time and sends her straight into **flash pulmonary edema**!
+- **First-step labor-ward action:** Watch the **3 peak windows of cardiac failure**: **`28–32 wk`**, **active labor/delivery**, and **immediately postpartum** (autotransfusion of ~500 mL blood from the contracted uterus!). Keep her **propped up (`45°`)**, give **early epidural analgesia**, avoid fluid overload, and **cut short the 2nd stage** with prophylactic forceps/vacuum!
+- **Red flags & escalation:** **mWHO Class IV** conditions (**Eisenmenger syndrome, severe pulmonary HTN, severe MS/AS, LVEF < 30%, Marfan with aortic root > 45 mm, prior PPCM with residual LV dysfunction**) → **pregnancy contraindicated** (advise termination early if encountered!).
+- **Common bedside mistakes:** **NEVER give Methergine (ergometrine)** or rapid **IV bolus oxytocin** in cardiac disease (causes severe vasoconstriction/hypertension/pulmonary edema & hypotension/tachycardia respectively!) — use **slow dilute IV oxytocin infusion** (`10–20 IU` in drip) and consider **furosemide** right after delivery!
+- **Differential pearls:** **Peripartum Cardiomyopathy (PPCM)** presents in the **last month of pregnancy to 5 months postpartum** with **EF `< 45%`** and **no prior heart disease** — treat with standard HF therapy (avoid ACEi/ARBs until postpartum, then safe to breastfeed with enalapril!) and counsel **high recurrence risk** in future pregnancies.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  HD["Cardiac Disease in Pregnancy"] --> T["Peak Failure:\n28-32w · Labor · IMMED. PP!"]
+  HD --> D["Delivery: Vaginal preferred\nEpidural + Cut 2nd stage short"]
+  HD --> M["PPH: Slow IV Oxytocin ONLY\n(NO Methergine / PGF2α!)"]
+```
 
 ---
 

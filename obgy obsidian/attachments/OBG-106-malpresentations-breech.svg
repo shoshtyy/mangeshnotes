@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Malpresentations — Breech Maneuvers &amp; Denominators</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Frank vs. Complete vs. Footling · Assisted Breech Delivery · Face / Brow / Transverse (OBG-106 &amp; OBG-107)</text>
+
+  <!-- Top: 3 Breech Types -->
+  <rect x="35" y="100" width="365" height="175" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="35" y="100" width="365" height="40" rx="14" fill="#16A34A"/>
+  <rect x="35" y="126" width="365" height="14" fill="#16A34A"/>
+  <text x="217" y="127" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">FRANK BREECH (65% — m/c!)</text>
+  <text x="55" y="170" fill="#1E293B" font-size="14">• Hips <tspan font-weight="700">FLEXED</tspan> · Knees <tspan font-weight="700">EXTENDED</tspan></text>
+  <text x="55" y="196" fill="#1E293B" font-size="13.5">• Feet up near face ("pike" position)</text>
+  <text x="55" y="224" fill="#166534" font-size="13.5" font-weight="700">• BEST prognosis (least cord prolapse!)</text>
+  <text x="55" y="250" fill="#475569" font-size="12.5">Note: Low-risk prolapse (~0.5%) · Buttocks = wedge</text>
+
+  <rect x="417" y="100" width="365" height="175" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="417" y="100" width="365" height="40" rx="14" fill="#D97706"/>
+  <rect x="417" y="126" width="365" height="14" fill="#D97706"/>
+  <text x="600" y="127" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">COMPLETE BREECH (10%)</text>
+  <text x="437" y="170" fill="#1E293B" font-size="14">• Hips <tspan font-weight="700">FLEXED</tspan> · Knees <tspan font-weight="700">FLEXED</tspan></text>
+  <text x="437" y="196" fill="#1E293B" font-size="13.5">• Sitting cross-legged ("tailor" pose)</text>
+  <text x="437" y="224" fill="#B45309" font-size="13.5" font-weight="700">• Cord prolapse risk: ~5%</text>
+  <text x="437" y="250" fill="#475569" font-size="12.5">Commoner in multiparas!</text>
+
+  <rect x="800" y="100" width="365" height="175" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="800" y="100" width="365" height="40" rx="14" fill="#DC2626"/>
+  <rect x="800" y="126" width="365" height="14" fill="#DC2626"/>
+  <text x="982" y="127" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">FOOTLING BREECH (25%)</text>
+  <text x="820" y="170" fill="#7F1D1D" font-size="14">• 1 or both hips/knees <tspan font-weight="700">EXTENDED</tspan></text>
+  <text x="820" y="196" fill="#7F1D1D" font-size="13.5">• Feet present BELOW buttocks</text>
+  <text x="820" y="224" fill="#991B1B" font-size="13.5" font-weight="700">• HIGHEST cord prolapse (~15%!) → LSCS!</text>
+  <text x="820" y="250" fill="#7F1D1D" font-size="12.5">Head entrapment risk if incomplete dilation</text>
+
+  <!-- Breech Maneuvers Card -->
+  <rect x="35" y="298" width="555" height="252" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="298" width="555" height="42" rx="14" fill="#2563EB"/>
+  <rect x="35" y="324" width="555" height="16" fill="#2563EB"/>
+  <text x="312" y="326" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">BREECH DELIVERY MANEUVERS (Memorize!)</text>
+  <text x="58" y="370" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Pinard maneuver:</tspan> Extended legs (frank breech — knee crease!)</text>
+  <text x="58" y="398" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Lovset maneuver:</tspan> <tspan font-weight="700">Extended arms / shoulders</tspan> (180° rotation!)</text>
+  <text x="58" y="426" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Burns-Marshall:</tspan> After-coming head (hang baby → feet arc up!)</text>
+  <text x="58" y="454" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Mauriceau-Smellie-Veit:</tspan> After-coming head (jaw flex + traction)</text>
+  <text x="58" y="482" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Piper Forceps:</tspan> <tspan font-weight="700">BEST/Safest</tspan> for after-coming head (perineal curve!)</text>
+  <rect x="55" y="498" width="510" height="38" rx="8" fill="#EFF6FF"/>
+  <text x="310" y="522" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="700">ECV (External Cephalic Version): Try at 36–37 wk (Rh− → Anti-D!)</text>
+
+  <!-- Denominators Card -->
+  <rect x="610" y="298" width="555" height="252" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="610" y="298" width="555" height="42" rx="14" fill="#7C3AED"/>
+  <rect x="610" y="324" width="555" height="16" fill="#7C3AED"/>
+  <text x="887" y="326" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">PRESENTATION · DENOMINATOR · DELIVERY MODE</text>
+  <text x="633" y="370" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">Vertex:</tspan> Occiput  ·  SOB 9.5 cm  ·  ✅ Vaginal</text>
+  <text x="633" y="398" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">Breech:</tspan> <tspan font-weight="700">Sacrum</tspan>  ·  Bitrochanteric 10 cm  ·  Mostly LSCS</text>
+  <text x="633" y="426" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">Face:</tspan> <tspan font-weight="700">Mentum (chin)</tspan>  ·  MA = VD ✓  ·  <tspan font-weight="700" fill="#DC2626">MP = LSCS!</tspan></text>
+  <text x="633" y="454" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">Brow:</tspan> Frontal eminence  ·  MV 14 cm  ·  <tspan font-weight="700" fill="#DC2626">LSCS!</tspan></text>
+  <text x="633" y="482" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#6D28D9">Transverse / Shoulder:</tspan> <tspan font-weight="700">Acromion / Scapula</tspan> · <tspan font-weight="700" fill="#DC2626">LSCS!</tspan></text>
+  <rect x="630" y="498" width="515" height="38" rx="8" fill="#F5F3FF"/>
+  <text x="887" y="522" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="700">Most common cause of Breech: Prematurity! (Term = Oligo/Anomaly)</text>
+
+  <!-- Bottom Strip -->
+  <rect x="35" y="572" width="1130" height="72" rx="12" fill="#0F172A"/>
+  <text x="600" y="603" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">TERM BREECH RULE (Hannah Term Breech Trial): Planned LSCS reduces perinatal mortality vs. planned vaginal breech!</text>
+  <text x="600" y="629" text-anchor="middle" fill="#E2E8F0" font-size="13.5">Golden Rule of Assisted Breech: "HANDS OFF" until the umbilicus / scapulae are born — pulling early extends the arms &amp; head!</text>
+</svg>

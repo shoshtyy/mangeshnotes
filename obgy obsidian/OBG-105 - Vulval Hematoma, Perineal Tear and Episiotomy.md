@@ -159,6 +159,13 @@ tags: [obg, obstetrics, labor, vulval-hematoma, perineal-tear, episiotomy, neet-
 
 ## 3. Episiotomy (pp. 541-542)
 
+![[OBG-105-episiotomy-blausen.png]]
+*Female perineum illustrating **median** vs. **mediolateral** episiotomy incision lines (mediolateral avoids anal sphincter / OASIS tears!). Source: [Blausen / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:Blausen_0355_Episiotomy.png).*
+
+![[OBG-105-crowning-blausen.png]]
+*Fetal head **crowning** at the introitus — optimal timing for episiotomy (only when clinically indicated, NOT routine!). Source: [Blausen / Wikimedia Commons (CC BY 3.0)](https://commons.wikimedia.org/wiki/File:Blausen_0294_Delivery_Crowning.png).*
+
+
 - **Definition:** **surgically planned incision of the perineum to facilitate delivery of the fetal head.**
 
 ### 3.1 Indications (p. 541)
@@ -239,6 +246,19 @@ tags: [obg, obstetrics, labor, vulval-hematoma, perineal-tear, episiotomy, neet-
 - **Repair within 24 hours; delayed repair ≥ 3 weeks.**
 - **Episiotomy is selective, not routine** (WHO). **Mediolateral protects the sphincter; median is easier to repair but extends more easily.**
 - **Cut muscles: bulbospongiosus, deep and superficial transverse perinei, pubococcygeus.**
+- **What you actually see / ask on rounds:** **ALWAYS perform a digital rectal exam (DRE)** after repairing any **deep perineal tear** — checking intact anterior rectal mucosa (`4°` tear!) and palpating sphincter tone between thumb (vagina) and index finger (rectum) catches **occult `3°/4°` OASIS tears** immediately!
+- **First-step labor-ward action:** **Vulval hematoma**: intense, relentless **perineal pain + swelling + urinary retention + unexplained tachycardia/falling Hb** → small stable (`< 5 cm`) = **ice + analgesics + catheter + observe**; **expanding/large (`> 5 cm`) or unstable** = **OT incision, evacuate clot, ligate bleeding vessels (often pudendal branches), pack/drain**!
+- **Red flags & escalation:** **3°/4° tears** must be repaired **in OT under regional/general anesthesia** with **good light, absorbable sutures (3-0/2-0 Vicryl/PDS), single-dose broad-spectrum IV antibiotic (`cefuroxime + metronidazole`), stool softeners/laxatives × 1–2 wk**, and **pelvic-floor physio follow-up**!
+- **Common bedside mistakes:** Performing **routine episiotomy** on every primigravida (NO — use selectively only when clinically indicated!) or cutting a **median episiotomy** when sphincter protection matters (**mediolateral at `45–60°`** sharply cuts **OASIS / anal sphincter tear** risk!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  T["Perineal Tear Grading"] --> G1["1°: Skin/Mucosa"] --> G2["2°: Perineal Muscles"] --> G3["3°: Anal Sphincter\n(3a/3b EAS · 3c IAS)"] --> G4["4°: Rectal Mucosa!\n(Repair in OT + Laxative)"]
+```
 
 ---
 

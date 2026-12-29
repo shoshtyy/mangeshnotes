@@ -66,6 +66,10 @@ In [[OBG-94 - Maternal Pelvis]] you learned the **passage**; in [[OBG-95 - Contr
 
 ## 3. Sutures and Fontanelles
 
+![[OBG-96-fetal-skull-diameters.svg]]
+*Superior fetal skull view (**Bregma diamond** vs. **Lambda triangle**), engaging AP diameters by presentation, and **Caput vs. Cephalhematoma**. Verified vector diagram.*
+
+
 **Fetal skull (book's figure):** the frontal bones (F), parietal bones (P) and occipital bone (O), with:
 - **Frontal / metopic suture** (between the two frontal bones).
 - **Coronal suture** (frontal-parietal).
@@ -193,6 +197,28 @@ In [[OBG-94 - Maternal Pelvis]] you learned the **passage**; in [[OBG-95 - Contr
 > - **Why jaundice?** The trapped blood breaks down into **bilirubin**; a large cephalhematoma can cause **neonatal jaundice** ➕.
 > - **A cephalhematoma after a vacuum/forceps delivery**: observe, **do not aspirate** (risk of infection) ➕; check for **jaundice and anaemia**; consider X-ray/CT if a skull fracture is suspected.
 > - **Vacuum extraction can also cause caput (called "chignon")**; cephalhematoma is a more serious complication ([[OBG-108 - Instrumental Delivery]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** On vaginal exam in active labor, **palpate TWO landmarks first**: follow the **sagittal suture** to find the **diamond-shaped anterior fontanelle (`Bregma` — 4 sutures, closes `12–18 mo`)** vs. the **Y-shaped triangular posterior fontanelle (`Lambda` — 3 sutures, closes `6–8 wk`)** — that instantly tells you **attitude AND position**!
+- **First-step labor-ward action:** Grade **moulding (`0, +, ++, +++`)** carefully: **`+`** = bones touching, **`++`** = overlapping but **reducible** with gentle finger pressure, **`+++`** = overlapping and **FIXED / irreducible** → warning flag for **CPD / obstructed labor!**
+- **Red flags & escalation:** Feeling **eyebrow/root of nose/frontal suture** = **Brow presentation** (**largest engaging diameter: `Mentovertical 14 cm`!** — vaginal delivery **IMPOSSIBLE** at term → **LSCS!**). Likewise, in a newborn with a rapidly expanding boggy scalp swelling crossing sutures or causing pallor/jaundice → rule out **subgaleal hemorrhage** (life-threatening!).
+- **Common bedside mistakes:** Confusing **Caput Succedaneum** with **Cephalhematoma** on NICU rounds — **Caput** = **edema, present AT birth, CROSSES suture lines, pits, disappears in 24–48 hr**; **Cephalhematoma** = **subperiosteal blood, appears hours AFTER birth, LIMITED by suture lines, firm/fluctuant, risks jaundice, resolves in weeks (NEVER aspirate!)**.
+- **Differential pearls:** Engaging AP diameters (`shortest → longest`): **Flexed Vertex = `SOB (9.5 cm)`** · **Face Mento-Anterior = `SMB (9.5 cm)`** · **Deflexed/OP = `OF (11.5 cm)`** · **Brow = `MV (14.0 cm)`!**
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  SK["Attitude -> Engaging Diameter"] --> F["Well-Flexed: SOB 9.5 cm"]
+  SK --> D["Deflexed / OP: OF 11.5 cm"]
+  SK --> B["Brow: MV 14 cm (LSCS!)"]
+  SK --> FA["Face MA: SMB 9.5 cm"]
+```
 
 ---
 

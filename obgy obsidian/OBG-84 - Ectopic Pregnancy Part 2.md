@@ -94,6 +94,10 @@ source: Marrow OBG Ed8, Vol 2, pp. 437-440
 
 ## 3. Management of an Unruptured Ectopic
 
+![[OBG-84-ectopic-mtx-guide.svg]]
+*Expectant vs. **Methotrexate (`50 mg/m² IM`)** vs. Laparoscopy criteria, absolute MTX contraindications, and discriminatory zone. Verified vector diagram.*
+
+
 ```
                          MANAGEMENT
         ┌─────────────────────┼──────────────────────┐
@@ -222,6 +226,27 @@ source: Marrow OBG Ed8, Vol 2, pp. 437-440
 
 > [!tip] Memorization tip
 > **Paalman (cervix): "Os closed inside, open outside; sac on endocervix; bleeding without cramps."** **Spiegelberg (ovary): "Sac in ovary + ovarian tissue in wall + ovarian ligament."** **Studdiford (abdomen): "no fistula, normal tubes/ovary, attached to peritoneum."**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** In a **hemodynamically stable** patient with empty uterus and **adnexal blob/bagel ring sign**, **verify ALL methotrexate (`MTX`) criteria** before prescribing a single dose: **`β-hCG < 5,000 mIU/mL`**, mass **`≤ 3.5–4 cm`**, **NO fetal cardiac activity**, **NO free fluid / rupture**, **normal CBC/LFT/RFT**, and **reliable follow-up**!
+- **First-step clinic action:** Give **single-dose IM `MTX 50 mg/m²`**, counsel strictly to avoid **alcohol, NSAIDs, folic acid, and intercourse** until negative, and measure **`β-hCG` on Day 4 and Day 7** — expect **`≥ 15%` drop between Day 4 and Day 7** (it often *rises slightly* on Day 4 — do NOT panic!).
+- **Red flags & escalation:** Sudden sharp unilateral pain after MTX (even with falling hCG!) → **rupture can still occur!** Evaluate urgently for hemoperitoneum and laparoscopy. Also check **Rh status** — give **`50 µg` Anti-D** if Rh-negative!
+- **Common bedside mistakes:** Choosing **salpingostomy** when the contralateral tube looks normal (recent evidence favors **salpingectomy** — same future pregnancy rate, zero risk of persistent trophoblast!); if you *do* perform salpingostomy, you **MUST follow serial β-hCG to zero** to catch retained trophoblast!
+- **Differential pearls:** **Heterotopic pregnancy** (simultaneous IUP + ectopic — `1:100` in **IVF**!) means seeing an intrauterine sac **does NOT rule out an ectopic** in ART patients! **Cervical / Cesarean scar ectopic** → **NO D&C** (catastrophic hemorrhage!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  UE["Unruptured Ectopic"] --> C{"β-hCG <5000 · <=3.5-4cm\nNo FCA · Stable?"}
+  C -- "YES" --> MTX["Methotrexate 50 mg/m² IM\n(Recheck β-hCG D4 & D7: >=15% ↓)"]
+  C -- "NO" --> S["Laparoscopic Salpingectomy\n(or Salpingostomy if fertility)"]
+```
 
 ---
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Cervical Screening — HPV, Pap, Vaccines &amp; CIN Rx</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">HPV 16/18/6/11 · Bethesda System · Screening Ages · LEEP / Cryo / Cone (OBG-44 &amp; OBG-45)</text>  <rect x="35" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="550" height="14" fill="#2563EB"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">HUMAN PAPILLOMAVIRUS (HPV) &amp; VACCINES</text>
+  <text x="58" y="166" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">High-Risk (Cancer):</tspan> <tspan font-weight="700">16 (m/c SCC), 18 (adeno!),</tspan> 31, 33, 45</text>
+  <text x="58" y="192" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#0F766E">Low-Risk (Warts):</tspan> <tspan font-weight="700">6 &amp; 11</tspan> (condyloma acuminata!)</text>
+  <text x="58" y="218" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#1D4ED8">Oncogenes:</tspan> <tspan font-weight="700">E6 → kills p53</tspan> · <tspan font-weight="700">E7 → kills Rb</tspan> (↑ <tspan font-weight="700">p16!</tspan>)</text>
+  <line x1="55" y1="234" x2="565" y2="234" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="58" y="258" fill="#1E293B" font-size="13">• <tspan font-weight="700">Cervarix (2v):</tspan> 16,18 · <tspan font-weight="700">Gardasil (4v):</tspan> 6,11,16,18</text>
+  <text x="58" y="282" fill="#1E293B" font-size="13">• <tspan font-weight="700">Gardasil-9 (9v):</tspan> + 31,33,45,52,58 · <tspan font-weight="700">Cervavac (India!)</tspan></text>
+  <text x="58" y="306" fill="#0F766E" font-size="12.5" font-weight="700">Best age: 9–14 yr (2 doses, 0 &amp; 6m) · ≥15 yr: 3 doses!</text>
+  <rect x="615" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#0D9488"/>
+  <rect x="615" y="126" width="550" height="14" fill="#0D9488"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">SCREENING GUIDELINES (ACOG / USPSTF / WHO!)</text>
+  <text x="638" y="166" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">&lt; 21 yr:</tspan> NO screening (even if sexually active!)</text>
+  <text x="638" y="196" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#0F766E">21–29 yr:</tspan> <tspan font-weight="700">Pap smear ONLY q3 yr</tspan></text>
+  <text x="638" y="226" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#0F766E">30–65 yr:</tspan> <tspan font-weight="700">Primary HPV q5 yr</tspan> (OR Co-test q5 yr · Pap q3 yr)</text>
+  <text x="638" y="256" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#475569">&gt; 65 yr:</tspan> STOP if adequate prior negatives (&amp; no CIN2+)</text>
+  <text x="638" y="286" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#D97706">India (NPCDCS):</tspan> <tspan font-weight="700">VIA q5 yr</tspan> (30–65 yr! 3–5% acetic acid!)</text>
+  <text x="638" y="308" fill="#475569" font-size="12">Fixative for Pap smear: <tspan font-weight="700">95% Ethyl Alcohol</tspan> (Ayre spatula + cytobrush)</text>
+  <rect x="35" y="345" width="1130" height="218" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="345" width="1130" height="40" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="371" width="1130" height="14" fill="#7C3AED"/>
+  <text x="600.0" y="372" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">BETHESDA REPORTING → COLPOSCOPY → CIN MANAGEMENT (OBG-45)</text>
+  <text x="60" y="413" fill="#5B21B6" font-size="13.5" font-weight="700">PAP RESULT</text>
+  <text x="275" y="413" fill="#5B21B6" font-size="13.5" font-weight="700">NEXT STEP</text>
+  <text x="630" y="413" fill="#5B21B6" font-size="13.5" font-weight="700">BIOPSY RESULT → TREATMENT</text>
+  <line x1="55" y1="422" x2="1145" y2="422" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="60" y="452" fill="#1E293B" font-size="13.5" font-weight="700">ASC-US</text>
+  <text x="275" y="452" fill="#1E293B" font-size="13">Reflex <tspan font-weight="700">HPV test</tspan> (if + → Colposcopy!)</text>
+  <text x="630" y="452" fill="#16A34A" font-size="13"><tspan font-weight="700">CIN 1 (LSIL):</tspan> Follow up q1 yr (most regress!)</text>
+  <text x="60" y="482" fill="#1E293B" font-size="13.5" font-weight="700">LSIL (≥25 yr)</text>
+  <text x="275" y="482" fill="#1E293B" font-size="13"><tspan font-weight="700">Colposcopy</tspan> (repeat Pap if 21–24 yr!)</text>
+  <text x="630" y="482" fill="#DC2626" font-size="13"><tspan font-weight="700">CIN 2 / CIN 3 (HSIL):</tspan> <tspan font-weight="700">LEEP / LLETZ</tspan> (preferred!)</text>
+  <text x="60" y="512" fill="#DC2626" font-size="13.5" font-weight="700">HSIL / ASC-H / AGC</text>
+  <text x="275" y="512" fill="#DC2626" font-size="13" font-weight="700">Immediate Colposcopy + Biopsy! (+ EB if AGC)</text>
+  <text x="630" y="512" fill="#1E293B" font-size="13"><tspan font-weight="700">Cold Knife Cone (CKC):</tspan> AIS · Suspected invasion · Unsat. colposc.</text>
+  <text x="60" y="542" fill="#475569" font-size="12.5">Colposcopy signs: <tspan font-weight="700">Acetowhite epithelium · Punctation · Mosaicism · Atypical vessels</tspan> | <tspan font-weight="700">Schiller's iodine:</tspan> Abnormal = MUSTARD YELLOW (no glycogen!)</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">GOLD STANDARD TO CONFIRM CIN = COLPOSCOPY-DIRECTED BIOPSY (NOT Pap! Pap = Screening!) · KOILOCYTES = Pathognomonic of HPV!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Remember: Cryotherapy ONLY if lesion &lt; 75% ectocervix, NO ECC involvement, NO suspicion of cancer, TZ fully visible!</text>
+</svg>

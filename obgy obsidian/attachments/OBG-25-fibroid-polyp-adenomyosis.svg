@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Uterine Fibroid (Leiomyoma) vs. Polyp vs. Adenomyosis</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Clinical Comparison · FIGO 0–8 Subclassification · Degenerations &amp; Rx (OBG-25 &amp; OBG-26)</text>  <rect x="35" y="100" width="1130" height="225" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="1130" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="1130" height="14" fill="#2563EB"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">MASTER 3-WAY CLINICAL COMPARISON (Never Miss on Rounds!)</text>
+  <text x="58" y="166" fill="#1E40AF" font-size="13.5" font-weight="700">FEATURE</text>
+  <text x="275" y="166" fill="#1E40AF" font-size="13.5" font-weight="700">FIBROID (Leiomyoma)</text>
+  <text x="585" y="166" fill="#1E40AF" font-size="13.5" font-weight="700">ADENOMYOSIS</text>
+  <text x="895" y="166" fill="#1E40AF" font-size="13.5" font-weight="700">ENDOMETRIAL POLYP</text>
+  <line x1="55" y1="175" x2="1145" y2="175" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="204" fill="#1E293B" font-size="13.5" font-weight="700">Age / Parity</text>
+  <text x="275" y="204" fill="#1E293B" font-size="13">30–40 yr · <tspan font-weight="700">Nullipara</tspan> (African/Obese)</text>
+  <text x="585" y="204" fill="#1E293B" font-size="13">40–50 yr · <tspan font-weight="700">Multipara</tspan></text>
+  <text x="895" y="204" fill="#1E293B" font-size="13">Perimen. / Tamoxifen users</text>
+  <text x="58" y="232" fill="#1E293B" font-size="13.5" font-weight="700">Key Symptom</text>
+  <text x="275" y="232" fill="#DC2626" font-size="13" font-weight="700">HMB + Pressure (Submucosal!)</text>
+  <text x="585" y="232" fill="#DC2626" font-size="13" font-weight="700">HMB + Severe Dysmenorrhea</text>
+  <text x="895" y="232" fill="#DC2626" font-size="13" font-weight="700">IMB / Post-coital / PMB</text>
+  <text x="58" y="260" fill="#1E293B" font-size="13.5" font-weight="700">Uterus on PV</text>
+  <text x="275" y="260" fill="#1E293B" font-size="13"><tspan font-weight="700">Irregular, firm, knobbly, painless</tspan></text>
+  <text x="585" y="260" fill="#1E293B" font-size="13"><tspan font-weight="700">Globular, boggy, tender (&lt;12w)</tspan></text>
+  <text x="895" y="260" fill="#1E293B" font-size="13">Normal size uterus</text>
+  <text x="58" y="288" fill="#1E293B" font-size="13.5" font-weight="700">Best Imaging / Rx</text>
+  <text x="275" y="288" fill="#1E293B" font-size="13">TVS/MRI · <tspan font-weight="700">Myomectomy / Hysterectomy</tspan></text>
+  <text x="585" y="288" fill="#1E293B" font-size="13">MRI (JZ &gt;12 mm) · <tspan font-weight="700">LNG-IUS</tspan></text>
+  <text x="895" y="288" fill="#1E293B" font-size="13">SIS/Hystero. · <tspan font-weight="700">Polypectomy</tspan></text>
+  <rect x="35" y="345" width="550" height="218" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="345" width="550" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="371" width="550" height="14" fill="#0D9488"/>
+  <text x="310.0" y="372" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">FIGO FIBROID TYPES (0–8) &amp; KEY SURGERY</text>
+  <text x="58" y="413" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">FIGO 0–2 (Submucosal):</tspan> Worst bleeding &amp; infertility!</text>
+  <text x="72" y="437" fill="#0F766E" font-size="13" font-weight="700">→ Rx: Hysteroscopic Myomectomy!</text>
+  <text x="58" y="465" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#2563EB">FIGO 3–4 (Intramural — m/c!):</tspan> 100% in muscle wall</text>
+  <text x="58" y="493" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#7C3AED">FIGO 5–7 (Subserosal):</tspan> Pressure · Pedunculated (torsion!)</text>
+  <text x="58" y="521" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#475569">FIGO 8 (Other):</tspan> Cervical / Broad ligament (ureter risk!)</text>
+  <text x="58" y="546" fill="#475569" font-size="12.5">Note: m/c benign pelvic tumor in women! (<tspan font-weight="700">Monoclonal, E2+P4</tspan>)</text>
+  <rect x="615" y="345" width="550" height="218" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="345" width="550" height="40" rx="14" fill="#DC2626"/>
+  <rect x="615" y="371" width="550" height="14" fill="#DC2626"/>
+  <text x="890.0" y="372" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">FIBROID DEGENERATIONS (Exam Favorites!)</text>
+  <text x="638" y="413" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">Hyaline (65%):</tspan> <tspan font-weight="700">MOST COMMON overall!</tspan></text>
+  <text x="638" y="441" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">Red (Carneous):</tspan> <tspan font-weight="700">m/c in PREGNANCY!</tspan> (2nd tri)</text>
+  <text x="652" y="464" fill="#7F1D1D" font-size="12.5">Acute pain + fever + ↑WBC → <tspan font-weight="700">Rx: CONSERVATIVE (NSAIDs!)</tspan></text>
+  <text x="638" y="492" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">Calcific:</tspan> Postmenopausal ("womb stone" / popcorn!)</text>
+  <text x="638" y="520" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">Sarcomatous (0.1–0.5%):</tspan> Rapid post-menop. growth</text>
+  <text x="638" y="544" fill="#475569" font-size="12.5">(Leiomyosarcoma — de novo! NOT from typical benign fibroid!)</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">BONNEY'S MYOMECTOMY RULE: Pre-op GnRH agonist shrinks fibroid (3–6 mo) — watch blurred capsule plane!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Uterine Artery Embolization (UAE): Good for completed family — AVOID if actively trying to conceive!</text>
+</svg>

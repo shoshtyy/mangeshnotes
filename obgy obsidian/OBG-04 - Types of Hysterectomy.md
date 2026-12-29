@@ -89,6 +89,10 @@ tags: [obg, gynaecology, hysterectomy, ureter, piver-rutledge, neet-pg, inicet]
 
 ## 2. Types of Hysterectomy (pp. 19-21)
 
+![[OBG-04-hysterectomy-types.svg]]
+*Piver / Querleu-Morrow hysterectomy comparison (Simple Type I vs. Modified Radical Type II vs. Radical Type III vs. Subtotal) + abdominal vs. vaginal clamp order. Verified vector diagram.*
+
+
 ### 2.1 Parametrium (figure, p. 19)
 - The figure shows the **uterus, cervix, vagina (divided into thirds), the parametrium ("all ligaments surrounding the uterus")**, the **lateral pelvic wall**, and the **uterine artery crossing over the ureter**.
 
@@ -217,6 +221,20 @@ Hysterectomy
 - **Subtotal (supracervical) hysterectomy for PPH.**
 - **Vaginal route: up to 16-18 weeks' size uterus;** shortest recovery.
 - **Clamping order: abdominal top-down (round ligament first); vaginal bottom-up (uterosacral first).**
+- **What you actually see / ask on rounds:** Post-op **radical hysterectomy** patients frequently fail their first voiding trial — **bladder atony** (injury to pelvic/hypogastric nerves!) is the **#1 complication**; leave Foley/CISC gently and retrain!
+- **Red flags & escalation:** Post-op **falling Hb + tachycardia + oliguria** (watch retroperitoneal hematoma!), OR **watery vaginal leak Day 5–10** (ureterovaginal fistula → **CT urogram**!).
+- **Common bedside mistakes:** **Blindly clamping bleeding near the pelvic sidewall** without identifying the ureter first, OR forgetting **cervical Pap screening** after a **subtotal (supracervical) hysterectomy**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  H["Ca Cervix Stage?"] --> T1["IA1 (no LVSI)\n-> Type I Simple"]
+  H --> T2["IA1 (+LVSI) / IA2\n-> Type II Mod. Radical"]
+  H --> T3["IB1-IB2 / IIA1\n-> Type III Radical (Wertheim)"]
+```
 
 ---
 

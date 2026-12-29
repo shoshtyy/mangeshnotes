@@ -132,6 +132,10 @@ Until now the bleeding in this "Obstetric Complications" section happened **befo
 
 ## 5. Placenta Previa vs Abruptio Placenta (the comparison)
 
+![[OBG-86-aph-previa-vs-abruption.svg]]
+*Classic bedside triad distinguishing **Placenta Previa**, **Abruptio Placenta**, and **Vasa Previa** + `"USG first — NO digital PV!"` rule. Verified vector diagram.*
+
+
 ### 5.1 Risk factors
 
 | | **Placenta previa** | **Abruptio placenta** |
@@ -171,6 +175,28 @@ Until now the bleeding in this "Obstetric Complications" section happened **befo
 > - **Smoking, hypertension and previous C-section** are the three high-yield risk factors that link both conditions to prevention counselling.
 > - ➕ **Rh-negative women with APH need anti-D** (see [[OBG-79 - Rh Negative Pregnancy]], where APH is listed as an indication).
 > - **Previous C-section + placenta previa → look for placenta accreta** ([[OBG-88 - Placenta Accreta Spectrum]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **FIRST RULE OF OBSTETRICS — "NO DIGITAL PV EXAM IN APH!"** Until **ultrasound explicitly rules out placenta previa**, keeping your fingers out of the cervix saves the mother from torrential, potentially fatal bleeding!
+- **First-step labor-ward action:** When any woman **`> 20–28 wk`** arrives bleeding PV, immediately: **1) Stabilize ABC + 2 wide-bore IVs + group/cross-match**, **2) Check uterus tone & FHR**, **3) Gentle abdominal palpation (NEVER PV!)**, and **4) Bedside transabdominal USG** to localize the placenta!
+- **Red flags & escalation:** **Silent hypotension, woody hard tender uterus, fetal bradycardia/IUD, and dark blood** → **concealed abruptio placentae** (far more dangerous than visible bleeding — **DIC & Couvelaire uterus** develop rapidly!). Remember **vasa previa** = bleeding right at **ROM** + sudden fetal distress!
+- **Common bedside mistakes:** Estimating blood loss only from what is on the bedsheet (**concealed abruption** hides `1–2 L` behind the placenta!), OR confusing **cervical polyp/ectropion** bleeding after intercourse (minimal, painless, confirmed on gentle **sterile speculum** *after* USG clears previa!).
+- **Differential pearls:** **Placenta Previa** = **painless, bright red, recurrent, soft uterus, normal/good FHR, malpresentation common**; **Abruptio** = **painful, dark red, woody/tender uterus, shock > visible loss, absent/distressed FHR**; **Vasa Previa** = **painless *at ROM*, fetal heart crashes immediately**.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  APH["APH (>20-28 wk Bleed)"] --> X["NO DIGITAL PV!\nStabilize + USG FIRST"]
+  X --> P["Painless + Soft uterus\n-> Placenta Previa"]
+  X --> A["Painful + Woody uterus\n-> Abruptio Placenta"]
+  X --> V["Painless at ROM + Fetal brady\n-> Vasa Previa!"]
+```
 
 ---
 

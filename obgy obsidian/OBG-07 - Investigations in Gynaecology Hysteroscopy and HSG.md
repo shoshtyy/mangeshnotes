@@ -132,6 +132,13 @@ tags: [obg, gynaecology, investigations, ultrasound, mri, sis, hsg, hysteroscopy
 
 ## 3. Invasive Procedures
 
+![[OBG-07-hsg-hysteroscopy-guide.svg]]
+*Cycle timing for gynaecological investigations (`HSG D6–10 · Progesterone D21 · FSH D2–3`), hysteroscopy distension media limits & classic HSG spotters. Verified vector diagram.*
+
+![[OBG-07-hsg-normal.png]]
+*Normal **hysterosalpingogram (HSG)**: inverted triangular uterine cavity, smooth thin fallopian tubes, and bilateral free intraperitoneal contrast spill. Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Hysterosalpingography_Normal.png).*
+
+
 ### 3.1 Saline Infusion Sonography (SIS) (p. 32)
 
 **Principle (flowchart):**
@@ -286,6 +293,18 @@ Do a TVS
 - **Smooth filling defect = polyp/fibroid; "moth-eaten" = Asherman.**
 - **Hysteroscopy fluid: salt-containing media stop at 2.5 L deficit; salt-free media stop at 1 L;** watch for hyponatraemia.
 - **Laparoscopy is the IOC for endometriosis and chronic pelvic pain; gold standard for PID and for tubal patency (chromopertubation).**
+- **What you actually see / ask on rounds:** **Track hysteroscopy fluid deficit OUT LOUD every 10–15 minutes in OT** — **`1.5% Glycine` (`monopolar`) max deficit = `1,000 mL`**; **`Normal Saline` (`bipolar`) max = `2,500 mL`**! Stop immediately at limit!
+- **Red flags & escalation:** **Sudden intraoperative bradycardia, confusion, hyponatremia (`Na⁺ < 120`), visual disturbance, or hypoxia** during hysteroscopy → **glycine intoxication / pulmonary edema** (stop procedure, Lasix, ICU, cautious hypertonic saline!).
+- **Common bedside mistakes:** Scheduling **HSG in the luteal phase** (risks irradiating/flushing an early pregnancy!) OR doing HSG with **active PID / purulent cervicitis**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  C["Cycle Day Timing"] --> D2["D2-3: FSH / E2 / AFC"] --> D6["D6-10: HSG & Hysteroscopy"] --> D21["D21: Prog. (>=3) & EB (TB/Inf.)"]
+```
 
 ---
 

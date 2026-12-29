@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Hirsutism vs. Virilization — Workup &amp; Cutoffs</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Modified Ferriman-Gallwey Score · Androgen Cutoffs · Source Localization (OBG-18)</text>  <rect x="35" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#D97706"/>
+  <rect x="35" y="126" width="550" height="14" fill="#D97706"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">HIRSUTISM vs. VIRILIZATION</text>
+  <text x="58" y="166" fill="#B45309" font-size="14" font-weight="700">HIRSUTISM (Slow, Benign — PCOS m/c!):</text>
+  <text x="72" y="192" fill="#1E293B" font-size="13.5">• Terminal dark hair in <tspan font-weight="700">androgen-dependent areas</tspan></text>
+  <text x="72" y="216" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">Modified Ferriman-Gallwey (mFG):</tspan> 9 sites × 0–4 = <tspan font-weight="700">0–36</tspan></text>
+  <text x="72" y="240" fill="#475569" font-size="13">Score ≥ 8 (white) / ≥ 4–6 (Asian!) = Hirsutism</text>
+  <line x1="55" y1="255" x2="565" y2="255" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="58" y="280" fill="#DC2626" font-size="14" font-weight="700">VIRILIZATION (Rapid → RULE OUT TUMOR!):</text>
+  <text x="72" y="305" fill="#7F1D1D" font-size="13">Clitoromegaly · Deep voice · Male balding · ↑ Muscle · ↓ Breast</text>
+  <rect x="615" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="615" y="126" width="550" height="14" fill="#2563EB"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">ANDROGEN CUTOFFS (Where Is It Coming From?)</text>
+  <text x="638" y="166" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Total Testosterone &gt; 150–200 ng/dL:</tspan></text>
+  <text x="652" y="190" fill="#DC2626" font-size="13.5" font-weight="700">→ OVARIAN TUMOR! (Sertoli-Leydig · Hilus cell)</text>
+  <text x="638" y="220" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">DHEA-S &gt; 700–800 µg/dL:</tspan></text>
+  <text x="652" y="244" fill="#DC2626" font-size="13.5" font-weight="700">→ ADRENAL TUMOR! (Order CT/MRI adrenal!)</text>
+  <text x="638" y="274" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">17-OHP (early AM follicular) &gt; 200 ng/dL:</tspan></text>
+  <text x="652" y="298" fill="#0F766E" font-size="13.5" font-weight="700">→ Non-Classical CAH (confirm ACTH stim &gt;1,000!)</text>
+  <rect x="35" y="345" width="1130" height="215" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="345" width="1130" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="371" width="1130" height="14" fill="#0D9488"/>
+  <text x="600.0" y="372" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">MANAGEMENT OF IDIOPATHIC / PCOS HIRSUTISM (Wait ≥ 6 Months to Judge!)</text>
+  <text x="60" y="415" fill="#0F766E" font-size="14" font-weight="700">1. FIRST-LINE PHARMACOLOGIC:</text>
+  <text x="360" y="415" fill="#1E293B" font-size="14"><tspan font-weight="700">COCPs</tspan> (suppress LH/T + <tspan font-weight="700">↑ SHBG!</tspan>) — anti-androgenic progestin (Drospirenone / CPA!)</text>
+  <text x="60" y="445" fill="#0F766E" font-size="14" font-weight="700">2. ADD-ON ANTI-ANDROGENS:</text>
+  <text x="360" y="445" fill="#1E293B" font-size="14"><tspan font-weight="700">Spironolactone</tspan> (DOC add-on — <tspan font-weight="700" fill="#DC2626">TERATOGENIC!</tspan> Pair w/ COCP!) · Finasteride · Flutamide</text>
+  <text x="60" y="475" fill="#0F766E" font-size="14" font-weight="700">3. TOPICAL / PHYSICAL:</text>
+  <text x="360" y="475" fill="#1E293B" font-size="14"><tspan font-weight="700">Eflornithine cream</tspan> (ODC inhibitor — slows facial hair!) · Laser / Electrolysis</text>
+  <text x="60" y="505" fill="#0F766E" font-size="14" font-weight="700">4. HYPERTRICHOSIS (NOT Hirsut.!):</text>
+  <text x="360" y="505" fill="#475569" font-size="13.5">Vellus hair in NON-androgen sites (Minoxidil · Phenytoin · Cyclosporine · Diazoxide)</text>
+  <text x="60" y="535" fill="#1E293B" font-size="13.5">Mnemonic: <tspan font-weight="700" fill="#0F766E">50% T = Ovary/Adrenal (25%+25%) + 50% Peripheral conversion</tspan> · <tspan font-weight="700">DHEA-S = 95–100% Adrenal!</tspan></text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">m/c CAUSE OF HIRSUTISM = PCOS (~70–80%) · 2nd = Idiopathic · Rule out Non-Classical CAH (17-OHP) &amp; Cushing!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">ALWAYS give contraception with Spironolactone / Finasteride / Flutamide → prevents feminization of a male fetus!</text>
+</svg>

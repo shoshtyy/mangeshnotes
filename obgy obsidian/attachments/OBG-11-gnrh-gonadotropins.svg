@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Reproductive Hormones — GnRH, LH, FSH &amp; Agonist vs. Antagonist</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Pulsatile Frequency Rules · Flare Effect · Synthetic Gonadotropins (OBG-11)</text>  <rect x="35" y="100" width="550" height="235" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="550" height="14" fill="#2563EB"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">GnRH PULSATILITY — THE MASTER SWITCH (Arcuate Nuc.)</text>
+  <text x="58" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#2563EB">FAST pulses (q60 min):</tspan> Favors <tspan font-weight="700">LH</tspan> (Follicular / PCOS!)</text>
+  <text x="58" y="198" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0D9488">SLOW pulses (q90–120 min):</tspan> Favors <tspan font-weight="700">FSH</tspan> (Luteal)</text>
+  <text x="58" y="228" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">CONTINUOUS infusion:</tspan> <tspan font-weight="700">DOWN-REGULATES</tspan> receptor →</text>
+  <text x="72" y="250" fill="#7F1D1D" font-size="13.5">↓↓ LH + ↓↓ FSH ("Chemical menopause / castration"!)</text>
+  <rect x="55" y="268" width="510" height="50" rx="10" fill="#EFF6FF"/>
+  <text x="310" y="298" text-anchor="middle" fill="#1E40AF" font-size="13.5" font-weight="700">Pulsatile GnRH = Stimulates (Kallmann!) | Continuous = Suppresses</text>
+  <rect x="615" y="100" width="550" height="235" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#DC2626"/>
+  <rect x="615" y="126" width="550" height="14" fill="#DC2626"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">GnRH AGONIST vs. ANTAGONIST (Exam Table!)</text>
+  <text x="638" y="168" fill="#1E293B" font-size="13.5"><tspan font-weight="700" fill="#DC2626">AGONISTS</tspan> (Leuprolide · Goserelin · Nafarelin):</text>
+  <text x="652" y="192" fill="#475569" font-size="13">• <tspan font-weight="700">INITIAL FLARE (1–2 wk!)</tspan> → then down-regulation</text>
+  <text x="652" y="214" fill="#475569" font-size="13">• Uses: Fibroids, Endometriosis, Central precocious pub., IVF</text>
+  <line x1="635" y1="232" x2="1145" y2="232" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="638" y="258" fill="#1E293B" font-size="13.5"><tspan font-weight="700" fill="#0F766E">ANTAGONISTS</tspan> (Cetrorelix · Ganirelix · Elagolix):</text>
+  <text x="652" y="282" fill="#475569" font-size="13">• <tspan font-weight="700">IMMEDIATE suppression</tspan> — <tspan font-weight="700" fill="#16A34A">NO FLARE!</tspan></text>
+  <text x="652" y="304" fill="#475569" font-size="13">• Uses: IVF short protocol (↓ OHSS!), Elagolix = PO endo.</text>
+  <rect x="35" y="355" width="1130" height="210" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="355" width="1130" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="381" width="1130" height="14" fill="#0D9488"/>
+  <text x="600.0" y="382" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">GLYCOPROTEIN FAMILY — SHARED α-SUBUNIT (Unique β-Subunit!)</text>
+  <text x="65" y="425" fill="#0F766E" font-size="14" font-weight="700">4 Brothers: FSH · LH · TSH · hCG</text>
+  <text x="415" y="425" fill="#1E293B" font-size="13.5">→ ALL share identical <tspan font-weight="700">α-subunit</tspan> (why hCG mimics TSH in T1 &amp; molar preg.!)</text>
+  <line x1="55" y1="438" x2="1145" y2="438" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="65" y="466" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#1D4ED8">FSH (t½ ~3–4 hr):</tspan> Granulosa cells → Aromatase → E2 · Recruits follicles · Sertoli cells (inhibin B!)</text>
+  <text x="65" y="494" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#7C3AED">LH (t½ ~20–30 min):</tspan> Theca cells → Androgens · <tspan font-weight="700">LH surge → Ovulation (34–36h)</tspan> · Leydig → Testosterone</text>
+  <text x="65" y="522" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">hCG (t½ ~24–36 hr):</tspan> Syncytiotrophoblast · Used as <tspan font-weight="700">trigger shot</tspan> in IVF (mimics LH surge! — ↑ OHSS risk!)</text>
+  <text x="65" y="548" fill="#475569" font-size="13">Synthetic meds: <tspan font-weight="700">hMG</tspan> (FSH+LH, Menopur) · <tspan font-weight="700">rFSH</tspan> (Gonal-F / Follistim) · <tspan font-weight="700">Kisspeptin</tspan> = upstream master pulse generator!</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">INHIBITORS: Dopamine · Stress (CRH) · Hyperprolactinemia · Leptin deficiency (anorexia) ALL suppress GnRH!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Kallmann Syndrome: Failed GnRH neuron migration from olfactory placode → Anosmia + Hypogonadotropic Hypogonadism!</text>
+</svg>

@@ -170,6 +170,10 @@ ECV in OPD at ≥ 37 weeks (printed "> 37")
 
 ## 3. Mechanism, Manoeuvres and Shoulder Delivery in Breech (pp. 553-554)
 
+![[OBG-106-malpresentations-breech.svg]]
+*Visual recall of **Frank / Complete / Footling breech**, key delivery maneuvers (`Lovset` arms · `MSV / Burns-Marshall / Piper` head), and `"hands off till umbilicus"` rule. Verified vector diagram.*
+
+
 ### 3.1 Mechanism of breech delivery (right sacro-anterior, RSA) (p. 553)
 
 1. **Engagement:** **buttocks engage in the right oblique diameter.**
@@ -299,6 +303,21 @@ Posterior shoulder and arm delivered
 - **Never induce or augment a breech labour.** Assisted breech delivery needs a **senior doctor, CTG, nil by mouth and a theatre ready.**
 - **Hands off the breech; flex the head; do not pull.** Piper's forceps give the safest after-coming head.
 - **Entrapped head:** **Duhrssen (preterm) or Zavanelli (term).**
+- **What you actually see / ask on rounds:** Identify **breech type** on USG/PV before planning delivery (**Frank = hips flexed, knees extended — safest for VD!**; **Complete = folded**; **Footling = feet lowest — highest cord prolapse risk, ALWAYS LSCS!**).
+- **First-step labor-ward action:** At **`36–37 wk`** offer **ECV** (reduces CS rate safely!). If term breech persists, **planned elective LSCS** carries lower perinatal morbidity/mortality (Term Breech Trial!). If conducting an **assisted vaginal breech** (e.g., precipitous/multipara): **"HANDS OFF until the umbilicus delivers!"**, keep fetal back **anterior**, **Lovset** for extended arms, and **Burns-Marshall / Mauriceau-Smellie-Veit (MSV) / Piper forceps** for the **after-coming head**!
+- **Red flags & escalation:** **Cord prolapse** (especially in footling/complete breech after ROM!) → keep fingers pushing presenting part **UP**, knee-chest/Trendelenburg position, **STAT LSCS**! **Head entrapment** in preterm breech → **Duhrssen cervical incisions** + senior help!
+- **Common bedside mistakes:** **Pulling on the breech feet/legs** before the shoulders deliver (causes **arms to extend above the head — nuchal arms** and **hyperextension of head**!), OR forgetting to rule out **extended fetal head / placenta previa / CPD** prior to breech trial!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  BR["Breech >= 36 wk"] --> E{"ECV Eligible?"}
+  E -- "YES (no CI)" --> EV["Attempt ECV (36-37w)\n(+ Anti-D if Rh-)"]
+  E -- "NO / Failed" --> C["Term LSCS (safest!)\n(Footling = ALWAYS LSCS)"]
+```
 
 ---
 

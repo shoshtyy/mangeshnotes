@@ -42,6 +42,10 @@ source: Marrow OBG Ed8, Vol 2, pp. 427-432
 
 ## 2. MTP Act and Amendments (2021)
 
+![[OBG-82-mtp-act-2021.svg]]
+*India **MTP Amendment Act 2021** opinion tiers (`≤20 wk = 1 RMP` · `20–24 wk = 2 RMPs` · `>24 wk = State Medical Board`), MMA/MVA regimens & Anti-D doses. Verified vector diagram.*
+
+
 ### 2.1 Upper gestational limits (as printed)
 - **MTP for congenital anomalies: up to 24 weeks.**
 - **MTP for contraceptive failure: up to 20 weeks.**
@@ -283,6 +287,27 @@ Outcomes:  • Excessive bleeding
 > - **2nd-trimester induction is "mini labour"**: admit, monitor bleeding and pain, and be ready to manage a **retained placenta** and **hemorrhage**.
 > - ➕ Prostaglandin side effects: **fever, vomiting, diarrhoea**; **carboprost** is **contraindicated in asthma** (bronchospasm).
 > - ➕ **Rh -ve women** need **anti-D** after any abortion (**50 µg < 12 weeks, 300 µg beyond**; see [[OBG-79 - Rh Negative Pregnancy]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Know **India's MTP Amendment Act 2021** cold for both NEET-PG and medico-legal ER practice: **always document exact GA, indication, signed Consent Form C, and RMP opinion(s)** — failure of contraception now covers **unmarried women too**!
+- **First-step clinic action:** Before initiating **first-trimester MMA** (`Mifepristone 200 mg PO` Day 1 → **`Misoprostol 800 µg` buccal/SL/vaginal 24–48 hr later**), **confirm intrauterine pregnancy on USG** (rule out ectopic!), check **Hb + blood group/Rh**, and schedule follow-up to confirm complete expulsion!
+- **Red flags & escalation:** Heavy soaking (`≥ 2 maxi pads/hr × 2 hr`), fever, persistent severe cramps, or rising/un-falling β-hCG post-MMA → rule out **incomplete abortion, septic abortion, or missed ectopic pregnancy** immediately!
+- **Common bedside mistakes:** Citing the **old 1971 law** (`12 wk / 20 wk`) instead of **MTP 2021** (**`≤ 20 wk = 1 RMP` · `20–24 wk = 2 RMPs` for special categories · `> 24 wk = State Medical Board` for substantial fetal anomalies; NO upper limit for life-saving emergency!**). Also forgetting **`50 µg` Anti-D** in Rh-negative women `< 12 wk`!
+- **Differential pearls:** **WHO/FOGSI MMA** is safest up to **`7–9 wk` (49–63 days)** outpatient (`Mifepristone + Misoprostol`); **Suction & Evacuation (MVA)** is rapid and preferred for incomplete/missed abortions or patients unable to return for follow-up.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  M["MTP Act 2021 (India)"] --> T1["<=20 wk: 1 RMP\n(incl. unmarried!)"]
+  M --> T2["20-24 wk: 2 RMPs\n(special categories)"]
+  M --> T3[">24 wk: State Med Board\n(substantial fetal anomaly)"]
+```
 
 ---
 

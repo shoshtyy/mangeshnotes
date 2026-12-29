@@ -105,6 +105,10 @@ Exam favourites: **definition (12 months)**, **ages (51 vs 47; <40; ≥55)**, **
 
 ## 2. Hormonal Profile of Menopause
 
+![[OBG-16-menopause-poi-hrt.svg]]
+*Menopause hormone shifts, **Primary Ovarian Insufficiency (`POI < 40 yr`)**, **HRT E-only vs. E+P** rules & absolute contraindications. Verified vector diagram.*
+
+
 | Hormone | Change |
 |---|---|
 | **Estrogen** | **↓** (**m/c estrogen after menopause: E1**, estrone, made in fat from adrenal androgens) |
@@ -347,6 +351,27 @@ HMG (Human Menopausal Gonadotropins)
 > - **POI patients need HRT until at least ~51 years** (the age of natural menopause), **for bone, heart, brain and vaginal health**, not just for symptoms. This is **replacement, not a risk-increasing therapy** (unlike HRT in older women). ➕
 > - **Pregnancy is possible in about 5-10% of women with POI** (the ovary may still release an egg now and then), so **contraception** must be discussed if they do not want a pregnancy. ➕
 > - **Always do a karyotype if <30**, because **Turner mosaic with a Y chromosome carries a risk of gonadal tumour** (gonadoblastoma), and the gonads may need removal. ➕ (see OBG-32)
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Remember menopause is a **retrospective clinical diagnosis (`12 consecutive months` of amenorrhea)** — you do **NOT** need a blood FSH test in a healthy **50-year-old** with classic hot flashes and skipped periods!
+- **First-step clinic action:** Reserve **FSH (> 25–40 IU/L × 2, ≥ 4 wk apart)** for women **`< 40–45 yr`** to diagnose **Primary Ovarian Insufficiency (POI)**! Screen all POI patients for **karyotype (`45,X` / Y-mosaicism!), `FMR1` premutation (Fragile X!), thyroid/adrenal autoantibodies**, and **DEXA bone density**.
+- **Red flags & escalation:** **ANY bleeding after 12 months of menopause (`PMB`)** is **endometrial cancer until proven otherwise** — order **TVS (`ET > 4 mm → biopsy!`)** immediately. Never tell a woman *"it's just your menopause clearing out"*!
+- **Common bedside mistakes:** Stopping **contraception too early** — women `< 50 yr` need contraception for **2 years** after their last period (`1 year` if `≥ 50 yr`!). Also leaving a **POI woman (`< 40 yr`) untreated without HRT** (accelerates **osteoporosis, MI, cognitive decline** — treat until **`~50–51 yr`**!).
+- **Differential pearls:** **Hot flashes** = m/c symptom (**SSRI/SNRI or NK3R blocker fezolinetant** if HRT contraindicated!); **GSM (vaginal dryness/dyspareunia/recurrent UTI)** = responds best to **low-dose local vaginal estrogen**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  M["12 Mo Amenorrhea"] --> A{"Age < 40 yr?"}
+  A -- "NO (~50 yr)" --> CL["Clinical Menopause\n(NO FSH needed!)"]
+  A -- "YES" --> P["FSH >25-40 x2 (4w apart)\n= POI -> HRT till ~50 yr!"]
+```
 
 ---
 

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">46,XY DSD — CAIS vs. PAIS vs. Swyer vs. 5α-Reductase</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Internal Organs · Breast · Hair · Gonadectomy Timing (OBG-31)</text>  <rect x="35" y="100" width="1130" height="345" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="1130" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="1130" height="14" fill="#2563EB"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">MASTER COMPARISON TABLE — NEVER CONFUSE THESE 4 IN NEET-PG / INI-CET!</text>
+  <text x="55" y="168" fill="#1E40AF" font-size="13" font-weight="700">FEATURE</text>
+  <text x="235" y="168" fill="#1E40AF" font-size="13" font-weight="700">CAIS (Morris)</text>
+  <text x="475" y="168" fill="#1E40AF" font-size="13" font-weight="700">SWYER (46,XY GD)</text>
+  <text x="720" y="168" fill="#1E40AF" font-size="13" font-weight="700">5α-REDUCTASE DEF.</text>
+  <text x="975" y="168" fill="#1E40AF" font-size="13" font-weight="700">MRKH (46,XX — Contrast)</text>
+  <line x1="55" y1="178" x2="1145" y2="178" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="55" y="212" fill="#1E293B" font-size="13" font-weight="700">Defect</text>
+  <text x="235" y="212" fill="#1E293B" font-size="12.5">Androgen receptor (X-linked)</text>
+  <text x="475" y="212" fill="#1E293B" font-size="12.5">SRY mutation (streak gonad)</text>
+  <text x="720" y="212" fill="#1E293B" font-size="12.5">No T → DHT conversion (AR)</text>
+  <text x="975" y="212" fill="#1E293B" font-size="12.5">Müllerian agenesis</text>
+  <rect x="50" y="226" width="1100" height="40" rx="6" fill="#EFF6FF"/>
+  <text x="55" y="251" fill="#1E293B" font-size="13" font-weight="700">Uterus</text>
+  <text x="235" y="251" fill="#DC2626" font-size="13" font-weight="700">ABSENT (AMH works!)</text>
+  <text x="475" y="251" fill="#16A34A" font-size="13" font-weight="700">PRESENT (NO AMH!)</text>
+  <text x="720" y="251" fill="#DC2626" font-size="13" font-weight="700">ABSENT (AMH works!)</text>
+  <text x="975" y="251" fill="#DC2626" font-size="13" font-weight="700">ABSENT</text>
+  <text x="55" y="292" fill="#1E293B" font-size="13" font-weight="700">Gonads</text>
+  <text x="235" y="292" fill="#1E293B" font-size="12.5">Testes (inguinal/abdo!)</text>
+  <text x="475" y="292" fill="#DC2626" font-size="12.5" font-weight="700">Streak gonads (↑↑ tumor!)</text>
+  <text x="720" y="292" fill="#1E293B" font-size="12.5">Testes (descend @ pub.)</text>
+  <text x="975" y="292" fill="#16A34A" font-size="12.5">NORMAL Ovaries!</text>
+  <rect x="50" y="306" width="1100" height="40" rx="6" fill="#EFF6FF"/>
+  <text x="55" y="331" fill="#1E293B" font-size="13" font-weight="700">Breasts</text>
+  <text x="235" y="331" fill="#16A34A" font-size="13" font-weight="700">WELL-DEV (T→E2!)</text>
+  <text x="475" y="331" fill="#DC2626" font-size="13" font-weight="700">ABSENT (no E2!)</text>
+  <text x="720" y="331" fill="#DC2626" font-size="13" font-weight="700">ABSENT (male pub.!)</text>
+  <text x="975" y="331" fill="#16A34A" font-size="13" font-weight="700">NORMAL (ovary OK!)</text>
+  <text x="55" y="372" fill="#1E293B" font-size="13" font-weight="700">Pubic/Axil Hair</text>
+  <text x="235" y="372" fill="#DC2626" font-size="13" font-weight="700">ABSENT / SPARSE!</text>
+  <text x="475" y="372" fill="#475569" font-size="12.5">Sparse / Normal</text>
+  <text x="720" y="372" fill="#16A34A" font-size="12.5">Normal male (@ pub.)</text>
+  <text x="975" y="372" fill="#16A34A" font-size="12.5">NORMAL!</text>
+  <rect x="50" y="386" width="1100" height="44" rx="6" fill="#FEF2F2"/>
+  <text x="55" y="413" fill="#1E293B" font-size="13" font-weight="700">Gonadectomy</text>
+  <text x="235" y="413" fill="#D97706" font-size="13" font-weight="700">AFTER puberty! (+ E2)</text>
+  <text x="475" y="413" fill="#DC2626" font-size="13" font-weight="700">IMMEDIATELY at Dx!</text>
+  <text x="720" y="413" fill="#475569" font-size="12.5">Usually raised male</text>
+  <text x="975" y="413" fill="#16A34A" font-size="12.5">NO gonadectomy!</text>
+  <rect x="35" y="466" width="1130" height="96" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="35" y="466" width="1130" height="40" rx="14" fill="#7C3AED"/>
+  <rect x="35" y="492" width="1130" height="14" fill="#7C3AED"/>
+  <text x="600.0" y="493" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">KEY VIVA DISTINCTION: WHEN DO YOU REMOVE Y-CHROMOSOME GONADS?</text>
+  <text x="60" y="532" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#DC2626">Swyer / Y-containing Streak Gonads:</tspan> ~30% <tspan font-weight="700">Gonadoblastoma / Dysgerminoma</tspan> risk → REMOVE <tspan font-weight="700">IMMEDIATELY</tspan>! (Can carry donor-egg pregnancy w/ HRT!)</text>
+  <text x="60" y="553" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#D97706">CAIS:</tspan> Low malignancy risk (&lt;5%) before puberty → <tspan font-weight="700">Wait till AFTER puberty</tspan> (let natural T→E2 build breasts &amp; bones!), then remove + HRT!</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">5α-REDUCTASE ("Guevedoces"): Raised female → MASCULINIZES AT PUBERTY (↑↑ T/DHT ratio!) · Testosterone = HIGH, Normal LH!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">CAIS Testosterone = Normal-to-HIGH MALE range (with ↑ LH) · Classic clue: Inguinal hernia in a phenotypically female girl!</text>
+</svg>

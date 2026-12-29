@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Female Genital Tuberculosis (FGTB) — Sites, HSG &amp; Rx</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Always Secondary (Hematogenous!) · Fallopian Tube #1 · Classic HSG Signs (OBG-35)</text>  <rect x="35" y="100" width="550" height="260" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="40" rx="14" fill="#DC2626"/>
+  <rect x="35" y="126" width="550" height="14" fill="#DC2626"/>
+  <text x="310.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">SITE FREQUENCY &amp; CLASSIC PATHOLOGY</text>
+  <text x="58" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">1. Fallopian Tube (90–100% — m/c!):</tspan> <tspan font-weight="700">Ampulla!</tspan></text>
+  <text x="72" y="192" fill="#475569" font-size="13">Usually <tspan font-weight="700">bilateral</tspan> · Hematogenous from lungs!</text>
+  <text x="58" y="220" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">2. Endometrium (50–70%):</tspan> Basal layer spared till late</text>
+  <text x="72" y="244" fill="#475569" font-size="13">Destruction → <tspan font-weight="700">Asherman syndrome</tspan> / 2° amenorrhea!</text>
+  <text x="58" y="272" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">3. Ovary (20–30%):</tspan> Adhesions · Peri-oophoritis</text>
+  <text x="58" y="300" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#DC2626">4. Cervix (5–15%):</tspan> <tspan font-weight="700">Mimics Ca Cervix!</tspan> (Always biopsy!)</text>
+  <text x="58" y="330" fill="#991B1B" font-size="13" font-weight="700">m/c Symptom: INFERTILITY (40–80%) · 2nd: Oligo/Amenorrhea</text>
+  <rect x="615" y="100" width="550" height="260" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="40" rx="14" fill="#2563EB"/>
+  <rect x="615" y="126" width="550" height="14" fill="#2563EB"/>
+  <text x="890.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">CLASSIC HSG SPOTTER SIGNS (Buzzwords!)</text>
+  <text x="638" y="168" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Beaded Tube:</tspan> Alternating strictures &amp; dilatations</text>
+  <text x="638" y="196" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Lead-Pipe / Rigid Tube:</tspan> Straight, stiff, no peristalsis</text>
+  <text x="638" y="224" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Tobacco-Pouch:</tspan> Hydrosalpinx + terminal clubbing</text>
+  <text x="638" y="252" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Golf-Club / Malt-Cross / Rosette:</tspan> Diverticular ends</text>
+  <text x="638" y="280" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Dwarf / Shriveled / T-shaped Cavity:</tspan> Synechiae!</text>
+  <text x="638" y="308" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Extravasation:</tspan> Contrast leaks into lymphatics/veins</text>
+  <text x="638" y="334" fill="#DC2626" font-size="12.5" font-weight="700">⚠ DO NOT do HSG if ACTIVE TB is suspected! (Spreads!)</text>
+  <rect x="35" y="382" width="1130" height="180" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="35" y="382" width="1130" height="40" rx="14" fill="#0D9488"/>
+  <rect x="35" y="408" width="1130" height="14" fill="#0D9488"/>
+  <text x="600.0" y="409" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">DIAGNOSIS &amp; NTEP TREATMENT (Same Standard 6-Month Regimen!)</text>
+  <text x="60" y="448" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">BEST specimen:</tspan> <tspan font-weight="700">Premenstrual Endometrial Biopsy (EB) / Aspirate</tspan> — <tspan font-weight="700">Cornual end</tspan> (Day 21–24, right before shed!)</text>
+  <text x="60" y="478" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Confirmatory tests:</tspan> AFB culture (MGIT — gold std!) · <tspan font-weight="700">CBNAAT / GeneXpert</tspan> (rifampicin resistance!) · Histology (caseating granuloma)</text>
+  <text x="60" y="508" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#0F766E">Laparoscopy clues:</tspan> Caseating tubercles · Straw-colored ascites · Beaded tubes · Frozen pelvis</text>
+  <text x="60" y="538" fill="#16A34A" font-size="14" font-weight="700">• Rx (NTEP): 2 HRZE + 4 HRE (6 months daily!) | Surgery ONLY for large persistent TOA / refractory pain · Fertility: IVF!</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">TRAP: Do NOT treat infertility from PCR ALONE if negative laparoscopy/histology (high false+!) — Confirm w/ composite criteria!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Remember: Tuboplasty in FGTB has ABYSMAL live birth rate &amp; ↑↑ ectopic risk → Go straight to IVF after ATT!</text>
+</svg>

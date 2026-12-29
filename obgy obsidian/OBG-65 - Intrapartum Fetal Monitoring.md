@@ -125,6 +125,10 @@ The book lists **five methods**:
 
 ## 4. Cardiotocography (CTG) (p. 348)
 
+![[OBG-65-ctg-output.jpg]]
+*Real **CTG tracing** showing **A** = FHR baseline (`~125–150 bpm` with accelerations), **B** = fetal movement markers, **C** = toco event markers, **D** = uterine activity. Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:CTG_Output.jpg).*
+
+
 ### 4.1 Equipment
 - **Same machine used for the NST** (non-stress test; see [[OBG-64 - Antepartum Fetal Monitoring]]).
 - **Parts:** a monitor + **2 transducers**:
@@ -214,6 +218,10 @@ A smooth, regular **"sine-wave"** pattern of the heart rate with **no beat-to-be
 ---
 
 ## 5. Deceleration (pp. 349-351)
+
+![[OBG-65-ctg-decelerations.svg]]
+*Visual **VEAL CHOP** spotter comparing Early (head), Late (placenta), Variable (cord), and Sinusoidal (fetal anemia) FHR decelerations + LION resuscitation. Verified vector diagram.*
+
 
 ### 5.1 Definition
 - **Deceleration:** a **drop in FHR by 15 bpm lasting 15 seconds to 2 minutes** (the book adds "ideally 15 secs").
@@ -420,6 +428,27 @@ Switch to continuous CTG
 ```
 
 See [[OBG-109 - Cesarean Section]] for operative delivery and [[OBG-108 - Instrumental Delivery]] for assisted vaginal delivery.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Walk up to any labor-ward monitor and read **DR C BRaVADO** in 15 seconds: **D**efine risk, **C**ontractions (≤ 5 in 10 min), **B**aseline **Ra**te (`110–160`), **V**ariability (`6–25 bpm` = **single best sign of intact fetal CNS/oxygenation!**), **A**ccelerations, **D**ecelerations, **O**verall ACOG category.
+- **First-step labor-ward action:** For **Category II** (e.g., recurrent variable or late decelerations with preserved variability), start **intrauterine resuscitation (`LION`)**: **L**eft lateral position, **I**V fluid bolus, **O**xygen (only if maternal hypoxia/per local protocol), **N**o/stop **oxytocin** (plus consider tocolytic if tachysystole!).
+- **Red flags & escalation:** **Category III trace** (**absent variability** + recurrent late/variable decelerations or bradycardia, OR **sinusoidal pattern** for ≥ 20 min = severe fetal anemia/hydrops/vasa previa!) → **immediate delivery (operative VD if fully dilated & low, else STAT Category-1 LSCS!)**.
+- **Common bedside mistakes:** Panicking over **early decelerations** (mirror image of contraction = benign head compression, **just observe!**) vs. missing subtle shallow **late decelerations** (onset/nadir *after* contraction peak = uteroplacental insufficiency!) or confusing a **resting fetal sleep cycle** (`20–40 min` reduced variability) with hypoxia.
+- **Differential pearls:** **`VEAL CHOP`**: **V**ariable → **C**ord compression; **E**arly → **H**ead compression; **A**cceleration → **O**K; **L**ate → **P**lacental insufficiency. If **cord compression/variable decels** are severe, do a quick **PV exam** to rule out **umbilical cord prolapse!**
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  CTG["CTG Strip Assessment"] --> C1["Cat I: Normal\n(110-160, mod var, early OK)"]
+  CTG --> C2["Cat II: Indeterminate\n(LION + Stop Oxy + Reassess)"]
+  CTG --> C3["Cat III: Absent var + Late/Var/Brady\nOR Sinusoidal -> DELIVER STAT!"]
+```
 
 ---
 

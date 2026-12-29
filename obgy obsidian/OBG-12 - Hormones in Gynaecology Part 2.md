@@ -452,6 +452,10 @@ Androgenic side effects **decrease** from 1st to 4th generation (the arrow on th
 
 ## 9. Drugs Related to Estrogen and Progesterone
 
+![[OBG-12-estrogen-progesterone-drugs.svg]]
+*Estrogen vs. Progesterone target actions + **SERMs (`Tamoxifen · Raloxifene · Clomiphene`), Aromatase Inhibitors (`Letrozole`) & SPRMs (`Mifepristone · Ulipristal`)** receptor matrix. Verified vector diagram.*
+
+
 ### 9.1 SERMs (Selective Estrogen Receptor Modulators) (printed p. 64)
 
 **Action: estrogen agonist on some tissues + estrogen [antagonist] on other tissues.**
@@ -501,6 +505,27 @@ Androgenic side effects **decrease** from 1st to 4th generation (the arrow on th
 > - **Ulipristal** = emergency contraception effective up to **120 hours (5 days)**, more effective than levonorgestrel, and useful for **fibroid shrinkage**. ➕ (the book does not give the 5-day figure here; see OBG-40.)
 > - **Mifepristone + misoprostol** is the standard **medical abortion** regimen (see OBG-82).
 > - **Mifepristone** makes the cervix soft and sensitises the uterus to prostaglandins; it is contraindicated in **chronic adrenal failure, long-term steroid use, bleeding disorders, anticoagulant therapy, and suspected ectopic pregnancy.** ➕
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Always check **breast/VTE/endometrial cancer history** before writing ANY estrogenic drug (**COCPs, HRT, tamoxifen**)! Ask specifically about **unscheduled vaginal bleeding** in every woman taking **tamoxifen** (acts as an **agonist** in the endometrium!).
+- **First-step clinic action:** For **Tamoxifen-associated bleeding**, order **TVS + endometrial biopsy** promptly (never assume "just hormonal spotting!"). When switching postmenopausal ER+ breast cancer patients or inducing ovulation in **PCOS**, remember **Letrozole** lowers E2 everywhere *without* stimulating the endometrium!
+- **Red flags & escalation:** **Unilateral calf swelling, sudden pleuritic chest pain, severe headache with focal deficits, or visual aura** on estrogen therapy or tamoxifen → **stop immediately and rule out DVT/PE/stroke!**
+- **Common bedside mistakes:** Prescribing **estrogen-alone HRT** to a woman **with an intact uterus** (unopposed estrogen → **endometrial hyperplasia & cancer!**), OR giving **Paroxetine** alongside **Tamoxifen** (inhibits **CYP2D6**, blocking tamoxifen activation!).
+- **Differential pearls:** **Tamoxifen** = *Breast Antagonist, Uterus **Agonist*** (↑ Endo Ca!); **Raloxifene** = *Breast Antagonist, Uterus **Neutral*** (NO ↑ Endo Ca, still ↑ VTE!); **Clomiphene** = anti-estrogenic on cervical mucus/lining (unlike **Letrozole**!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D["Receptor Selectivity"] --> TAM["Tamoxifen: Breast -\nUterus + (Endo Ca!)"]
+  D --> RAL["Raloxifene: Breast -\nUterus Neutral · Bone +"]
+  D --> LET["Letrozole (AI): ↓↓ E2\n1st-line PCOS Fertility!"]
+```
 
 ---
 

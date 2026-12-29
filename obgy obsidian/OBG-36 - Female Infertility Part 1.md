@@ -218,6 +218,10 @@ Signs that suggest ovulation **happened**:
 > **Granulosa = "G for Good feedback" (oestrogen, inhibin B, AMH). Theca = androgens.** When follicles run out, **inhibin B and oestrogen fall -> FSH rises** (loss of negative feedback). That is why **raised FSH = ovarian failure**.
 
 ## 7. Tests for Ovarian Reserve (pp. 189-190)
+
+![[OBG-36-infertility-ovulation-reserve.svg]]
+*WHO anovulation Groups I–III, ovulation tests (`D21 Progesterone ≥3`), ovarian reserve (**`AMH` best!**) & tubal patency quick guide. Verified vector diagram.*
+
 **Purpose: to check whether enough follicles are present in the ovary.**
 
 ### 7.1 Tests done on day 2-3 of the cycle
@@ -284,6 +288,27 @@ Signs that suggest ovulation **happened**:
 
 > [!tip] Memorization tip
 > **POI treatment: "Symptoms -> HRT; Pregnancy -> donor eggs".** Spontaneous conception is rare once reserve is gone.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Don't put an infertile woman through invasive tubal tests **before checking the partner's semen analysis** (`~30–35%` male factor!) — and remember **workup starts at `12 mo`** if `< 35 yr`, **`6 mo`** if `≥ 35 yr`, and **immediately** if **`≥ 40 yr` / amenorrhea / known tubal disease**!
+- **First-step clinic action:** Confirm ovulation cheaply with **mid-luteal (`Day 21` — or `7 days before next period`!) serum progesterone (`≥ 3 ng/mL`)**; predict ovulation ahead with **urine LH surge kits** (ovulation follows in `24–36 hr` — time intercourse!). Assess **ovarian reserve** with **`AMH` (best, cycle-independent!) + `AFC` (`D2–3`)**.
+- **Red flags & escalation:** **Low `AMH < 1.0 ng/mL` / `AFC < 5–7` / `D2–3 FSH > 10–12 IU/L`** in a young woman `< 40 yr` → warn about **diminished ovarian reserve / POI** and fast-track fertility referral (**do NOT waste 2 years on expectant waiting!**).
+- **Common bedside mistakes:** Ordering **`AMH` expecting it to tell "egg quality"** (**NO — AMH predicts egg *quantity* / IVF response, maternal AGE predicts *quality*!**), OR drawing **"Day 21 progesterone"** on a woman with a 45-day cycle (must draw **`7 days before expected menses`**, NOT literal calendar Day 21!).
+- **Differential pearls:** **WHO Group I (`↓ FSH/↓ E2`)** = Kallmann/hypo → `hMG/pulsatile GnRH`; **Group II (`PCOS` — 85%!)** → **`Letrozole` 1st-line**; **Group III (`↑↑ FSH` — POI)** → **`Donor egg IVF`**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  INF["Female Infertility"] --> OV["Ovulation: D21 Prog (>=3)"]
+  INF --> RS["Reserve: AMH (best!) + AFC"]
+  INF --> W["WHO I: GnRH/hMG · II: Letrozole\n· III (POI): Donor Egg IVF"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Causes:** **ovarian (20-40%, most common) > tubal > uterine > cervical/unexplained.**

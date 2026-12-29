@@ -222,6 +222,10 @@ This is the **46,XY half of DSD**: a baby with **testes (XY) but female or ambig
 
 ## 7. Master Comparison of 46,XY DSD
 
+![[OBG-31-dsd-46xy-matrix.svg]]
+*Side-by-side matrix of **CAIS (`Morris`) vs. Swyer (`46,XY GD`) vs. `5α-Reductase` vs. MRKH (`46,XX`)** + gonadectomy timing rule. Verified vector diagram.*
+
+
 | Feature | **CAIS** | **PAIS** | **Swyer** | **5α-reductase def.** |
 |---|---|---|---|---|
 | **External genitalia at birth** | **Female** | **Ambiguous** | **Female** | **Female** |
@@ -231,6 +235,29 @@ This is the **46,XY half of DSD**: a baby with **testes (XY) but female or ambig
 | **Pubic/axillary hair** | **Scanty** | **Scanty (1-2)** | **Scanty** | **Absent** |
 | **Virilisation at puberty** | **No** | **Yes** | **No** | **Yes** |
 | **Gonadectomy** | **After puberty (14-16 yrs)** | **ASAP** | **ASAP** | (as per reared sex) |
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Classic **`CAIS (Morris)`** presentation: *"Tall, stunningly feminized 17-year-old girl with **great breasts**, **NO pubic or axillary hair**, **no periods**, and history of **bilateral inguinal hernia repair** as a toddler!"* — **`46,XY` + absent uterus + testes!**
+- **First-step clinic action:** Order **pelvic USG/MRI (confirm uterus absent/present!) + karyotype + LH/FSH/testosterone/DHT**. **Never disclose karyotype bluntly or call a woman "biologically male"** — use **sensitive, multidisciplinary DSD counseling** respecting lived gender identity!
+- **Red flags & escalation:** **Y-chromosome streak gonads (`Swyer 46,XY` or Turner `45,X/46,XY` mosaic)** carry **`~25–30%` risk of gonadoblastoma / dysgerminoma** → **remove gonads IMMEDIATELY at diagnosis!** (Unlike **CAIS**, where malignant risk is low `< 5%` till adulthood → **leave testes until AFTER puberty** for natural breast/bone development, *then* remove + give estrogen HRT!).
+- **Common bedside mistakes:** Confusing **MRKH (`46,XX`)** with **CAIS (`46,XY`)** — both have **normal breasts + absent uterus + blind vaginal pouch!** Instant tie-breaker: **Hair!** (**MRKH = NORMAL pubic/axillary hair + ovaries**; **CAIS = ABSENT/SPARSE hair + testes + high male T!**).
+- **Differential pearls:** **`5α-reductase deficiency`** (`"guevedoces"`): **ambiguous/female newborn → virilizes dramatically at puberty** (↑ T/DHT ratio!), **NO breasts**, **NO uterus**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  XY["46,XY Phenotypic Female"] --> U{"Uterus Present?"}
+  U -- "YES (No AMH)" --> SW["Swyer (46,XY GD)\n-> Gonadectomy NOW!"]
+  U -- "NO (AMH Works)" --> B{"Breasts?"}
+  B -- "Well-dev + No hair" --> CA["CAIS -> Gonadectomy POST-pub."] 
+  B -- "No breast + Pub. viril." --> R5["5α-Reductase Def."]
+```
+
+---
 
 ## High-Yield Summary Box
 - **46,XY DSD:** **female external genitalia** (**CAIS m/c**, Swyer, 5α-reductase deficiency, LH receptor defect) **or ambiguous** (PAIS, ovotestis, CAH-type enzyme defects).

@@ -299,6 +299,10 @@ Eclampsia with fetal distress → check FETAL HEART SOUNDS (FHS)
 
 ## 9. Magnesium Sulphate (pp. 404-405)
 
+![[OBG-75-pih-mgso4-guide.svg]]
+*Visual summary of **Pritchard vs. Zuspan MgSO₄**, therapeutic levels (`4.8–8.4 mg/dL`), bedside monitoring triad, and calcium gluconate antidote. Verified vector diagram.*
+
+
 > **Use: prevention and treatment of seizures in a hypertensive pregnant female.**
 
 ### 9.1 Mechanism (MOA) (book)
@@ -383,6 +387,25 @@ Eclampsia with fetal distress → check FETAL HEART SOUNDS (FHS)
 
 > [!tip] Memorization tip
 > **MgSO₄ uses: "Prevent (severe PE, impending, HELLP), Treat (eclampsia), Protect (preterm < 32 weeks), NOT a tocolytic."**
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** During an **eclamptic fit**, stay calm: protect the airway, roll to **left lateral position**, suction secretions, give high-flow O₂, insert two wide-bore IV cannulas — **DO NOT** shove hard objects into the mouth or rush her straight to OT mid-seizure!
+- **First-step labor-ward action:** Load **MgSO₄ immediately** (**Pritchard**: `4 g IV` slow over 5–10 min + `5 g IM` in each buttock = `14 g` total; OR **Zuspan**: `4 g IV` load + `1–2 g/hr IV` infusion) AND treat **acute severe HTN (`≥ 160/110`)** within **30–60 min** using **IV labetalol (`20→40→80 mg`)** OR **oral nifedipine (`10→20 mg`)** OR **IV hydralazine**.
+- **Red flags & escalation:** **Before EVERY maintenance dose of MgSO₄**, check the **bedside toxicity triad**: **1) Patellar reflex present**, **2) Respiratory rate `≥ 12–16/min`**, **3) Urine output `≥ 30 mL/hr` (`≥ 100 mL/4 hr`)**! If absent reflex or RR `< 12` → **STOP MgSO₄ immediately** and give **antidote: `10 mL` of 10% IV Calcium Gluconate (`1 g`) slow over 3–10 min**!
+- **Common bedside mistakes:** **Doing an immediate C-section on an unstable, un-resuscitated eclamptic** (high maternal mortality!) — stabilize airway, BP, and MgSO₄ **first**, then deliver (vaginal induction OK if Bishop favorable and no fetal distress!). Also never use **ACEi/ARBs** or **nitroprusside** routinely, and reduce MgSO₄ maintenance dose in **renal failure / oliguria**!
+- **Differential pearls:** **MgSO₄ is the DOC** over phenytoin/diazepam for **both seizure prevention AND treatment**; continue for **24 hours after delivery or after the last seizure**, whichever is **later**! (And remember **breakthrough fit on MgSO₄** → give extra **`2 g IV`** bolus!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  E["Eclampsia Fit!"] --> A1["ABC + Airway + L lateral"] --> A2["MgSO4 Loading!\n(4g IV + 10g IM Pritchard)"] --> A3["Control BP >=160/110\n(Labetalol / Nifedipine)"] --> A4["Deliver Placenta!\n(Only definitive cure!)"]
+```
 
 ---
 

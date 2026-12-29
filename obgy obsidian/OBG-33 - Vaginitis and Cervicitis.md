@@ -69,6 +69,13 @@ Vaginal discharge is the **most common gynaecological complaint**, and this chap
 
 ## 3. Vaginitis: The Master Table (pp. 171-173)
 
+![[OBG-33-vaginitis-naco-kits.svg]]
+***BV vs. Trichomonas vs. Candida** (`pH`, whiff, microscopy, partner Rx) + **India NACO Color-Coded Syndromic Kits 1–7**. Verified vector diagram.*
+
+![[OBG-33-clue-cells.jpg]]
+*Classic **clue cell** (center — squamous epithelial cell densely stippled with *Gardnerella* bacteria obscuring borders!) compared with a clean normal pink squamous cell (right) in bacterial vaginosis. Source: [Wikimedia Commons (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Clue_cells_in_pap_smear.jpg).*
+
+
 ### 3.1 Organism, risk factors, clinical features (p. 171)
 
 | | **Bacterial vaginosis (BV)** | **Candidiasis** | **Trichomonas vaginitis** |
@@ -213,6 +220,29 @@ Vaginal discharge is the **most common gynaecological complaint**, and this chap
 > **Colour = syndrome:** **Green (2) = vaginitis** ("green for discharge from the vagina; kit **2** has **2** drugs: secnidazole + fluconazole"). **Grey (1) = cervicitis** (azithro + cefixime; also **all partners**). **Yellow (6) = PID / lower abdominal pain.** **Cervix looks bad -> Grey. Cervix healthy -> Green. Tender pelvis -> Yellow.**
 
 🩺 **Clinical importance:** this is how **peripheral health workers in India** treat discharge **without a lab**. Important exam logic: the **exam finding on P/S and P/V decides the kit**: *healthy cervix = vaginitis; unhealthy cervix with a normal pelvic exam = cervicitis; any pelvic tenderness = PID.* Always **rule out ectopic pregnancy** before labelling lower abdominal pain as PID.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Always put a **drop of vaginal discharge in saline (`wet mount`) AND `10% KOH`** while checking **lateral-wall pH** — **30 seconds at the microscope beats empiric guessing!**
+- **First-step clinic action:** Match discharge + pH + Rx cleanly: **thin fishy gray + `pH > 4.5` + clue cells** = **BV** (`Metronidazole` — **NO partner Rx!**); **frothy yellow-green + `pH > 4.5` + strawberry cervix + motile flagellates** = **Trichomonas** (`Metronidazole 2 g PO` + **MUST treat partner!**); **thick curdy white + itch + `pH ≤ 4.5` + pseudohyphae** = **Candida** (`Fluconazole 150 mg` / topical clotrimazole!).
+- **Red flags & escalation:** **Recurrent `≥ 4/yr` Candidiasis** → check **HbA1c (hidden DM!), HIV/immunosuppression, antibiotic use**! **Pregnancy + BV/Trichomonas** increases **preterm labor/PPROM** — **avoid oral Fluconazole in pregnancy** (**topical azole × 7 d ONLY!**).
+- **Common bedside mistakes:** Telling a patient taking **metronidazole** it's fine to drink alcohol (**disulfiram-like vomiting reaction!** — abstain during + 48–72 hr after!), OR memorizing **wrong NACO kit color** (**Kit 1 Gray** = discharge/cervicitis · **Kit 2 Green** = vaginitis · **Kit 5 Red** = herpes · **Kit 6 Yellow** = PID!).
+- **Differential pearls:** **Amsel criteria (3 of 4 for BV)** = clinical bedside; **Nugent score (`≥ 7`) on Gram stain** = laboratory gold standard!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  D["Vaginal Discharge"] --> PH{"Lateral Wall pH?"}
+  PH -- "<= 4.5" --> CA["Candida: Curdy white + Itch\n-> Fluconazole / Clotrimazole"]
+  PH -- "> 4.5" --> M{"Microscopy?"}
+  M -- "Clue cells" --> BV["BV: Metro (NO partner Rx)"]
+  M -- "Motile flag." --> TR["Trich.: Metro + PARTNER Rx!"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Döderlein (lactobacilli): Gram +ve; puberty to menopause; glycogen (oestrogen-dependent) -> lactic acid + H₂O₂ -> acidic pH.** **Candida survives in acid pH.**

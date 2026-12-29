@@ -113,6 +113,10 @@ tags: [obg, obstetrics, labor, instrumental-delivery, forceps, vacuum, neet-pg, 
 
 ## 3. Vacuum Delivery (pp. 558-559)
 
+![[OBG-108-vacuum-delivery.png]]
+*Steps of **vacuum-assisted (ventouse) delivery**: cup placed over flexion point, traction synchronized with maternal pushing along pelvic curve. Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Vacuum-assisted_Delivery.png).*
+
+
 ### 3.1 Silastic cups
 - **Safer: less traumatic. Easy to apply.**
 - **Shapes: bell / mushroom shaped.**
@@ -143,6 +147,10 @@ tags: [obg, obstetrics, labor, instrumental-delivery, forceps, vacuum, neet-pg, 
 ---
 
 ## 4. Forceps Delivery (pp. 559-562)
+
+![[OBG-108-forceps-vs-vacuum.svg]]
+*Forceps vs. Vacuum side-by-side comparison, stop rules (`max 3 pop-offs / 3 pulls`), and **`FORCEPS`** mandatory prerequisites mnemonic. Verified vector diagram.*
+
 
 ### 4.1 Parts of the forceps (figure, p. 559)
 - **Blades** (with a **window**, i.e. fenestrated), **shanks**, **lock**, **handles**, **finger guards**, **heel** of the blade.
@@ -274,6 +282,23 @@ tags: [obg, obstetrics, labor, instrumental-delivery, forceps, vacuum, neet-pg, 
 - **Pull along the J curve, only with contractions. Primi 16-18 kg, multi 12-13 kg.**
 - **After 3 failed trials → C-section.**
 - **Forceps hurt the mother; vacuum hurts the baby.**
+- **What you actually see / ask on rounds:** Run the **`FORCEPS` checklist aloud in the delivery room** *before* picking up any blade or cup: **F**ull dilation (`10 cm`), **O**s/bladder empty (catheterize!), **R**uptured membranes, **C**ephalic (**NO** CPD!), **E**ngaged (`≤ 2/5` above brim, station `≥ +2`!), **P**osition known accurately, **S**enior/analgesia/OT backup ready!
+- **First-step labor-ward action:** **Pull ONLY during a contraction**, along the **pelvic curve (J-curve — downward-outward, then upward!)**. **Hard stop rules:** abandon immediately if **no progressive descent with each pull**, **> 3 pulls**, **> 3 vacuum pop-offs**, or **> 15–20 min total** → proceed directly to **LSCS** (*never try "sequential" vacuum then forceps casually — doubles neonatal ICH risk!*).
+- **Red flags & escalation:** Neonates delivered by **vacuum** must be monitored closely for **subgaleal hemorrhage** (boggy fluctuant swelling crossing sutures + rising HR/falling Ht — fatal if missed!). Watch mothers for **3°/4° OASIS tears** and **PPH**.
+- **Common bedside mistakes:** Using **vacuum** in **preterm `< 34 wk`**, **face presentation**, or **after-coming head of breech** — **STRICTLY CONTRAINDICATED** (risk of **IVH / facial trauma**; **FORCEPS** is safe in all three!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  IN["Operative VD Needed"] --> P{"FORCEPS Prerequisites Met?"}
+  P -- "NO" --> CS["LSCS!"]
+  P -- "YES" --> T{"Preterm <34w / Face MA / Breech?"}
+  T -- "YES" --> F["FORCEPS ONLY!"]
+  T -- "NO" --> V["Vacuum (max 3 pop-offs!)\nor Forceps"]
+```
 
 ---
 

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">Puerperium — Involution, Lochia &amp; Postpartum Infections</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">42 Days Post-Delivery · Uterine Size Timeline · Lochia Progression · Fever / Mastitis (OBG-110)</text>
+
+  <!-- Top: Involution Timeline -->
+  <rect x="35" y="100" width="555" height="240" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="555" height="42" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="555" height="16" fill="#2563EB"/>
+  <text x="312" y="128" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">UTERINE INVOLUTION (Rate: ~1 cm / day!)</text>
+  <text x="58" y="172" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Immediate PP:</tspan> 1,000 g · Just below umbilicus (20w size)</text>
+  <text x="58" y="200" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Day 7 (1 wk):</tspan> 500 g · Midway symphysis–umbilicus</text>
+  <text x="58" y="228" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Day 14 (2 wk):</tspan> <tspan font-weight="700">Becomes PELVIC organ!</tspan> (300 g)</text>
+  <text x="58" y="256" fill="#1E293B" font-size="14">• <tspan font-weight="700" fill="#1D4ED8">Day 42 (6 wk):</tspan> Normal pre-pregnancy size (~60–100 g!)</text>
+  <rect x="55" y="274" width="515" height="48" rx="8" fill="#EFF6FF"/>
+  <text x="312" y="295" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="700">SUBINVOLUTION (too big / soft) → RPOC or Endometritis!</text>
+  <text x="312" y="313" text-anchor="middle" fill="#1E3A8A" font-size="12">Lactation (oxytocin) SPEEDS involution · Twins / Fibroids SLOW it</text>
+
+  <!-- Right: Lochia -->
+  <rect x="610" y="100" width="555" height="240" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.5"/>
+  <rect x="610" y="100" width="555" height="42" rx="14" fill="#DB2777"/>
+  <rect x="610" y="126" width="555" height="16" fill="#DB2777"/>
+  <text x="887" y="128" text-anchor="middle" fill="#FFFFFF" font-size="16.5" font-weight="700">LOCHIA PROGRESSION (Normal: Fishy odor!)</text>
+  <rect x="632" y="158" width="160" height="110" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="712" y="185" text-anchor="middle" fill="#991B1B" font-size="15" font-weight="700">1. RUBRA</text>
+  <text x="712" y="207" text-anchor="middle" fill="#7F1D1D" font-size="13" font-weight="700">Days 1–4</text>
+  <text x="712" y="232" text-anchor="middle" fill="#334155" font-size="12">Red · Blood +</text>
+  <text x="712" y="250" text-anchor="middle" fill="#334155" font-size="12">decidua + vernix</text>
+
+  <rect x="807" y="158" width="160" height="110" rx="10" fill="#FFEDD5" stroke="#D97706" stroke-width="2"/>
+  <text x="887" y="185" text-anchor="middle" fill="#9A3412" font-size="15" font-weight="700">2. SEROSA</text>
+  <text x="887" y="207" text-anchor="middle" fill="#7C2D12" font-size="13" font-weight="700">Days 5–9</text>
+  <text x="887" y="232" text-anchor="middle" fill="#334155" font-size="12">Pink / Brownish</text>
+  <text x="887" y="250" text-anchor="middle" fill="#334155" font-size="12">Serum + WBCs</text>
+
+  <rect x="982" y="158" width="160" height="110" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="1062" y="185" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">3. ALBA</text>
+  <text x="1062" y="207" text-anchor="middle" fill="#475569" font-size="13" font-weight="700">Days 10–15+</text>
+  <text x="1062" y="232" text-anchor="middle" fill="#334155" font-size="12">Pale / White-yellow</text>
+  <text x="1062" y="250" text-anchor="middle" fill="#334155" font-size="12">WBC + mucus</text>
+
+  <text x="887" y="302" text-anchor="middle" fill="#9D174D" font-size="13.5" font-weight="700">Foul-smelling lochia = Endometritis! · Prolonged red = RPOC!</text>
+  <text x="887" y="324" text-anchor="middle" fill="#475569" font-size="12">Mean total duration: ~2–3 weeks (up to 6 wk)</text>
+
+  <!-- Bottom 2 Cards: Infections & Mood/Contraception -->
+  <rect x="35" y="362" width="555" height="202" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="35" y="362" width="555" height="42" rx="14" fill="#DC2626"/>
+  <rect x="35" y="388" width="555" height="16" fill="#DC2626"/>
+  <text x="312" y="390" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">PUERPERAL PYREXIA (≥ 38°C on 2 days, D2–D10)</text>
+  <text x="58" y="434" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#B91C1C">Endometritis (#1 post-LSCS!):</tspan> Fever + Tender uterus + Foul lochia</text>
+  <text x="72" y="456" fill="#0F766E" font-size="13" font-weight="700">→ DOC: IV Clindamycin + Gentamicin (continue till afebrile 48h!)</text>
+  <text x="58" y="484" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#B91C1C">Mastitis (S. aureus m/c!):</tspan> Unilateral red tender wedge + Fever</text>
+  <text x="72" y="506" fill="#0F766E" font-size="13" font-weight="700">→ KEEP BREASTFEEDING + Dicloxacillin / Cloxacillin!</text>
+  <text x="58" y="534" fill="#1E293B" font-size="13.5">• <tspan font-weight="700" fill="#B91C1C">Breast Abscess (fluctuant):</tspan> I&amp;D / Needle aspiration + Abx</text>
+  <text x="58" y="554" fill="#475569" font-size="12">Other causes ("5 Ws"): Wind · Water (UTI) · Wound · Walk (DVT/PE!) · Wonder drug</text>
+
+  <rect x="610" y="362" width="555" height="202" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="610" y="362" width="555" height="42" rx="14" fill="#0D9488"/>
+  <rect x="610" y="388" width="555" height="16" fill="#0D9488"/>
+  <text x="887" y="390" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">MOOD DISORDERS &amp; CONTRACEPTION</text>
+  <text x="633" y="434" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">Postpartum Blues (50–80%):</tspan> Day 3–10 · Mild · Reassurance!</text>
+  <text x="633" y="460" fill="#1E293B" font-size="13.5">• <tspan font-weight="700">PP Depression (10–15%):</tspan> &gt; 2 wk · Edinburgh scale · SSRI (Sertraline)</text>
+  <text x="633" y="486" fill="#B91C1C" font-size="13.5">• <tspan font-weight="700">PP Psychosis (0.1–0.2%):</tspan> Delusions / harm baby → EMERGENCY!</text>
+  <line x1="633" y1="502" x2="1142" y2="502" stroke="#E2E8F0"/>
+  <text x="633" y="528" fill="#0F766E" font-size="13.5" font-weight="700">Breastfeeding Contraception: POPs / PPIUCD (48h) / Barrier</text>
+  <text x="633" y="549" fill="#DC2626" font-size="12.5" font-weight="700">🚫 AVOID COCs (Estrogen) &lt; 6 mo (↓ milk + VTE risk!)</text>
+
+  <!-- Bottom Strip -->
+  <rect x="35" y="584" width="1130" height="62" rx="12" fill="#0F172A"/>
+  <text x="600" y="620" text-anchor="middle" fill="#FDE047" font-size="15.5" font-weight="700">FIRST OVULATION:  Non-lactating = ~6 wk (may be as early as 25–45 days!)   |   LAM criteria: &lt;6 mo + Amenorrhea + Exclusive BF (~98%)</text>
+</svg>

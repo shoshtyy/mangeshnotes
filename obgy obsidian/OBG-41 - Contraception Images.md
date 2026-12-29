@@ -37,6 +37,10 @@ Image-based questions on **barrier methods, IUCD types (Cu-T 380A vs Multiload v
 
 ## 1. Barrier Methods (p. 214)
 
+![[OBG-41-diaphragm.jpg]]
+*Barrier contraceptive spotters: **vaginal diaphragm** (right, inside case) alongside **contraceptive sponges** (`Protectaid`, left). Source: [Wikimedia Commons (CC BY-SA 2.0)](https://commons.wikimedia.org/wiki/File:Diaphragm,_Vaginal_Contraceptive_Sponges.jpg).*
+
+
 ### 1.1 Condoms: male vs female (table)
 
 | | **Male condom** | **Female condom** |
@@ -74,6 +78,10 @@ Image-based questions on **barrier methods, IUCD types (Cu-T 380A vs Multiload v
 > **Diaphragm = "dome + spermicide", reusable for 1 year, must stay in place ≥ 6 hours after sex.** **Sponge = "mushroom + nonoxynol-9", works for 24 hours, remove by 30 hours.** Both cover the **cervix** (so women need fitting; the **diaphragm is fitted by size**).
 
 ## 2. Hormonal Contraceptives and IUCDs (p. 215)
+
+![[OBG-41-mirena-iud.jpg]]
+***Mirena (`LNG-IUS`)** T-shaped intrauterine system showing the white levonorgestrel-releasing cylinder on the stem (no copper wire!). Source: [Wikimedia Commons (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Mirena_IUD_2016.jpg).*
+
 
 ### 2.1 Mala-N and Mala-D
 - **Composition: ethinyl estradiol 30 mcg + levonorgestrel (LNG) 150 mcg.**
@@ -220,6 +228,27 @@ Image-based questions on **barrier methods, IUCD types (Cu-T 380A vs Multiload v
 > **Recanalisation is most with clips/rings (they destroy the least tube), least with cautery/Uchida (they destroy the most).** That's why **clips and rings are the easiest to reverse** (see [[OBG-37 - Female Infertility Part 2]]): *a more destructive method works better for sterilisation but worse for reversal.*
 
 🩺 **Clinical importance:** the **"best for reversal" techniques (clips/rings) are the "worst" at permanence**, so counselling matters. ➕ When a sterilisation fails, there is a **relatively high chance of ectopic pregnancy**, so any pregnancy after tubal ligation must be checked for ectopic implantation ([[OBG-83 - Ectopic Pregnancy Part 1]]).
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** For **image-based spotters**, lock down the **3 visual clues** instantly: **`Cu-T 380A`** = copper wire wound on **stem + BOTH arms** (10 yr!); **`LNG-IUS (Mirena)`** = **white hormone cylinder on stem, NO copper** (5–8 yr); **`Multiload Cu-375`** = flexible curved toothed arms (**like horse-shoe/comb**)!
+- **First-step clinic action:** When teaching **diaphragm/cervical cap**, remind patients it must be **paired with spermicide**, left in place **at least `6 hours` after sex** (never > 24 hr → **toxic shock syndrome risk!**), and **refitted after childbirth or major weight change (`> 5–10 kg`)**.
+- **Red flags & escalation:** **Missing string after laparoscopic clip/ring (`Yoon/Filshie`) or Essure** (historical hysteroscopic coil) → verify exact position & always document **tubal anatomy & bilateral application clearly** (medicolegal protection in India!).
+- **Common bedside mistakes:** Mixing up **male vs. female condom** rules — **NEVER use male and female condoms together** (friction tears both!). Also remember **`Essure` was withdrawn globally** due to chronic pain/migration (still appears as an **exam spotter photo**!).
+- **Differential pearls:** **Most common laparoscopic ring in India = `Yoon / Falope ring`** (silicone band loaded on applicator creating a loop of tube); **`Filshie clip`** = titanium + silicone lining (crushes smallest length → **best reversibility!**).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  IUD["IUD Visual Spotter"] --> CU["Cu-T 380A: Copper wire\nstem + BOTH arms (10 yr)"]
+  IUD --> MI["Mirena: White hormone\ncylinder, NO copper (5-8 yr)"]
+  IUD --> ML["Multiload: Toothed flexible arms"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Male condom:** 1 ring, pointed end, coitus-dependent, 2-15 per HWY, **Nirodh**; **female condom:** 2 rings, coitus-independent, 5-20 per HWY, free to female sex workers (NACO). **Male condom protects against HIV better.**

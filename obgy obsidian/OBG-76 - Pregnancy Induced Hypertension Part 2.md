@@ -209,6 +209,10 @@ MATERNAL KIDNEY
 
 ## 8. Prevention of PIH (p. 397)
 
+![[OBG-75-pih-mgso4-guide.svg]]
+*Master classification & **MgSO₄ / antihypertensive** reference companion to PIH pathophysiology. Verified vector diagram.*
+
+
 > [!abstract] What works and what doesn't (book)
 > | **Proven role** | **No proven role** |
 > |---|---|
@@ -285,6 +289,25 @@ Notch DISAPPEARS by 20-22 weeks
 > 🩺 **Clinical tips & tricks**
 > - **Uterine artery Doppler is a *predictor* (risk), not a diagnostic test**; its role is **identifying who needs aspirin/closer surveillance**.
 > - A **notched, high-resistance UAD at 22-24 weeks** in a woman with otherwise normal BP warns of **PE or IUGR** later.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Early prediction lets you intervene before the spiral arteries fail — screen every booking patient for **high-risk factors** (*prior PE, chronic HTN, diabetes, renal disease, autoimmune/APLA, twins*) and **moderate factors** (*primi, age ≥ 35, BMI ≥ 30, family history*).
+- **First-step clinic action:** Start **low-dose aspirin (`75–150 mg/day`, bedtime!)** between **`12–16 wk`** (continue until **`36 wk`**) for high-risk women + **calcium (`1.5–2 g/day`)** in low-calcium diets — the only proven pharmacologic prevention for PE!
+- **Red flags & escalation:** Rising **`sFlt-1 / PlGF` ratio (`> 38`)** or **bilateral uterine artery notching** at 20–24 wk warns of defective trophoblast invasion, **early-onset FGR**, and **severe PE** — tighten ANC follow-up to q2 wk and teach impending-eclampsia symptoms.
+- **Common bedside mistakes:** Trying to "cure" PE with **strict bed rest, salt restriction, or diuretics** — salt restriction and diuretics **worsen intravascular volume depletion**, shrink placental perfusion, and precipitate **FGR**! The **only definitive cure is delivery of the placenta**.
+- **Differential pearls:** Normal pregnancy → **2nd wave of spiral artery remodeling (`16–20 wk`)** creates wide, low-resistance vessels; in PE this fails → ischemia → **↑ `sFlt-1` / ↓ `PlGF` / ↑ `TXA₂` / ↓ `PGI₂`** → generalized **glomerular endotheliosis** (earliest renal lesion!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  A["Failed Spiral Artery\nRemodeling"] --> B["Placental Ischemia\n(↑ sFlt-1 / ↓ PlGF)"] --> C["Endothelial Dysfunction\n(Vasospasm + Leak)"] --> D["HTN + Proteinuria\n+ FGR + HELLP"]
+```
 
 ---
 

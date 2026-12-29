@@ -160,6 +160,10 @@ Twins ([[OBG-89 - Twin Pregnancy Part 1]], [[OBG-90 - Twin Pregnancy Part 2]]), 
 
 ## 6. Management of PTL
 
+![[OBG-91-preterm-prom-guide.svg]]
+*Preterm labor (`Steroids 24–34w` · `Tocolysis 48h` · `MgSO₄ <32w`) and **PROM / PPROM** (`No digital PV!`, latency Abx, GBS prophylaxis). Verified vector diagram.*
+
+
 ### 6.1 (a) Corticosteroids
 - **Indications:**
   - **All cases of PTL < 34 weeks.**
@@ -234,6 +238,27 @@ Twins ([[OBG-89 - Twin Pregnancy Part 1]], [[OBG-90 - Twin Pregnancy Part 2]]), 
 > - **The steroid effect starts about 24 hours and peaks at 48 hours**: the point of tocolytics is to buy *that* time.
 > - **GBS = one swab at 35-37 weeks in everyone**, but **at presentation in any PTL/PPROM** (because the result may not be available).
 > - See [[OBG-101 - Induction of Labor]] for induction rules and [[OBG-92 - Premature Rupture of Membranes]] for PPROM.
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Threatened **preterm labor (`20–37 wk`)** presents with pelvic pressure, backache, spotting, and regular contractions — confirm **true PTL** with **cervical change**, **TVS cervical length (`< 25 mm`)**, or **fetal fibronectin (`fFN` — strong negative predictive value!)**.
+- **First-step labor-ward action:** Between **`24–34 wk`**, remember the **Golden 3-Drug Bundle**: **1) Antenatal Corticosteroids** (**Betamethasone `12 mg IM q24h × 2`** OR **Dexamethasone `6 mg IM q12h × 4`** — single biggest mortality reducer!), **2) Short-term Tocolysis (`48 hr` ONLY — `Nifedipine` 1st-line!)** purely to finish steroids + transfer, **3) `MgSO₄` Neuroprotection if `< 32 wk`** (prevents **cerebral palsy**!).
+- **Red flags & escalation:** **Chorioamnionitis, severe PE/eclampsia, abruption, lethal anomaly, fetal distress, or advanced dilation (`> 4–6 cm`)** → **CONTRAINDICATIONS to tocolysis!** Stop stalling and prepare for safe delivery + **NICU resuscitation team**!
+- **Common bedside mistakes:** Running **maintenance tocolysis for weeks** (zero benefit, harms mother!), giving **indomethacin `> 32 wk`** (premature **PDA closure** + oligohydramnios!), OR forgetting **betamethasone is only for lung/IVH/NEC maturation — NEVER delay emergency delivery** for a bleeding abruption/catastrophic CTG!
+- **Differential pearls:** **Preventing PTL** (history of prior PTL or short cervix `< 25 mm`): **vaginal micronized progesterone** ± **cerclage** (`12–14 wk`). **Best tocolytic overall = `Nifedipine`** (CCB); **β-agonists (ritodrine/terbutaline)** risk **pulmonary edema**; **Atosiban** = safest in cardiac/DM mothers.
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  PTL["PTL 24-34 wk"] --> S1["Steroids (Dexa/Beta)"]
+  PTL --> S2["Tocolysis 48h (Nifedipine)"]
+  PTL --> S3["MgSO4 Neuro (<32 wk!)"]
+```
 
 ---
 

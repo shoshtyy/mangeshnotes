@@ -41,6 +41,10 @@ After the ovary (Part 1), the **tube** is the second most common cause of female
 
 ## 1. Tubal Causes and Tests for Tubal Patency (p. 191)
 
+![[OBG-36-infertility-ovulation-reserve.svg]]
+*Tubal patency test hierarchy (**HSG D6–10** screening vs. **Laparoscopy + Chromopertubation** gold std + **hydrosalpinx salpingectomy pre-IVF**). Verified vector diagram.*
+
+
 **Causes of tubal blockage:** **PID, salpingitis, endometriosis** -> **unilateral (U/L) or bilateral (B/L).**
 
 > [!tip] Memorization tip
@@ -211,6 +215,25 @@ After the ovary (Part 1), the **tube** is the second most common cause of female
 
 > [!tip] Memorization tip
 > **HyCoSy = tube test with ultrasound (no radiation).** **Rubin = tube test with CO₂ gas (obsolete).** **HSG = X-ray + dye.** **Lap chromopertubation = dye + camera.**
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Before ordering **HSG**, **verify LMP (`Day 6–10` strictly post-menses, pre-ovulatory!)** and confirm **NO active vaginal discharge / PID / pregnancy** — pre-medicate with an **NSAID (`30–60 min` prior)** to reduce cramping & **false-positive cornual spasm**!
+- **First-step clinic action:** Screen tubal patency with **HSG or HyCoSy**; if abnormal (or suspected endometriosis/TB/adhesions), confirm with **GOLD STANDARD `Laparoscopy + Chromopertubation`** (methylene blue dye spill!).
+- **Red flags & escalation:** **Hydrosalpinx visible on USG/HSG before IVF** → **perform laparoscopic salpingectomy (or proximal tubal clipping) BEFORE embryo transfer!** Hydrosalpinx fluid is embryotoxic and **cuts IVF implantation & live birth by ~50%!**
+- **Common bedside mistakes:** Diagnosing **"bilateral proximal tubal block"** from a single painful HSG (**often just reversible muscular spasm!** — confirm with **hysteroscopic tubal cannulation / laparoscopy**!).
+- **Differential pearls:** **Severe distal/TB tubal damage** → skip microsurgical tuboplasty and go straight to **IVF** (lower ectopic risk, vastly higher live birth!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  T["Tubal Assessment"] --> H["1st: HSG (D6-10) / HyCoSy"] --> G["Gold Std: Laparoscopy +\nChromopertubation"] --> HY["Hydrosalpinx -> Salpingectomy\nBEFORE IVF!"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Tubal block causes:** PID, salpingitis, endometriosis (also TB).

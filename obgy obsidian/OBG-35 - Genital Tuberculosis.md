@@ -65,6 +65,10 @@ Genital TB is the **"special-case PID"**. It is the answer to *"PID in a **virgi
 
 ## 2. Genital TB of Various Sites (pp. 181-182)
 
+![[OBG-35-genital-tb-spotters.svg]]
+*Female Genital TB site frequency, **classic HSG spotter signs** (`beaded · lead-pipe · tobacco-pouch · dwarf uterus`), diagnosis & **NTEP `2HRZE + 4HRE`**. Verified vector diagram.*
+
+
 ### 2.1 Fallopian tube (p. 181)
 - **Bilateral (B/L).**
 - **Most common site: ampulla > isthmus.**
@@ -206,6 +210,25 @@ Genital TB is the **"special-case PID"**. It is the answer to *"PID in a **virgi
 ⚖️ **Beyond the book:** "Category I" is the **old DOTS** wording. Under India's current **NTEP**, the standard drug-sensitive TB regimen is **2 months of HRZE (isoniazid, rifampicin, pyrazinamide, ethambutol) + 4 months of HRE** (6 months in all), so the **duration of 6 months** matches. Reconstructive **tubal surgery is not done** in genital TB (poor results, risk of flare-up and ectopic pregnancy). ➕ **IVF** in genital TB has lower success than in other tubal diseases because of the **damaged endometrium**, and **ectopic pregnancy risk is high** if conception occurs.
 
 🩺 **Clinical importance:** treat the **infection first**, then deal with **infertility**. Always consider **TB in any infertile woman with menstrual hypo-/amenorrhoea**, especially in India.
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** In India, **think Female Genital TB (`FGTB`) in EVERY young woman with unexplained infertility, persistent oligomenorrhea/amenorrhea, or Asherman-like cavity despite NO prior D&C!** (*Always secondary — usually hematogenous from lungs!*)
+- **First-step clinic action:** Collect **premenstrual endometrial biopsy/aspirate (Day 21–24, sampling the *cornual* end!)** for **AFB culture (`MGIT`), `CBNAAT / GeneXpert` (checks rifampicin resistance!), and histology (`caseating granuloma`)** — **avoid relying on PCR alone** without clinical/laparoscopic corroboration!
+- **Red flags & escalation:** **Cervical TB** presents as an **ulcerated/friable mass mimicking Cervical Cancer** — **ALWAYS biopsy!** And **NEVER do an HSG when active TB is suspected** (risks flaring pelvic peritonitis & miliary spread!).
+- **Common bedside mistakes:** Recommending **tuboplasty** to open TB-damaged tubes (**abysmal live-birth rate + sky-high ectopic pregnancy risk!** — finish **`2 HRZE + 4 HRE`**, then proceed directly to **IVF**!).
+- **Differential pearls:** Classic **HSG buzzwords**: **Beaded tube · Lead-pipe/rigid tube · Tobacco-pouch (hydrosalpinx) · Golf-club · Dwarf/shriveled cavity · Lymphatic/venous extravasation**!
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  TB["Suspect FGTB\n(Infertility/Amenorrhea)"] --> EB["D21-24 Cornual EB\n(MGIT + CBNAAT + Histo)"] --> L["Laparoscopy\n(Tubercles / Beaded)"] --> RX["NTEP: 2HRZE + 4HRE\n-> IVF (skip tuboplasty!)"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Genital TB = secondary infection;** **most common route: haematogenous (from lung > lymph nodes);** rare sexual transmission.

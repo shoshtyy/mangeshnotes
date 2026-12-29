@@ -168,6 +168,10 @@ A healthy placenta supplies the baby with enough oxygen. If the placenta or cord
 
 ## 5. Biophysical Score (BPS) / Manning Score
 
+![[OBG-64-antepartum-monitoring.svg]]
+*DFMC, reactive NST criteria (`15×15` ≥32w vs. `10×10` <32w), 5-item Manning BPP (acute vs. chronic order lost), and score action ladder. Verified vector diagram.*
+
+
 *Book: pp. 345-346*
 
 **What it is:** a **detailed ultrasound-based score**, **done over 30 minutes**; **each parameter is scored 0 or 2 (total = 10).**
@@ -241,6 +245,27 @@ A healthy placenta supplies the baby with enough oxygen. If the placenta or cord
 - **If abnormal → full BPS.**
 
 > **Memorization tip:** *"Modified BPS = NST (acute) + AFI (chronic) = a 2-test screen."*
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** The simplest, free bedside screening tool is **Daily Fetal Movement Count (DFMC)** — **`≥ 10` kicks in `12 hours`** (or `≥ 6` in 2 hours post-meal, left lateral) reassures mothers between clinic visits.
+- **First-step clinic action:** When a mother reports reduced movements, **do NOT reassure by handheld Doppler alone** — perform a **20–40 min NST** (watch for **baseline 110–160 bpm, moderate variability, and ≥ 2 accelerations**: `15 bpm × 15 sec` if `≥ 32 wk`, or `10 × 10` if `< 32 wk`!).
+- **Red flags & escalation:** If NST remains **non-reactive** after vibroacoustic stimulation / maternal glucose (rule out fetal sleep cycle, max 40 min!), proceed immediately to a **5-component Manning BPP (`0–10`)**: **`8–10`** reassuring, **`6`** equivocal (repeat/deliver if term), **`0–4`** high asphyxia risk → **deliver promptly**!
+- **Common bedside mistakes:** Reading **isolated oligohydramnios (`AFI < 5 / SDP < 2`)** inside an `8/10` BPP as "normal" — amniotic fluid reflects **chronic uteroplacental insufficiency** and still requires action/delivery if at term, even when tone/breathing/NST are intact!
+- **Differential pearls:** **First BPP parameters to appear in utero are the LAST to be lost in hypoxia** (`NST/accel → breathing → gross movement → tone` — acute markers disappear first, **tone** disappears last!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  M["DFMC < 10/12h"] --> NST["NST (20-40 min)"]
+  NST -- "Reactive (15x15 >=32w)" --> OK["Repeat Weekly"]
+  NST -- "Non-reactive" --> BPP["Manning BPP (10 pts)\n8-10 OK · 6 Equiv · 0-4 Deliver!"]
+```
 
 ---
 

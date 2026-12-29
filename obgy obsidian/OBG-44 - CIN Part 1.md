@@ -170,6 +170,13 @@ Cervical cancer is **preventable**, which is why this topic is **enormously high
 > **Cervical cancer is a "sexual-exposure" cancer, endometrial cancer is a "hormonal" cancer.** So, **early menarche/late menopause and HRT matter for endometrium ([[OBG-43 - Endometrial Cancer]]), not for the cervix.** **Smoking -> squamous; OCP -> adenocarcinoma.**
 
 ## 4. Human Papillomavirus (HPV) (p. 232)
+
+![[OBG-44-koilocyte-hpv.jpg]]
+*Classic **binucleated koilocyte** on Pap smear — pathognomonic of **HPV infection** (large perinuclear halo + irregular hyperchromatic twin nuclei). Source: [Wikimedia Commons (CC BY 2.0)](https://commons.wikimedia.org/wiki/File:HPV-Infected_Squamous_Cell_(Koilocyte)_of_the_Cervix_(44001403165).jpg).*
+
+![[OBG-44-cin-pap-hpv-vaccines.svg]]
+***HPV genotypes, vaccines (`2v/4v/9v/Cervavac`), screening age chart (`ACOG/WHO/NPCDCS VIA`)** & Bethesda → CIN management. Verified vector diagram.*
+
 - **Epitheliotropic: completes its life cycle in epithelial cells.**
 - **HPV affects basal and parabasal cells** -> as cells mature to the **superficial layer** (completion of the life cycle) -> **koilocytosis (perinuclear halo / vacuole).**
 
@@ -337,6 +344,29 @@ Cervical cancer is **preventable**, which is why this topic is **enormously high
 > **"2-4-9": Bivalent (16, 18), Quadrivalent (6, 11, 16, 18), Nonavalent (adds 31, 33, 45, 52, 58).** **Cervavac = Indian quadrivalent (Serum Institute).** **Old schedule: < 15 years = 2 doses (0, 6 months); 15-26 years = 3 doses (0, 2, 6 months).** **New (SAGE): 1-2 doses at 9-20; 2 doses ≥ 21; 3 doses if HIV +ve.** **HPV vaccines are NOT live; no pregnancy test needed, but defer if pregnant.**
 
 🩺 **Clinical importance:** the vaccine **prevents infection but does not treat existing disease**, so **screening continues**. ➕ **Boys** are vaccinated to reduce **transmission** and protect against **penile, anal and oropharyngeal cancers and warts**. HPV vaccination is safe **after treatment of CIN**. In **pregnancy**, **TCA** (not podophyllin/imiquimod) is used for warts ([[OBG-60 - Antenatal Care]]).
+
+> [!warning] ⚖️ Guideline Update: ASCCP (2019) &amp; WHO Primary HPV Screening
+> - **Modern screening (ages `30–65 yr`):** **Primary hrHPV testing every 5 years** is now preferred by **WHO / ACS / USPSTF** over Pap alone (co-testing q5 yr or Pap q3 yr remain acceptable).
+> - **ASCCP 2019 Risk-Based Management:** Decisions now use **immediate + 5-year risk of CIN3+** (combining **current result + HPV type + prior history**), NOT isolated Pap text alone (e.g., `CIN3+` risk `≥ 4%` → colposcopy; `≥ 60%` → expedited treatment!).
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **ALWAYS fix the Pap smear slide IMMEDIATELY (`within seconds`) in `95% ethyl alcohol`** (or drop brush straight into Liquid-Based Cytology vial) — letting a conventional slide air-dry destroys nuclear detail and gives an **unsatisfactory/false result**!
+- **First-step clinic action:** Follow **standard screening ages** strictly: **`< 21 yr` = NO screening!** · **`21–29 yr` = Pap q3 yr** · **`30–65 yr` = Primary HPV q5 yr (preferred!) OR Co-test q5 yr OR Pap q3 yr** · **India (`NPCDCS`) = `VIA` (3–5% acetic acid) q5 yr (`30–65 yr`)**.
+- **Red flags & escalation:** **HPV vaccine does NOT replace cervical screening!** Even girls vaccinated with **9-valent Gardasil-9 / Cervavac** (`9–14 yr: 2 doses, 0 & 6 mo`) must still start routine screening at age 21/30!
+- **Common bedside mistakes:** Screening a **19-year-old** sexually active college student (**transient HPV clears spontaneously >90%** → over-treatment harms future cervix/preterm birth!), OR stopping screening in a **66-year-old with NO documented prior negative screens or past CIN2+!**
+- **Differential pearls:** **HPV `16`** = m/c **Squamous cell carcinoma**; **HPV `18`** = strongly linked to **Adenocarcinoma**; **HPV `6 & 11`** = benign **genital warts**! **Pathognomonic cell = `Koilocyte`** (perinuclear halo + crinkled raisinoid nucleus!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart LR
+  SC["Screening Ages"] --> U21["<21 yr: NONE"] --> A21["21-29 yr: Pap q3 yr"] --> A30["30-65 yr: Primary HPV q5y\n(or Co-test / India VIA q5y)"] --> O65[">65 yr: Stop if adequate neg."] 
+```
+
+---
 
 ## High-Yield Summary Box
 - **Endocervix: columnar, red. Ectocervix: stratified squamous, pink.** **Squamous metaplasia -> transformation zone (TZ) between old and new SC junction;** TZ moves with hormones, OCPs, pregnancy, menopause. **Nabothian follicle = physiological, marks old SCJ.**

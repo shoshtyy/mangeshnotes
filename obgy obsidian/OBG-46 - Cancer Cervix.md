@@ -140,6 +140,10 @@ Cancer cervix is the **commonest gynaecological cancer in India**, and this chap
 
 ## 7. FIGO Staging for Cancer Cervix (pp. 245-246)
 
+![[OBG-46-cervical-cancer-figo2018.svg]]
+***FIGO 2018 Carcinoma Cervix** staging & treatment map (**`IB3 · IIIC1/2` nodal staging + surgery vs. CCRT cutoff `< 4 cm`**). Verified vector diagram.*
+
+
 | **Stage** | **Features** |
 |---|---|
 | **IA** | **Microscopic / microinvasive cancer ≤ 5 mm deep** |
@@ -232,6 +236,27 @@ Cancer cervix is the **commonest gynaecological cancer in India**, and this chap
 
 > [!tip] Memorization tip
 > **High risk = "MPM": Margin, Parametrium, Metastasis (nodes) -> chemoradiation.** **Intermediate = any 2 of "Size, LVSI, Stromal depth" (Sedlis criteria) -> radiotherapy.** **Low = nothing.**
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** **Classic presentation = `post-coital bleeding` + foul-smelling watery discharge + friable exophytic cervical mass!** Remember: **if you see a visible lump/ulcer on speculum, skip the Pap smear and take a `PUNCH BIOPSY` directly!** (*Pap has up to 50% false-negative rate on necrotic visible cancers!*)
+- **First-step clinic action:** Stage accurately using **`FIGO 2018`** (**MRI/PET-CT & pathology now count!**) — **do NOT forget a `rectovaginal exam`** to feel the **parametrium** (**nodular/fixed = `IIB`, which immediately moves her OFF surgery to `CCRT`!**).
+- **Red flags & escalation:** **Bilateral flank pain / oliguria / elevated creatinine** in Ca Cervix = **Stage `IIIB` hydronephrosis → uremia** (**#1 CAUSE OF DEATH!**) — place **urgent percutaneous nephrostomy (`PCN`) / ureteric stent** to save renal function *before* giving cisplatin CCRT!
+- **Common bedside mistakes:** **Operating (`Radical Hysterectomy`) on a bulky `≥ 4 cm` (`IB3 / IIA2`) or `IIB` tumor** (**leads to Surgery + full CCRT = DOUBLE morbidity!** — go straight to **primary `CCRT` = weekly Cisplatin + EBRT + Brachytherapy!**).
+- **Differential pearls:** **Stage `IA1` (no LVSI)** → **Cone / Type I simple hyst.**; **`IA2`–`IB2`/`IIA1` (`< 4 cm`)** → **Radical Hyst. + PLND** (or **Trachelectomy** if `< 2 cm` + wants baby!); **`IB3–IVA` & `IIIC`** → **`CCRT`!**
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  CX["Ca Cervix (FIGO 2018)"] --> S1["IA1 (no LVSI): Cone / Type I"]
+  CX --> S2["IA2-IB2 / IIA1 (<4 cm):\nRadical Hyst. + PLND"]
+  CX --> S3["IB3 / IIA2 (>=4 cm), IIB-IVA,\nIIIC (LN+): Primary CCRT!"]
+```
+
+---
 
 ## High-Yield Summary Box
 - **Squamous cell carcinoma most common (large-cell non-keratinising; HPV 16; TZ).** **Adenocarcinoma: young women, OCP, HPV 18, endocervix.** **Small cell: poor prognosis.** **Peaks: 35-39 and 60-64 years.**

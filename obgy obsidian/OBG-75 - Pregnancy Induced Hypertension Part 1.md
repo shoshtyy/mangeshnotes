@@ -62,6 +62,10 @@ High blood pressure in pregnancy is one of the **top three causes of maternal de
 
 ## 3. Classification and Comparison Tables
 
+![[OBG-75-pih-mgso4-guide.svg]]
+*Hypertension in pregnancy classification (`Chronic` · `Gestational` · `PE` · `Eclampsia`), **Pritchard vs. Zuspan MgSO₄**, safe antihypertensives & toxicity monitoring. Verified vector diagram.*
+
+
 ### 3.1 Chronic hypertension vs PIH (book)
 
 > [!abstract] Table
@@ -265,6 +269,29 @@ High blood pressure in pregnancy is one of the **top three causes of maternal de
 > - **Gestational HTN with BP ≥ 160/110 is treated like severe PE** (admit, antihypertensives, MgSO₄ as indicated; see [[OBG-77 - Pregnancy Induced Hypertension Part 3]]).
 > - **Gestational hypertension that appears early (< 34 weeks)** has a higher chance of turning into PE (➕).
 > - **Follow-up postpartum:** BP can peak at **3-6 days** after delivery; women need a BP check at the **1st week** (see [[OBG-110 - Puerperium]]).
+
+---
+
+## 🩺 Bedside Notes & Clinical Tips
+
+- **What you actually see / ask on rounds:** Never diagnose hypertension in pregnancy from a single rushed cuff reading in a busy corridor — seat the patient upright with feet flat, use the **right arm at heart level** with an **appropriately sized cuff** (cuff too small falsely adds 10–15 mmHg!), and repeat **`≥ 4 hours` apart**.
+- **First-step clinic action:** Immediately check **gestational age (`< 20 wk` vs. `≥ 20 wk`)** and **dipstick urine protein + severe features**: new-onset BP **`≥ 140/90` after 20 wk** *with* proteinuria OR thrombocytopenia (`< 100k`), `Cr > 1.1`, `AST/ALT > 2×`, pulmonary edema, or cerebral/visual symptoms = **pre-eclampsia** (proteinuria is **no longer mandatory**!).
+- **Red flags & escalation:** **Headache, blurring/scotomata, epigastric/RUQ pain (stretching Glisson's capsule!), brisk clonus, oliguria, or `BP ≥ 160/110`** = **impending eclampsia** → admit to HDU immediately, give **MgSO₄ + fast antihypertensive**!
+- **Common bedside mistakes:** Calling `BP 150/95` with **zero proteinuria** and normal labs "harmless" — **gestational HTN** still progresses to PE/eclampsia in ~25–50% of cases and requires weekly labs + fetal growth monitoring! Also never wait for a **24-hr urine** when **`protein:creatinine ratio ≥ 0.3`** confirms proteinuria immediately.
+- **Differential pearls:** **Chronic HTN** (`< 20 wk` or persists `> 12 wk` PP) vs. **Gestational HTN** (`≥ 20 wk`, no protein/end-organ damage) vs. **Pre-eclampsia** (`≥ 20 wk` + protein or severe feature) vs. **Eclampsia** (PE + generalized tonic-clonic seizure, even if BP is only `140/90`!).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  BP["BP >= 140/90 in Pregnancy"] --> T{"Before or >= 20 wk?"}
+  T -- "<20 wk" --> CH["Chronic HTN"]
+  T -- ">=20 wk" --> P{"Proteinuria OR Severe feature?"}
+  P -- "No" --> GH["Gestational HTN"]
+  P -- "Yes" --> PE["Pre-Eclampsia (+Seizure = Eclampsia!)"]
+```
 
 ---
 

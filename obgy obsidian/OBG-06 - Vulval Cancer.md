@@ -135,6 +135,10 @@ Superficial inguinal LN (SILN) ──▶ Deep inguinal LN (DILN) ──▶ Pelvi
 
 ## 4. Squamous Cell Cancer of the Vulva: Two Types (p. 27)
 
+![[OBG-06-vulval-cancer-figo.svg]]
+*Two pathways of vulval SCC (`HPV+ p16+` vs. `Lichen sclerosus / dVIN p53-mutant`), `1 mm` depth cutoff, SLNB criteria & FIGO staging snapshot. Verified vector diagram.*
+
+
 | | **Keratinising type** | **Warty type** |
 |---|---|---|
 | **Incidence** | **60%** | **40%** |
@@ -288,6 +292,22 @@ LYMPH NODES
 - **Lymph node status is the most important prognostic factor.**
 - **Old woman with itch and a white patch: biopsy early** (lichen sclerosus/differentiated VIN → keratinising SCC).
 - **Young woman with warty multifocal lesions: HPV-related VIN; most regress; vaccinate.**
+- **What you actually see / ask on rounds:** Suspect **vulval cancer** in any **older postmenopausal woman complaining of relentless vulval itching (`pruritus`) + unifocal ulcer/thick white plaque on labia majora** — **biopsy ANY persistent vulval lesion!**
+- **Red flags & escalation:** **Midline lesions (`clitoris, perineum`)** drain to **BILATERAL** inguinofemoral nodes — never dissect only one groin! **Palpable fixed/ulcerated groin node** signals advanced Stage III/IV disease.
+- **Common bedside mistakes:** Skipping **topical clobetasol + surveillance** for **lichen sclerosus** (carries ~4–5% SCC progression risk!), OR assuming **`< 1 mm` invasion (`IA`)** needs groin dissection (**WLE alone suffices!**).
+
+---
+
+### Quick Visual Algorithm
+
+```mermaid
+flowchart TD
+  V["Vulval SCC"] --> D{"Depth > 1 mm or > 2 cm?"}
+  D -- "NO (IA)" --> W["WLE (1-2 cm margin)\nNO groin LN dissection"]
+  D -- "YES (IB+)" --> LN{"Midline lesion?"}
+  LN -- "Lateral" --> IP["WLE + Ipsilateral SLNB/LN"]
+  LN -- "Midline" --> BI["WLE + BILATERAL Groin LN!"]
+```
 
 ---
 

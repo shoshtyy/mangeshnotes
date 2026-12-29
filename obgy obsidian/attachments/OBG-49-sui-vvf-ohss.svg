@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Miscellaneous — SUI, Urinary Fistula (VVF) &amp; OHSS</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Stress vs. Urge Incontinence · Moir's 3-Swab Test · OHSS Triad &amp; Prevention (OBG-49)</text>  <rect x="35" y="100" width="360" height="460" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="35" y="100" width="360" height="40" rx="14" fill="#2563EB"/>
+  <rect x="35" y="126" width="360" height="14" fill="#2563EB"/>
+  <text x="215.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">1. SUI vs. URGE INCONT.</text>
+  <text x="55" y="168" fill="#1D4ED8" font-size="14" font-weight="700">STRESS (SUI — m/c!):</text>
+  <text x="55" y="194" fill="#1E293B" font-size="13">• Leak on cough/laugh/sneeze</text>
+  <text x="55" y="216" fill="#1E293B" font-size="13">• Cause: <tspan font-weight="700">Urethral hypermobility</tspan></text>
+  <text x="55" y="238" fill="#1E293B" font-size="13">• Test: Bonney's · Q-tip &gt; 30°</text>
+  <text x="55" y="264" fill="#0F766E" font-size="13" font-weight="700">• 1st-line: Kegel's (PFMT!)</text>
+  <text x="55" y="286" fill="#1E293B" font-size="13">• Gold Std Surg.: <tspan font-weight="700">TVT / TOT</tspan></text>
+  <text x="55" y="308" fill="#475569" font-size="12">(Mid-urethral sling! · Drug: Dulox.)</text>
+  <line x1="55" y1="330" x2="375" y2="330" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="55" y="362" fill="#7C3AED" font-size="14" font-weight="700">URGE (OAB / Detrusor!):</text>
+  <text x="55" y="388" fill="#1E293B" font-size="13">• Sudden urge → leak before toilet</text>
+  <text x="55" y="410" fill="#1E293B" font-size="13">• Rx: Bladder training +</text>
+  <text x="55" y="432" fill="#5B21B6" font-size="13" font-weight="700">  Anticholinergics (Oxybut./Solif.)</text>
+  <text x="55" y="454" fill="#5B21B6" font-size="13" font-weight="700">  OR Mirabegron (β3 agonist!)</text>
+  <rect x="55" y="482" width="320" height="58" rx="8" fill="#EFF6FF"/>
+  <text x="215" y="507" text-anchor="middle" fill="#1E40AF" font-size="12.5" font-weight="700">Gold Std Dx (Unclear/Mixed):</text>
+  <text x="215" y="527" text-anchor="middle" fill="#1E3A8A" font-size="12.5">Urodynamic Studies (Cystometry!)</text>
+  <rect x="415" y="100" width="370" height="460" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="415" y="100" width="370" height="40" rx="14" fill="#0D9488"/>
+  <rect x="415" y="126" width="370" height="14" fill="#0D9488"/>
+  <text x="600.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">2. VVF &amp; 3-SWAB TEST</text>
+  <text x="435" y="168" fill="#0F766E" font-size="14" font-weight="700">TOP CAUSES OF VVF:</text>
+  <text x="435" y="194" fill="#1E293B" font-size="13">• <tspan font-weight="700">Developing world:</tspan> <tspan font-weight="700" fill="#DC2626">OBSTRUCTED LABOR</tspan></text>
+  <text x="435" y="216" fill="#475569" font-size="12">(Pressure necrosis → day 7–10 leak!)</text>
+  <text x="435" y="242" fill="#1E293B" font-size="13">• <tspan font-weight="700">Developed world:</tspan> <tspan font-weight="700">Hysterectomy!</tspan></text>
+  <text x="435" y="274" fill="#0F766E" font-size="13.5" font-weight="700">MOIR'S 3-SWAB TEST (Methylene Blue!):</text>
+  <rect x="435" y="290" width="330" height="106" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="450" y="316" fill="#1E293B" font-size="12.5">• <tspan font-weight="700" fill="#1D4ED8">Top swab WET &amp; CLEAR:</tspan> <tspan font-weight="700">Ureterovaginal</tspan></text>
+  <text x="450" y="340" fill="#1E293B" font-size="12.5">• <tspan font-weight="700" fill="#DC2626">Top swab BLUE:</tspan> High VVF / Vault</text>
+  <text x="450" y="364" fill="#1E293B" font-size="12.5">• <tspan font-weight="700" fill="#DC2626">Middle swab BLUE:</tspan> <tspan font-weight="700">Mid-VVF (m/c!)</tspan></text>
+  <text x="450" y="388" fill="#1E293B" font-size="12.5">• <tspan font-weight="700" fill="#D97706">Bottom swab BLUE:</tspan> Urethrovaginal</text>
+  <text x="435" y="424" fill="#1E293B" font-size="13">• <tspan font-weight="700">Repair:</tspan> Wait <tspan font-weight="700">3 months</tspan> (Chassar-Moir!)</text>
+  <text x="435" y="446" fill="#475569" font-size="12.5">• Interposition graft: <tspan font-weight="700">Martius bulbocavernosus</tspan></text>
+  <text x="435" y="468" fill="#475569" font-size="12.5">• Post-op delivery: <tspan font-weight="700" fill="#DC2626">ELECTIVE LSCS!</tspan></text>
+  <rect x="435" y="486" width="330" height="54" rx="8" fill="#F0FDFA"/>
+  <text x="600" y="510" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="700">Small fresh post-op VVF:</text>
+  <text x="600" y="530" text-anchor="middle" fill="#115E59" font-size="12">Continuous Foley drainage × 2–3 wk!</text>
+  <rect x="805" y="100" width="360" height="460" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="805" y="100" width="360" height="40" rx="14" fill="#DC2626"/>
+  <rect x="805" y="126" width="360" height="14" fill="#DC2626"/>
+  <text x="985.0" y="127" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="700">3. OHSS (IVF Emergency!)</text>
+  <text x="825" y="168" fill="#DC2626" font-size="14" font-weight="700">PATHOPHYSIOLOGY: ↑↑ VEGF!</text>
+  <text x="825" y="194" fill="#1E293B" font-size="13">• Triggered by <tspan font-weight="700">hCG</tspan> (long t½!)</text>
+  <text x="825" y="216" fill="#1E293B" font-size="13">• Capillary leak → 3rd spacing!</text>
+  <text x="825" y="246" fill="#991B1B" font-size="13.5" font-weight="700">RISK FACTORS:</text>
+  <text x="825" y="270" fill="#1E293B" font-size="13">• <tspan font-weight="700">PCOS · Young · Thin</tspan></text>
+  <text x="825" y="292" fill="#1E293B" font-size="13">• <tspan font-weight="700">↑↑ AMH (&gt;3.5) · ↑↑ E2 (&gt;3,500–4,000)</tspan></text>
+  <text x="825" y="314" fill="#1E293B" font-size="13">• &gt;15–20 follicles · hCG trigger</text>
+  <text x="825" y="344" fill="#991B1B" font-size="13.5" font-weight="700">SEVERE FEATURES:</text>
+  <text x="825" y="368" fill="#1E293B" font-size="13">• Tense <tspan font-weight="700">Ascites + Pleural eff.</tspan></text>
+  <text x="825" y="390" fill="#1E293B" font-size="13">• <tspan font-weight="700">Hct &gt; 45% (hemoconc.!) · ↓ Na⁺</tspan></text>
+  <text x="825" y="412" fill="#1E293B" font-size="13">• Oliguria · <tspan font-weight="700">VTE / ARDS / Torsion!</tspan></text>
+  <text x="825" y="442" fill="#0F766E" font-size="13.5" font-weight="700">PREVENTION (Huge Exam Q!):</text>
+  <text x="825" y="466" fill="#1E293B" font-size="12.5">• <tspan font-weight="700">Antagonist protocol + GnRH trigger</tspan></text>
+  <text x="825" y="488" fill="#1E293B" font-size="12.5">• <tspan font-weight="700">Cabergoline</tspan> (blocks VEGFR-2!)</text>
+  <text x="825" y="510" fill="#1E293B" font-size="12.5">• <tspan font-weight="700">Freeze-all</tspan> embryos · <tspan font-weight="700">Metformin</tspan> (PCOS)</text>
+  <text x="825" y="536" fill="#DC2626" font-size="12.5" font-weight="700">Rx: Fluids + Albumin + LMWH + Tap!</text>
+  <rect x="35" y="582" width="1130" height="70" rx="12" fill="#0F172A"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FDE047" font-size="15" font-weight="700">OHSS GOLDEN WARNING: AVOID pelvic exam / squeezing huge fragile ovaries (rupture!) &amp; ALWAYS give VTE prophylaxis (LMWH)!</text>
+  <text x="600" y="637" text-anchor="middle" fill="#E2E8F0" font-size="13">Continuous urinary incontinence (no urge, no dry interval!) after hysterectomy/labor = VVF until proven otherwise!</text>
+</svg>

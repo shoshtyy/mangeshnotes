@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="1200" height="78" fill="#0F172A"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="700">CTG Fetal Heart Rate Decelerations — VEAL CHOP Spotter</text>
+  <text x="600" y="63" text-anchor="middle" fill="#94A3B8" font-size="14">Early vs. Late vs. Variable vs. Prolonged/Sinusoidal + ACOG 3-Tier Action (OBG-65)</text>
+
+  <!-- 4 Tracing Cards (2x2) -->
+  <!-- EARLY -->
+  <rect x="35" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="35" y="100" width="550" height="38" rx="14" fill="#16A34A"/>
+  <rect x="35" y="124" width="550" height="14" fill="#16A34A"/>
+  <text x="310" y="125" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">EARLY DECELERATION (Benign — HEAD Compression!)</text>
+  <!-- FHR + Toco box -->
+  <rect x="55" y="152" width="265" height="130" rx="8" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <text x="65" y="170" fill="#166534" font-size="11" font-weight="700">FHR (mirror!)</text>
+  <path d="M 65 182 L 125 182 Q 187 226 250 182 L 310 182" fill="none" stroke="#16A34A" stroke-width="3.5"/>
+  <text x="65" y="230" fill="#64748B" font-size="11" font-weight="700">Uterine Toco</text>
+  <path d="M 65 270 L 125 270 Q 187 224 250 270 L 310 270" fill="none" stroke="#475569" stroke-width="3"/>
+  <line x1="187" y1="168" x2="187" y2="275" stroke="#DC2626" stroke-dasharray="4,3"/>
+  <text x="336" y="182" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Timing:</tspan> Mirrors contraction</text>
+  <text x="336" y="206" fill="#1E293B" font-size="13.5">Nadir = EXACTLY at peak!</text>
+  <text x="336" y="234" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Cause:</tspan> Vagal reflex (head)</text>
+  <text x="336" y="264" fill="#166534" font-size="13.5" font-weight="700">Action: NO intervention!</text>
+  <text x="336" y="284" fill="#166534" font-size="12">(Normal labor progression)</text>
+
+  <!-- LATE -->
+  <rect x="615" y="100" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="615" y="100" width="550" height="38" rx="14" fill="#DC2626"/>
+  <rect x="615" y="124" width="550" height="14" fill="#DC2626"/>
+  <text x="890" y="125" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">LATE DECELERATION (⚠️ PLACENTAL Insufficiency!)</text>
+  <rect x="635" y="152" width="265" height="130" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="645" y="170" fill="#991B1B" font-size="11" font-weight="700">FHR (shifted RIGHT!)</text>
+  <path d="M 645 182 L 730 182 Q 795 226 860 182 L 892 182" fill="none" stroke="#DC2626" stroke-width="3.5"/>
+  <text x="645" y="230" fill="#64748B" font-size="11" font-weight="700">Uterine Toco</text>
+  <path d="M 645 270 L 690 270 Q 750 224 810 270 L 892 270" fill="none" stroke="#475569" stroke-width="3"/>
+  <line x1="750" y1="168" x2="750" y2="275" stroke="#2563EB" stroke-dasharray="4,3"/>
+  <line x1="795" y1="168" x2="795" y2="275" stroke="#DC2626" stroke-dasharray="4,3"/>
+  <text x="916" y="182" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Timing:</tspan> Gradual, AFTER peak</text>
+  <text x="916" y="206" fill="#1E293B" font-size="13.5">Recovers after contraction</text>
+  <text x="916" y="234" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Cause:</tspan> Uteroplacental hypoxia</text>
+  <text x="916" y="264" fill="#991B1B" font-size="13.5" font-weight="700">Action: LION + STOP Oxy!</text>
+  <text x="916" y="284" fill="#991B1B" font-size="12">(Recurrent + ↓ var → LSCS!)</text>
+
+  <!-- VARIABLE -->
+  <rect x="35" y="344" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="35" y="344" width="550" height="38" rx="14" fill="#D97706"/>
+  <rect x="35" y="368" width="550" height="14" fill="#D97706"/>
+  <text x="310" y="369" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">VARIABLE DECELERATION (CORD Compression!)</text>
+  <rect x="55" y="396" width="265" height="130" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="65" y="414" fill="#92400E" font-size="11" font-weight="700">FHR (sharp V/W/U drop!)</text>
+  <path d="M 65 428 L 110 428 L 118 418 L 130 476 L 152 476 L 164 418 L 175 428 L 220 428 L 236 472 L 265 428 L 310 428" fill="none" stroke="#D97706" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="65" y="492" fill="#64748B" font-size="11" font-weight="700">Uterine Toco</text>
+  <path d="M 65 516 L 125 516 Q 187 476 250 516 L 310 516" fill="none" stroke="#475569" stroke-width="3"/>
+  <text x="336" y="426" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Timing:</tspan> Abrupt drop (&lt;30 s)</text>
+  <text x="336" y="450" fill="#1E293B" font-size="13.5">V / W / U shape · Unrelated</text>
+  <text x="336" y="478" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Cause:</tspan> Cord squeeze / Oligo!</text>
+  <text x="336" y="508" fill="#B45309" font-size="13.5" font-weight="700">Action: Change position!</text>
+  <text x="336" y="528" fill="#B45309" font-size="12">(Check cord prolapse · Amnioinf.)</text>
+
+  <!-- SINUSOIDAL -->
+  <rect x="615" y="344" width="550" height="225" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="615" y="344" width="550" height="38" rx="14" fill="#7C3AED"/>
+  <rect x="615" y="368" width="550" height="14" fill="#7C3AED"/>
+  <text x="890" y="369" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">SINUSOIDAL PATTERN (🚨 SEVERE Fetal Anemia!)</text>
+  <rect x="635" y="396" width="265" height="130" rx="8" fill="#F5F3FF" stroke="#DDD6FE"/>
+  <text x="645" y="414" fill="#5B21B6" font-size="11" font-weight="700">FHR (smooth sine wave!)</text>
+  <path d="M 645 456 Q 662 426 680 456 T 715 456 T 750 456 T 785 456 T 820 456 T 855 456 T 890 456" fill="none" stroke="#7C3AED" stroke-width="4"/>
+  <text x="645" y="508" fill="#6D28D9" font-size="12" font-weight="700">3–5 cycles/min · ≥ 20 min · Zero variability</text>
+  <text x="916" y="426" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Category III:</tspan> ABNORMAL!</text>
+  <text x="916" y="454" fill="#1E293B" font-size="13.5"><tspan font-weight="700">Causes:</tspan> Rh isoimmunization ·</text>
+  <text x="916" y="476" fill="#1E293B" font-size="13.5">  Vasa previa · FMH · Parvo B19</text>
+  <text x="916" y="508" fill="#6D28D9" font-size="13.5" font-weight="700">Action: DELIVER STAT!</text>
+  <text x="916" y="528" fill="#6D28D9" font-size="12">(Prepare blood for neonate!)</text>
+
+  <!-- Bottom VEAL CHOP Strip -->
+  <rect x="35" y="586" width="1130" height="66" rx="12" fill="#0F172A"/>
+  <text x="600" y="614" text-anchor="middle" fill="#FDE047" font-size="16" font-weight="700">VEAL CHOP:  V=C (Variable→Cord)  ·  E=H (Early→Head)  ·  A=O (Accel→Okay!)  ·  L=P (Late→Placenta!)</text>
+  <text x="600" y="638" text-anchor="middle" fill="#E2E8F0" font-size="13.5">Resuscitate ("LION"): Left lateral · IV fluids · O₂ (if hypoxic) · No oxytocin!  |  Best marker of fetal well-being: Moderate variability (6–25 bpm)</text>
+</svg>
